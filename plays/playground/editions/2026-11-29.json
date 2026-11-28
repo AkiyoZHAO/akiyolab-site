@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-11-29",
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "title": "Before the Play Button",
+  "intro": "Spin a paper dancer, peek inside a piano roll, and hear a voice that spent more than a century as a line in soot.",
+  "items": [
+    {
+      "id": "cooper-hewitt-dancing-man-disc-1948-124-1",
+      "type": "article",
+      "title": "A Dancer in Eight Frames",
+      "summary": "This paper disc from about 1835 sets a dancer and a tiny solar system in motion. The link opens a modern loop made from the original disc.",
+      "comment": "Watch the dancer first. Then look at what the sun is up to.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Optical_Toy,_Phenakistiscope_Disc_with_Dancing_Man,_ca._1835-Animated.gif",
+      "keywords": [
+        "animation",
+        "optical toys",
+        "loops"
+      ],
+      "preview": {
+        "url": "previews/2026-11-29-disc.webp",
+        "kind": "source-image",
+        "alt": "A hand-colored paper disc with eight poses around its edge and a ring of blue stars.",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Optical_Toy%2C_Phenakistiscope_Disc_with_Dancing_Man%2C_ca._1835_%28CH_18607977%29.jpg/960px-Optical_Toy%2C_Phenakistiscope_Disc_with_Dancing_Man%2C_ca._1835_%28CH_18607977%29.jpg",
+        "verified_at": "2026-11-28T23:00:02.456Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://commons.wikimedia.org/wiki/File:Optical_Toy,_Phenakistiscope_Disc_with_Dancing_Man,_ca._1835_(CH_18607977).jpg#Licensing",
+          "note": "Unknown artist; Cooper Hewitt, Smithsonian Design Museum, 1948-124-1. Faithful photograph via Wikimedia Commons, resized and converted to WebP."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "animation"
+          ],
+          "topic": [
+            "optical toys",
+            "loops"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Unknown artist; disc is inscribed with Stampfer’s name"
+          ],
+          "platform": [
+            "Cooper Hewitt / Wikimedia Commons"
+          ],
+          "discovery": [
+            "Collection or publisher record"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-28T23:00:02.456Z",
+          "note": "The loop page and museum-source still resolved. The original GIF decoded as eight frames; on-phone animation was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Optical_Toy,_Phenakistiscope_Disc_with_Dancing_Man,_ca._1835-Animated.gif",
+          "label": "Open the work or recording"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Optical_Toy,_Phenakistiscope_Disc_with_Dancing_Man,_ca._1835_(CH_18607977).jpg",
+          "label": "Cooper Hewitt source photograph and rights"
+        }
+      ]
+    },
+    {
+      "id": "deutsches-museum-debussy-wijsmann-2014-1208",
+      "type": "article",
+      "title": "Debussy, Rolled Up",
+      "summary": "This Hupfeld paper roll holds a performance of Debussy’s La soirée dans Grenade by Johann Wijsmann. The museum shows the roll and its case.",
+      "comment": "It looks like a box of pencils. It’s instructions for a piano.",
+      "language": "de",
+      "url": "https://digital.deutsches-museum.de/projekte/notenrollen/2014-1208/",
+      "keywords": [
+        "music",
+        "player pianos",
+        "paper rolls"
+      ],
+      "preview": {
+        "url": "previews/2026-11-29-roll.webp",
+        "kind": "source-image",
+        "alt": "A wound piano roll beside its long box and a color reference card.",
+        "source_url": "https://media.deutsches-museum.de/id/2014-1208_0001/full/,900/0/default.jpg",
+        "verified_at": "2026-11-28T23:00:02.456Z",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Photograph: Deutsches Museum / Konrad Rainer, object 2014-1208. The source record licenses the image CC BY-SA 4.0; this resized WebP is shared under the same license."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "music"
+          ],
+          "topic": [
+            "player pianos",
+            "paper rolls"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Johann Wijsmann; Claude Debussy"
+          ],
+          "platform": [
+            "Deutsches Museum"
+          ],
+          "discovery": [
+            "Collection or publisher record"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-28T23:00:02.456Z",
+          "note": "The German-language object record and exact photograph returned successfully. This card links to photos and catalog details, not an audio player."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://digital.deutsches-museum.de/projekte/notenrollen/2014-1208/",
+          "label": "Open the work or recording"
+        },
+        {
+          "url": "https://digitization.library.stanford.edu/special-projects",
+          "label": "How Stanford scans other perforated piano rolls"
+        }
+      ]
+    },
+    {
+      "id": "cooper-hewitt-carquillat-woven-jacquard-1962-56-39",
+      "type": "article",
+      "title": "The Portrait That’s Actually Silk",
+      "summary": "Michel-Marie Carquillat wove Jacquard’s portrait in silk. In the smaller scene below, he shows the kind of loom that made it.",
+      "comment": "One portrait, two self-references: the inventor and his machine, woven by the machine.",
+      "language": "en",
+      "url": "https://www.cooperhewitt.org/2013/01/21/meet-monsieur-jacquard/",
+      "keywords": [
+        "design",
+        "weaving",
+        "punched cards"
+      ],
+      "preview": {
+        "url": "previews/2026-11-29-woven.webp",
+        "kind": "source-image",
+        "alt": "Jacquard’s portrait in dark silk above a much smaller woven workshop scene.",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Woven_Portrait_%28France%29%2C_mid-19th_century_%28CH_18445621%29.jpg/960px-Woven_Portrait_%28France%29%2C_mid-19th_century_%28CH_18445621%29.jpg",
+        "verified_at": "2026-11-28T23:00:02.456Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://commons.wikimedia.org/wiki/File:Woven_Portrait_(France),_mid-19th_century_(CH_18445621).jpg#Licensing",
+          "note": "Michel-Marie Carquillat; Cooper Hewitt, Smithsonian Design Museum, 1962-56-39. Public-domain image via Wikimedia Commons, resized and converted to WebP."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "design"
+          ],
+          "topic": [
+            "weaving",
+            "punched cards"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Michel-Marie Carquillat"
+          ],
+          "platform": [
+            "Cooper Hewitt / Smithsonian"
+          ],
+          "discovery": [
+            "Collection or publisher record"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-28T23:00:02.456Z",
+          "note": "The museum essay returned HTTP 200; the collection photograph downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.cooperhewitt.org/2013/01/21/meet-monsieur-jacquard/",
+          "label": "Open the work or recording"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Woven_Portrait_(France),_mid-19th_century_(CH_18445621).jpg",
+          "label": "Full collection photograph and rights"
+        },
+        {
+          "url": "https://www.si.edu/spotlight/punch-cards/punch-cards-before-tabulating-machines",
+          "label": "Smithsonian’s explanation of the cards"
+        }
+      ]
+    },
+    {
+      "id": "first-sounds-scott-au-clair-de-la-lune-no-36",
+      "type": "audio",
+      "title": "Moonlight, Scratched into Soot",
+      "summary": "A roughly 22-second clip recovered from a trace made on soot-coated paper on April 9, 1860. The phonautograph drew sound rather than playing it back.",
+      "comment": "Use the direct MP3. The archive’s old embedded player asks for Flash.",
+      "language": "fr",
+      "url": "https://www.firstsounds.org/sounds/Scott-Feaster-No-36.mp3",
+      "keywords": [
+        "sound",
+        "audio archaeology",
+        "folk song"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "sound"
+          ],
+          "topic": [
+            "audio archaeology",
+            "folk song"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Édouard-Léon Scott de Martinville; First Sounds"
+          ],
+          "platform": [
+            "First Sounds"
+          ],
+          "discovery": [
+            "Collection or publisher record"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-28T23:00:02.456Z",
+          "note": "The archive page returned HTTP 200 and the linked May 2010 restoration downloaded and decoded as a 21.666-second MP3. Phone playback was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.firstsounds.org/sounds/Scott-Feaster-No-36.mp3",
+          "label": "Open the work or recording"
+        },
+        {
+          "url": "https://www.firstsounds.org/sounds/scott.php",
+          "label": "First Sounds notes on item #36 and the restoration"
+        }
+      ]
+    },
+    {
+      "id": "misci-st-louis-tinfoil-recording-1878",
+      "type": "audio",
+      "title": "A Voice on Tinfoil",
+      "summary": "The 1878 St. Louis foil captures a cornet and spoken nursery rhymes. This museum-hosted copy is just under a minute.",
+      "comment": "A good reason to read the transcript alongside the crackle.",
+      "language": "en",
+      "url": "https://images.mohistory.org/files/files/audio/stl-tinfoil.mp3",
+      "keywords": [
+        "sound",
+        "phonographs",
+        "restoration"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "sound"
+          ],
+          "topic": [
+            "phonographs",
+            "restoration"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "miSci; restored by Lawrence Berkeley National Laboratory and collaborators"
+          ],
+          "platform": [
+            "Missouri Historical Society"
+          ],
+          "discovery": [
+            "Collection or publisher record"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-28T23:00:02.456Z",
+          "note": "The museum’s linked MP3 downloaded and decoded as a 57.564-second file. Phone playback was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://images.mohistory.org/files/files/audio/stl-tinfoil.mp3",
+          "label": "Open the work or recording"
+        },
+        {
+          "url": "https://mohistory.org/blog/foil/",
+          "label": "Missouri Historical Society source page"
+        },
+        {
+          "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/St-Louis-Tinfoil_Stephens-Hunter.pdf",
+          "label": "Library of Congress essay and transcript"
+        }
+      ]
+    }
+  ]
+}
