@@ -1,0 +1,456 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-11-30",
+  "date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "title": "Where the Snow Settles",
+  "intro": "Cross a quiet village, listen to a lake howl, and see how much detail survives a blanket of white.",
+  "items": [
+    {
+      "id": "met-hiroshige-kanbara-jp2492",
+      "type": "article",
+      "title": "Evening Snow at Kanbara",
+      "summary": "Three travelers cross a snowbound village in Hiroshige’s woodblock print from about 1833–34. The Met notes that a snowfall this heavy would be unusual there.",
+      "comment": "Start with the footprints. Then follow the roofs uphill.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/56915",
+      "keywords": [
+        "art",
+        "woodblock prints",
+        "snow"
+      ],
+      "preview": {
+        "url": "previews/2026-11-30-kanbara.webp",
+        "kind": "source-image",
+        "alt": "A Japanese woodblock print of three travelers passing snow-covered houses and hills.",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP109333.jpg",
+        "verified_at": "2026-11-29T22:59:54.489Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/56915",
+          "note": "Utagawa Hiroshige, The Metropolitan Museum of Art, JP2492. Public Domain; converted to WebP without cropping."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "woodblock prints",
+            "snow"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Utagawa Hiroshige"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Collection or publisher record"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T22:59:54.489Z",
+          "note": "The Met object record and public-domain collection image resolved; the image downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/56915",
+          "label": "Original work or recording"
+        }
+      ]
+    },
+    {
+      "id": "nps-yellowstone-lake-singing-jennifer-jerrett",
+      "type": "audio",
+      "title": "Yellowstone Lake Sings",
+      "summary": "In this two-minute National Park Service field recording, Yellowstone Lake’s ice makes a wavering, almost electronic howl as temperatures change.",
+      "comment": "If you guessed wind, give it another few seconds.",
+      "language": "en",
+      "url": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YellowstoneLakeSings.mp3",
+      "keywords": [
+        "nature",
+        "field recordings",
+        "lake ice"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature"
+          ],
+          "topic": [
+            "field recordings",
+            "lake ice"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Jennifer Jerrett / National Park Service"
+          ],
+          "platform": [
+            "National Park Service"
+          ],
+          "discovery": [
+            "Collection or publisher record"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T22:59:54.489Z",
+          "note": "The source page identifies the recording as raw audio. Its linked MP3 downloaded and decoded at 133.334 seconds; phone playback was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YellowstoneLakeSings.mp3",
+          "label": "Original work or recording"
+        },
+        {
+          "url": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-singinglake.htm",
+          "label": "NPS sound-library page, credits and transcript"
+        }
+      ]
+    },
+    {
+      "id": "met-sisley-moret-winter-437686",
+      "type": "article",
+      "title": "A Winter Street at Moret",
+      "summary": "Alfred Sisley painted this street in 1891, a few minutes from his home. The long wall on the right belonged to the village hospital.",
+      "comment": "Give the pale road a moment. Little notes of color start to show up.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/437686",
+      "keywords": [
+        "art",
+        "impressionism",
+        "village streets"
+      ],
+      "preview": {
+        "url": "previews/2026-11-30-sisley.webp",
+        "kind": "source-image",
+        "alt": "An impressionist painting of a snowy road by a long village wall under a gray sky.",
+        "source_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-33708-001.jpg",
+        "verified_at": "2026-11-29T22:59:54.489Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/437686",
+          "note": "Alfred Sisley, The Metropolitan Museum of Art. Public Domain; converted to WebP without cropping."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "impressionism",
+            "village streets"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Alfred Sisley"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Collection or publisher record"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T22:59:54.489Z",
+          "note": "The Met object record and public-domain collection image resolved; the image downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/437686",
+          "label": "Original work or recording"
+        }
+      ]
+    },
+    {
+      "id": "bentley-snow-crystals-1902-plate-xix",
+      "type": "article",
+      "title": "Twelve Ways to Be a Snowflake",
+      "summary": "This plate from Wilson Bentley’s 1902 snow-crystal study puts twelve photomicrographs side by side, from compact hexagons to branching stars.",
+      "comment": "Pick two that look alike. Their edges usually give them away.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg",
+      "keywords": [
+        "science",
+        "microscopy",
+        "snow crystals"
+      ],
+      "preview": {
+        "url": "previews/2026-11-30-bentley-plate.webp",
+        "kind": "source-image",
+        "alt": "Twelve snow-crystal micrographs arranged in a black-and-white grid.",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/SnowflakesWilsonBentley.jpg",
+        "verified_at": "2026-11-29T22:59:54.489Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg#Licensing",
+          "note": "Wilson A. Bentley, Plate XIX, Monthly Weather Review annual summary for 1902; NOAA Historic NWS Collection via Wikimedia Commons. Public-domain plate, resized and converted to WebP without cropping."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "science"
+          ],
+          "topic": [
+            "microscopy",
+            "snow crystals"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Wilson A. Bentley"
+          ],
+          "platform": [
+            "NOAA Historic NWS Collection / Wikimedia Commons"
+          ],
+          "discovery": [
+            "Collection or publisher record"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T22:59:54.489Z",
+          "note": "The exact Commons plate and licensing record were checked; the 1124 × 1437 source JPEG downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg",
+          "label": "Original work or recording"
+        },
+        {
+          "url": "https://siarchives.si.edu/sites/default/files/pdfs/WAB_Snow_1902.pdf",
+          "label": "Bentley’s original 1902 study at Smithsonian Institution Archives"
+        }
+      ]
+    },
+    {
+      "id": "nasa-bositeng-lake-winter-iss070-e-80513",
+      "type": "article",
+      "title": "Read Snow from Orbit",
+      "summary": "In this January 2024 astronaut photo of Bositeng Lake in Xinjiang, the lake is smooth, the dune field is rippled, and the fields stay rectangular under snow.",
+      "comment": "Guess which surface is water before you read the caption.",
+      "language": "en",
+      "url": "https://science.nasa.gov/earth/earth-observatory/reading-a-snowy-landscape-152658/",
+      "keywords": [
+        "nature",
+        "Earth from space",
+        "landscape textures"
+      ],
+      "preview": {
+        "url": "previews/2026-11-30-nasa.webp",
+        "kind": "source-image",
+        "alt": "A snowy region around Bositeng Lake, with a smooth lake beside ripples and ridgelines.",
+        "source_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/152000/152658/iss070e080513_lrg.jpg",
+        "verified_at": "2026-11-29T22:59:54.489Z",
+        "rights": {
+          "basis": "permission",
+          "url": "https://science.nasa.gov/earth/faq/",
+          "note": "ISS070-E-80513, Expedition 70 crew. Courtesy of the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, NASA Johnson Space Center. NASA Earth imagery reuse policy; resized and converted to WebP without additional cropping."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature"
+          ],
+          "topic": [
+            "Earth from space",
+            "landscape textures"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Expedition 70 crew / NASA"
+          ],
+          "platform": [
+            "NASA Earth Observatory"
+          ],
+          "discovery": [
+            "Collection or publisher record"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T22:59:54.489Z",
+          "note": "NASA’s caption identifies the acquisition date, image number and credit. Its linked image downloaded and decoded at 5568 × 3712."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://science.nasa.gov/earth/earth-observatory/reading-a-snowy-landscape-152658/",
+          "label": "Original work or recording"
+        }
+      ]
+    },
+    {
+      "id": "robert-frost-stopping-woods-snowy-evening",
+      "type": "article",
+      "title": "Stopping by Woods on a Snowy Evening",
+      "summary": "A traveler stops between the woods and a frozen lake. His horse is less convinced this is a sensible place to pause.",
+      "comment": "Read the last two lines slowly. The second one doesn’t quite feel like the first.",
+      "language": "en",
+      "url": "https://poets.org/poem/stopping-woods-snowy-evening/print",
+      "keywords": [
+        "literature",
+        "poetry",
+        "winter"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "poetry",
+            "winter"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Robert Frost"
+          ],
+          "platform": [
+            "Academy of American Poets"
+          ],
+          "discovery": [
+            "Collection or publisher record"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T22:59:54.489Z",
+          "note": "The Academy’s print view loaded the full poem without a sign-in; this is a text link, not a recording."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://poets.org/poem/stopping-woods-snowy-evening/print",
+          "label": "Original work or recording"
+        }
+      ]
+    }
+  ]
+}
