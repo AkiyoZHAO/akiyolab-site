@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-01",
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "title": "Look Through the Small Door",
+  "intro": "Peer through a paper tunnel, pick a room in a miniature house, then listen at the mouth of a real cave.",
+  "items": [
+    {
+      "id": "museumsvictoria-thames-tunnel-peepshow-st38017",
+      "type": "article",
+      "title": "The Thames in a Paper Accordion",
+      "summary": "Two peepholes look out on river traffic and down into the Thames Tunnel. This German souvenir from around 1850 folds almost flat.",
+      "comment": "The carriages made it into the souvenir, not the real tunnel when it opened.",
+      "language": "en",
+      "url": "https://collections.museumsvictoria.com.au/items/399406",
+      "keywords": [
+        "optical toys",
+        "London",
+        "paper engineering"
+      ],
+      "preview": {
+        "url": "previews/2026-12-01-mv.webp",
+        "kind": "source-image",
+        "alt": "An expanded paper peepshow with two oval peepholes and layered cutouts.",
+        "source_url": "https://collections.museumsvictoria.com.au/content/media/48/63648-large.jpg",
+        "verified_at": "2026-11-30T23:05:53.302Z",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "note": "Photograph: Museums Victoria, ST 38017, media/63648, CC BY 4.0. Converted to WebP without cropping."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "design"
+          ],
+          "topic": [
+            "optical toys",
+            "London",
+            "paper engineering"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Unknown maker"
+          ],
+          "platform": [
+            "Museums Victoria"
+          ],
+          "discovery": [
+            "Original collection or text"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-30T23:05:53.302Z",
+          "note": "Collection record and the expanded object photo opened and decoded. This is a photo to inspect, not a working virtual viewer."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://collections.museumsvictoria.com.au/items/399406",
+          "label": "Original source"
+        },
+        {
+          "url": "https://www.vam.ac.uk/articles/paper-peepshows",
+          "label": "See through a different Thames Tunnel peepshow at the V&A"
+        },
+        {
+          "url": "https://collections.museumsvictoria.com.au/api/items/399406",
+          "label": "Image-specific license and photographer for media/63648"
+        }
+      ]
+    },
+    {
+      "id": "rijks-oortman-dolls-house-bk-nm-1010",
+      "type": "article",
+      "title": "Petronella Oortman’s Dolls’ House",
+      "summary": "An Amsterdam cabinet opens onto a house in miniature, made around 1686–1710 with real materials at tiny scale.",
+      "comment": "Ignore the cabinet for a moment. Pick a room and look for the smallest thing you’d actually use.",
+      "language": "en",
+      "url": "https://www.rijksmuseum.nl/en/collection/object/Dolls-house-of-Petronella-Oortman--62700ab4ff22218345de76f77d58ad39",
+      "keywords": [
+        "miniatures",
+        "domestic life"
+      ],
+      "preview": {
+        "url": "previews/2026-12-01-rijks.webp",
+        "kind": "source-image",
+        "alt": "An ornate dolls’ house cabinet with both glazed doors open and furnished rooms inside.",
+        "source_url": "https://iiif.micr.io/vacBr/full/800,/0/default.jpg",
+        "verified_at": "2026-11-30T23:05:53.302Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.rijksmuseum.nl/en/collection/object/Dolls-house-of-Petronella-Oortman--62700ab4ff22218345de76f77d58ad39",
+          "note": "Anonymous, Rijksmuseum, BK-NM-1010. Public Domain Mark on the object record; converted to WebP without cropping."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "design"
+          ],
+          "topic": [
+            "miniatures",
+            "domestic life"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Anonymous"
+          ],
+          "platform": [
+            "Rijksmuseum"
+          ],
+          "discovery": [
+            "Original collection or text"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-30T23:05:53.302Z",
+          "note": "Object page and the full, uncropped primary image resolved; the image decoded. The museum’s optional film was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.rijksmuseum.nl/en/collection/object/Dolls-house-of-Petronella-Oortman--62700ab4ff22218345de76f77d58ad39",
+          "label": "Original source"
+        },
+        {
+          "url": "https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-petronella-s-doll-house",
+          "label": "Rijksmuseum’s room-by-room details and context"
+        }
+      ]
+    },
+    {
+      "id": "nps-mammoth-cave-historic-entrance-waterfall",
+      "type": "audio",
+      "title": "At the Mouth of Mammoth Cave",
+      "summary": "A short field recording captures the waterfall at the Kentucky cave’s Historic Entrance, where it flows all year.",
+      "comment": "The threshold is louder than the cave you might be imagining.",
+      "language": "en",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/245ff0e6-efc7-49ab-97e4-8294ec532ee9.mp3",
+      "keywords": [
+        "field recording",
+        "water",
+        "caves"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature"
+          ],
+          "topic": [
+            "field recording",
+            "water",
+            "caves"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Ashley Decker / NPS"
+          ],
+          "platform": [
+            "National Park Service"
+          ],
+          "discovery": [
+            "Original collection or text"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-30T23:05:53.302Z",
+          "note": "The park’s sound library names the recording and credits Ashley Decker. Its linked MP3 downloaded and decoded at 45.79 seconds; phone playback was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nps.gov/nps-audiovideo/audiovideo/245ff0e6-efc7-49ab-97e4-8294ec532ee9.mp3",
+          "label": "Original source"
+        },
+        {
+          "url": "https://www.nps.gov/maca/learn/nature/soundscapes.htm",
+          "label": "Sound library, recording credit and transcript"
+        }
+      ]
+    },
+    {
+      "id": "nga-harnett-the-old-violin-79531",
+      "type": "article",
+      "title": "A Violin You Can’t Take Off the Door",
+      "summary": "William Michael Harnett painted a violin, a bow and curling sheet music against a green wooden door in 1886. All of it is paint.",
+      "comment": "Find the envelope at the lower left. The postal mark is part of the trick.",
+      "language": "en",
+      "url": "https://www.nga.gov/artworks/79531-old-violin",
+      "keywords": [
+        "illusion",
+        "still life",
+        "painting"
+      ],
+      "preview": {
+        "url": "previews/2026-12-01-nga.webp",
+        "kind": "source-image",
+        "alt": "A painted violin and bow hang over curling sheet music on a dark green door.",
+        "source_url": "https://api.nga.gov/iiif/e8bb571a-a90d-45fa-8589-cd98b4f952a4/full/%21800%2C800/0/default.jpg",
+        "verified_at": "2026-11-30T23:05:53.302Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.nga.gov/artworks/79531-old-violin",
+          "note": "William Michael Harnett, National Gallery of Art, Washington, 1993.15.1. Gallery marks this media as public domain; converted to WebP without cropping."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "illusion",
+            "still life",
+            "painting"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "William Michael Harnett"
+          ],
+          "platform": [
+            "National Gallery of Art"
+          ],
+          "discovery": [
+            "Original collection or text"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-30T23:05:53.302Z",
+          "note": "Object record and its linked public-domain image opened; the full image decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nga.gov/artworks/79531-old-violin",
+          "label": "Original source"
+        }
+      ]
+    },
+    {
+      "id": "carroll-alice-1866-chapter-one",
+      "type": "article",
+      "title": "Down the Rabbit-Hole",
+      "summary": "Read the first chapter of Lewis Carroll’s Alice’s Adventures in Wonderland in an 1866 edition. The fall is long enough to notice cupboards and shelves along the way.",
+      "comment": "The rabbit gets her through the entrance. The furniture makes the fall strange.",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/Alice%27s_Adventures_in_Wonderland_(1866)/Chapter_1",
+      "keywords": [
+        "fiction",
+        "Victorian literature"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "fiction",
+            "Victorian literature"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Lewis Carroll"
+          ],
+          "platform": [
+            "Wikisource"
+          ],
+          "discovery": [
+            "Original collection or text"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-30T23:05:53.302Z",
+          "note": "The chapter page opened and its text was verified. This pick is for the text, not an illustrated preview or audio playback."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://en.wikisource.org/wiki/Alice%27s_Adventures_in_Wonderland_(1866)/Chapter_1",
+          "label": "Original source"
+        }
+      ]
+    }
+  ]
+}
