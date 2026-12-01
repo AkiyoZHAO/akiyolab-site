@@ -1,0 +1,482 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-02",
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "title": "Where the Water Meets the Land",
+  "intro": "Turn toward the sea in an 1881 panorama, follow a line of foam, then go underwater for a minute.",
+  "items": [
+    {
+      "id": "museum-panorama-mesdag-scheveningen-1881",
+      "type": "interactive",
+      "title": "Panorama of Scheveningen",
+      "summary": "Look around an enormous circular painting of a Dutch seaside village in 1881.",
+      "comment": "Start with the rooftops, then turn until you find the sea.",
+      "language": "en",
+      "url": "https://panorama-mesdag.nl/en/#/micrio/explore",
+      "keywords": [
+        "seaside",
+        "panorama",
+        "1881"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "seaside",
+            "panorama",
+            "1881"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "explore"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Hendrik Willem Mesdag and collaborators"
+          ],
+          "platform": [
+            "Museum Panorama Mesdag"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "unverified",
+          "checked_at": "2026-12-01T23:07:11.328Z",
+          "note": "The museum entry and original painting detail opened; panorama gestures were not verified."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://panorama-mesdag.nl/en/see-and-do/exhibitions/panorama-of-scheveningen/",
+          "label": "Museum record for the 1881 panorama"
+        },
+        {
+          "url": "https://www.q42.nl/en/work/panorama-mesdag-interactive",
+          "label": "Tour maker explains the interactive viewer"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Mesdag-Scheveningen.png",
+          "label": "Public-domain status of this exact painted detail"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-02-mesdag.webp",
+        "kind": "source-image",
+        "alt": "A painted view over the clustered roofs of Scheveningen from the dunes.",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mesdag-Scheveningen.png",
+        "verified_at": "2026-12-01T23:07:11.328Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://commons.wikimedia.org/wiki/File:Mesdag-Scheveningen.png",
+          "note": "Hendrik Willem Mesdag, Panorama of Scheveningen, 1881. Faithful public-domain reproduction via Wikimedia Commons; converted to WebP."
+        }
+      }
+    },
+    {
+      "id": "met-homer-northeaster-11130",
+      "type": "article",
+      "title": "Northeaster",
+      "summary": "Winslow Homer painted a winter storm off Maine, then removed two people and made the spray bigger.",
+      "comment": "He edited out the audience. Now it’s just you and the wave.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/11130",
+      "keywords": [
+        "storm",
+        "Maine",
+        "oil painting"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "storm",
+            "Maine",
+            "oil painting"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Winslow Homer"
+          ],
+          "platform": [
+            "The Met"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-01T23:07:11.328Z",
+          "note": "Met collection record inspected; the exact Open Access reproduction downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/11130",
+          "label": "The painting and the two figures Homer removed"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/11130",
+          "label": "Source image and public-domain flag"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-02-homer.webp",
+        "kind": "source-image",
+        "alt": "A wall of white spray rises over dark rocks and blue-green waves.",
+        "source_url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT1545.jpg",
+        "verified_at": "2026-12-01T23:07:11.328Z",
+        "rights": {
+          "basis": "license",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "Winslow Homer, Northeaster, The Met, 10.64.5, Open Access CC0. Converted to WebP without cropping."
+        }
+      }
+    },
+    {
+      "id": "noaa-meno-humpback-song",
+      "type": "audio",
+      "title": "A Minute Underwater",
+      "summary": "A 55-second recording of humpback whale song from NOAA’s underwater sound collection.",
+      "comment": "Give it a few seconds. The next sound isn’t quite what the first one promises.",
+      "language": "en",
+      "url": "https://www.fisheries.noaa.gov/s3/2023-04/Meno-song-NOAA-PAGroup-13-humpback-clip.mp3",
+      "keywords": [
+        "whales",
+        "hydrophone",
+        "ocean sound"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature"
+          ],
+          "topic": [
+            "whales",
+            "hydrophone",
+            "ocean sound"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "NOAA Fisheries"
+          ],
+          "platform": [
+            "NOAA Fisheries"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-01T23:07:11.328Z",
+          "note": "NOAA's linked original MP3 downloaded and decoded; duration 54.79 seconds. Device playback was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+          "label": "NOAA’s recording index and humpback entry"
+        },
+        {
+          "url": "https://www.fisheries.noaa.gov/s3/2023-04/Meno-song-NOAA-PAGroup-13-humpback-clip.mp3",
+          "label": "Original 55-second NOAA audio file"
+        }
+      ]
+    },
+    {
+      "id": "met-hiroshige-whirlpools-awa-45025",
+      "type": "article",
+      "title": "The Whirlpools of Awa",
+      "summary": "Hiroshige spreads the waters off Awa across three woodblock prints from 1857.",
+      "comment": "Try following one line of foam across the seams.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/45025",
+      "keywords": [
+        "whirlpools",
+        "woodblock",
+        "Japan"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "whirlpools",
+            "woodblock",
+            "Japan"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Utagawa Hiroshige"
+          ],
+          "platform": [
+            "The Met"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-01T23:07:11.328Z",
+          "note": "Met collection record inspected; the exact Open Access triptych reproduction downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/45025",
+          "label": "The full three-panel print"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/45025",
+          "label": "Source image and public-domain flag"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-02-awa.webp",
+        "kind": "source-image",
+        "alt": "Three joined prints show white foam curving around rocks beneath a distant mountain coast.",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP146864.jpg",
+        "verified_at": "2026-12-01T23:07:11.328Z",
+        "rights": {
+          "basis": "license",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "Utagawa Hiroshige, The Whirlpools of Awa, The Met, JP2834a–c, Open Access CC0. Converted to WebP without cropping."
+        }
+      }
+    },
+    {
+      "id": "rnli-grace-darling-forfarshire-1838",
+      "type": "article",
+      "title": "Grace Darling Rows Out",
+      "summary": "The RNLI recounts how a lighthouse keeper’s daughter and her father reached the wreck of the Forfarshire in a rowing boat in 1838.",
+      "comment": "The rock was only part of the problem. They also had to get back.",
+      "language": "en",
+      "url": "https://rnli.org/about-us/our-history/timeline/1838-grace-darling",
+      "keywords": [
+        "lighthouse",
+        "rescue",
+        "1838"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "history"
+          ],
+          "topic": [
+            "lighthouse",
+            "rescue",
+            "1838"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Royal National Lifeboat Institution"
+          ],
+          "platform": [
+            "RNLI"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-01T23:07:11.328Z",
+          "note": "The RNLI timeline opened and the readable rescue account was checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://rnli.org/about-us/our-history/timeline/1838-grace-darling",
+          "label": "RNLI account of the two rescue trips"
+        },
+        {
+          "url": "https://rnli.org/news-and-media/2018/july/06/rnli-grace-darling-museum-to-showcase-recently-rediscovered-artefacts",
+          "label": "The museum’s account of William Darling’s journal"
+        }
+      ]
+    },
+    {
+      "id": "noaa-intertidal-monterey-bay",
+      "type": "article",
+      "title": "The Sea’s Spare Room",
+      "summary": "NOAA shows how a rocky shore changes from strip to strip as the tide rises and falls.",
+      "comment": "Look past the breakers to the still little patch reflecting the sky.",
+      "language": "en",
+      "url": "https://oceanservice.noaa.gov/facts/intertidal-zone.html",
+      "keywords": [
+        "tide pools",
+        "rocky shore",
+        "Monterey Bay"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature"
+          ],
+          "topic": [
+            "tide pools",
+            "rocky shore",
+            "Monterey Bay"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look and read"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "NOAA National Ocean Service"
+          ],
+          "platform": [
+            "NOAA"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-01T23:07:11.328Z",
+          "note": "NOAA explainer and its Monterey Bay tide-pool photograph opened; the original photograph decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/intertidal-zone.html",
+          "label": "Original NOAA explainer and photograph"
+        },
+        {
+          "url": "https://oceanservice.noaa.gov/about/faq.html",
+          "label": "National Ocean Service reuse terms"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-02-tide.webp",
+        "kind": "source-image",
+        "alt": "A still tide pool reflects blue sky between dark rocks and green seaweed, with surf beyond.",
+        "source_url": "https://oceanservice.noaa.gov/facts/intertidal-zone.jpg",
+        "verified_at": "2026-12-01T23:07:11.328Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://oceanservice.noaa.gov/about/faq.html",
+          "note": "NOAA National Ocean Service, Monterey Bay National Marine Sanctuary tide-pool photograph. No third-party credit is listed; resized and converted to WebP."
+        }
+      }
+    }
+  ]
+}
