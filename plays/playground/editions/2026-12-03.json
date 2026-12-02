@@ -1,0 +1,482 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-03",
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "title": "Not Quite a Field Guide",
+  "intro": "A rhino in armor, a flamingo bent into a question mark, and two children peering into a bowl.",
+  "items": [
+    {
+      "id": "met-durer-rhinoceros-356497",
+      "type": "article",
+      "title": "A Rhino in Borrowed Armor",
+      "summary": "Dürer made this 1515 woodcut without seeing the rhinoceros. He gave it armor-like plates and an extra horn on its back.",
+      "comment": "Look between the shoulders. That little horn was Dürer’s, not the rhino’s.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/356497",
+      "keywords": [
+        "woodcut",
+        "rhinoceros",
+        "1515"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "woodcut",
+            "rhinoceros",
+            "1515"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Albrecht Dürer"
+          ],
+          "platform": [
+            "The Met"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-02T23:02:39.552Z",
+          "note": "The museum record opened and its public-domain image downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/356497",
+          "label": "The Met’s exact impression (19.73.159)"
+        },
+        {
+          "url": "https://www.nga.gov/artworks/47903-rhinoceros",
+          "label": "NGA on the imaginary armor and extra horn"
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "label": "The Met’s CC0 policy"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-03-rhino.webp",
+        "kind": "source-image",
+        "alt": "Black-ink woodcut of a rhinoceros with patterned armor-like plates and a small horn between the shoulders.",
+        "source_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/356497/761871/main-image",
+        "verified_at": "2026-12-02T23:02:39.552Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/356497",
+          "note": "Albrecht Dürer, The Rhinoceros (1515), The Metropolitan Museum of Art, Gift of Junius Spencer Morgan, 1919. Open Access (CC0); resized and converted to WebP."
+        }
+      }
+    },
+    {
+      "id": "met-merian-capers-gorse-beetle-399922",
+      "type": "article",
+      "title": "Find the Red Beetle",
+      "summary": "Merian’s 1693 watercolor sets a caper and a sprig of gorse apart, with a tiny red beetle among the leaves.",
+      "comment": "The two plants get all the room. The beetle gets the best seat.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/399922",
+      "keywords": [
+        "watercolor",
+        "beetle",
+        "botany"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "watercolor",
+            "beetle",
+            "botany"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Maria Sibylla Merian"
+          ],
+          "platform": [
+            "The Met"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-02T23:02:39.552Z",
+          "note": "The museum record opened and its public-domain image downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/399922",
+          "label": "The Met’s watercolor record and curatorial notes"
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "label": "The Met’s CC0 policy"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-03-merian.webp",
+        "kind": "source-image",
+        "alt": "Two slender flowering sprigs on pale vellum, with a small red beetle on the left plant.",
+        "source_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/399922/772931/main-image",
+        "verified_at": "2026-12-02T23:02:39.552Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/399922",
+          "note": "Maria Sibylla Merian, Study of Capers, Gorse, and a Beetle (1693), The Metropolitan Museum of Art. Open Access (CC0); resized and converted to WebP."
+        }
+      }
+    },
+    {
+      "id": "nga-havell-audubon-american-flamingo-32572",
+      "type": "article",
+      "title": "The Flamingo Folds In Half",
+      "summary": "Robert Havell’s 1838 print after John James Audubon shows a flamingo lowering its head almost to its feet. Tiny drawings above show the bill and foot.",
+      "comment": "It’s a remarkably graceful way to fit a very tall bird on a page.",
+      "language": "en",
+      "url": "https://www.nga.gov/artworks/32572-american-flamingo",
+      "keywords": [
+        "flamingo",
+        "printmaking",
+        "field guide"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "flamingo",
+            "printmaking",
+            "field guide"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Robert Havell Jr., after John James Audubon"
+          ],
+          "platform": [
+            "National Gallery of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-02T23:02:39.552Z",
+          "note": "The gallery record opened and its public-domain image downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nga.gov/artworks/32572-american-flamingo",
+          "label": "The NGA’s plate 431 and image rights"
+        },
+        {
+          "url": "https://www.nga.gov/terms-and-notices#open-access-policy-for-images-of-works-of-art-presumed-in-the-public-domain",
+          "label": "NGA open access policy"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-03-flamingo.webp",
+        "kind": "source-image",
+        "alt": "A deep pink flamingo bends its long neck toward shallow water; small anatomical studies sit above.",
+        "source_url": "https://api.nga.gov/iiif/bd772828-3571-450c-a79e-bb547c8ec9c1/full/%21800%2C800/0/default.jpg",
+        "verified_at": "2026-12-02T23:02:39.552Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.nga.gov/artworks/32572-american-flamingo",
+          "note": "Robert Havell Jr., after John James Audubon, American Flamingo (1838). Courtesy National Gallery of Art, Washington. Open Access (CC0); resized and converted to WebP."
+        }
+      }
+    },
+    {
+      "id": "macaulay-flamingo-gerrit-vyn-172484",
+      "type": "audio",
+      "title": "The Flamingo Is Not So Elegant Out Loud",
+      "summary": "Gerrit Vyn recorded American flamingo calls in Yucatán in July 2013. Find his clip in Cornell’s Sounds list.",
+      "comment": "Look at the print first. Then hear what that beak actually does.",
+      "language": "en",
+      "url": "https://www.allaboutbirds.org/guide/American_Flamingo/sounds",
+      "keywords": [
+        "flamingo",
+        "field recording",
+        "Yucatán"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature"
+          ],
+          "topic": [
+            "flamingo",
+            "field recording",
+            "Yucatán"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Gerrit Vyn"
+          ],
+          "platform": [
+            "Cornell Lab / Macaulay Library"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-02T23:02:39.552Z",
+          "note": "Cornell’s sounds page opened and its recording asset 172484 returned an MP3. In-page playback was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.allaboutbirds.org/guide/American_Flamingo/sounds",
+          "label": "Cornell’s original sounds page with recording links"
+        },
+        {
+          "url": "https://www.macaulaylibrary.org/guide-to-bird-sounds/track-list/",
+          "label": "Macaulay Library verifies recordist, location, date, and catalog number"
+        }
+      ]
+    },
+    {
+      "id": "met-kyosai-children-with-goldfish-54624",
+      "type": "article",
+      "title": "Two Children and a Bowl",
+      "summary": "Kawanabe Kyōsai painted this silk album leaf around 1887. Two children lean over a bowl of goldfish.",
+      "comment": "Try following just the little rings on the water.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/54624",
+      "keywords": [
+        "goldfish",
+        "silk painting",
+        "Japan"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "goldfish",
+            "silk painting",
+            "Japan"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Kawanabe Kyōsai"
+          ],
+          "platform": [
+            "The Met"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-02T23:02:39.552Z",
+          "note": "The museum record opened and its public-domain image downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/54624",
+          "label": "The Met’s album leaf and image rights"
+        },
+        {
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "label": "The Met’s CC0 policy"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-03-goldfish.webp",
+        "kind": "source-image",
+        "alt": "Two children lean close over a round basin of water in an ink-and-color painting on silk.",
+        "source_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/54624/169504/main-image",
+        "verified_at": "2026-12-02T23:02:39.552Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/54624",
+          "note": "Kawanabe Kyōsai, Two Children Playing with Goldfish (ca. 1887), The Metropolitan Museum of Art. Open Access (CC0); resized and converted to WebP."
+        }
+      }
+    },
+    {
+      "id": "kipling-just-so-rhinoceros-got-his-skin",
+      "type": "article",
+      "title": "A Rhino’s Very Itchy Coat",
+      "summary": "In Kipling’s tall tale, a rhinoceros can take off its skin like a coat. A stolen cake is the reason it never fits again.",
+      "comment": "Two explanations for rhino folds today. This one involves currants.",
+      "language": "en",
+      "url": "https://www.kiplingsociety.co.uk/tale/rk_rhino.htm",
+      "keywords": [
+        "short story",
+        "rhinoceros",
+        "folktale"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "short story",
+            "rhinoceros",
+            "folktale"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": []
+        },
+        "source": {
+          "creator": [
+            "Rudyard Kipling"
+          ],
+          "platform": [
+            "The Kipling Society"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-02T23:02:39.552Z",
+          "note": "The original story text opened on the Kipling Society page; its optional audio was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.kiplingsociety.co.uk/tale/rk_rhino.htm",
+          "label": "The full original story"
+        },
+        {
+          "url": "https://www.kiplingsociety.co.uk/readers-guide/rg_rhino1.htm",
+          "label": "Publication history and background"
+        }
+      ]
+    }
+  ]
+}
