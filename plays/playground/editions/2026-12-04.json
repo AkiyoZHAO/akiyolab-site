@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-04",
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "title": "While the Kettle Boils",
+  "intro": "A tipped cup, a teapot disguised as bamboo, and a kettle with a second career on the tightrope.",
+  "items": [
+    {
+      "id": "getty-liotard-still-life-tea-set-84-pa-57",
+      "type": "article",
+      "title": "Someone Left the Tea Table",
+      "summary": "Liotard painted a tray of porcelain cups, teaspoons and scraps of peel around 1781–83.",
+      "comment": "Start with the tipped cup. The room feels recently occupied.",
+      "url": "https://www.getty.edu/art/collection/object/103RG0",
+      "keywords": [
+        "still life",
+        "porcelain",
+        "tea"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "still life",
+            "porcelain",
+            "tea"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Jean-Étienne Liotard"
+          ],
+          "platform": [
+            "Getty"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-03T23:00:33.352Z",
+          "note": "Getty collection record opened; its CC0-labelled primary image downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.getty.edu/art/collection/object/103RG0",
+          "label": "Original work or text"
+        },
+        {
+          "url": "https://www.getty.edu/projects/open-content-program/",
+          "label": "Getty’s CC0 Open Content policy"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-04-liotard.webp",
+        "alt": "A dark still life with patterned cups and saucers, a teapot, and scattered scraps of peel.",
+        "kind": "source-image",
+        "source_url": "https://media.getty.edu/iiif/image/4bab9e19-d286-44a2-9ccb-6099af1d967b/full/!1100,1100/0/default.jpg",
+        "verified_at": "2026-12-03T23:00:33.352Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.getty.edu/art/collection/object/103RG0",
+          "note": "Jean-Étienne Liotard, Still Life: Tea Set, c. 1781–83, Getty Museum, 84.PA.57. CC0 via Getty Open Content. Resized and converted to WebP."
+        }
+      }
+    },
+    {
+      "id": "met-donyu-raku-teabowl-62900",
+      "type": "article",
+      "title": "A Bowl with a Foamy Rim",
+      "summary": "A black Raku teabowl by Dōnyū, made around 1650, has a shiny glaze and an uneven, frothy-looking edge.",
+      "comment": "The brightest thing here is just the window of light on the glaze.",
+      "url": "https://www.metmuseum.org/art/collection/search/62900",
+      "keywords": [
+        "Raku",
+        "glaze",
+        "Japan"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "craft"
+          ],
+          "topic": [
+            "Raku",
+            "glaze",
+            "Japan"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Raku Dōnyū"
+          ],
+          "platform": [
+            "The Met"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-03T23:00:33.352Z",
+          "note": "Museum record and Open Access API checked; the API’s exact primary image downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/62900",
+          "label": "Original work or text"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/62900",
+          "label": "Open Access record 17.118.76"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-04-bowl.webp",
+        "alt": "A shiny black tea bowl with a low foot and an uneven rim on a pale background.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/original/37275.jpg",
+        "verified_at": "2026-12-03T23:00:33.352Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "Raku Dōnyū, Teabowl, c. 1650, The Met, Rogers Fund, 1917. CC0. Resized and converted to WebP."
+        }
+      }
+    },
+    {
+      "id": "met-bamboo-stalk-teapot-52898",
+      "type": "article",
+      "title": "A Teapot Dressed as Bamboo",
+      "summary": "This 18th-century Jingdezhen porcelain teapot borrows its shape from a bundle of bamboo stalks.",
+      "comment": "The handle and spout interrupt the disguise just enough to give it away.",
+      "url": "https://www.metmuseum.org/art/collection/search/52898",
+      "keywords": [
+        "Jingdezhen",
+        "porcelain",
+        "bamboo"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "craft"
+          ],
+          "topic": [
+            "Jingdezhen",
+            "porcelain",
+            "bamboo"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unrecorded Jingdezhen maker"
+          ],
+          "platform": [
+            "The Met"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-03T23:00:33.352Z",
+          "note": "Museum record and Open Access API checked; the API’s exact primary image downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/52898",
+          "label": "Original work or text"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/52898",
+          "label": "Open Access record 24.80.255a, b"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-04-pot.webp",
+        "alt": "A green porcelain teapot shaped like upright bamboo stems, with a pale handle and spout.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/original/24_80_255ab_S1_sf.jpg",
+        "verified_at": "2026-12-03T23:00:33.352Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "Teapot in the shape of bamboo stalks, Qing dynasty, The Met, Bequest of Mary Clark Thompson, 1923. CC0. Resized and converted to WebP."
+        }
+      }
+    },
+    {
+      "id": "commons-luisalvaz-tea-kettle-whistle",
+      "type": "audio",
+      "title": "Forty Seconds with a Kettle",
+      "summary": "Luisalvaz recorded a whistling tea kettle. The clip runs for about 40 seconds.",
+      "comment": "A kitchen timer with absolutely no indoor voice.",
+      "url": "https://commons.wikimedia.org/wiki/File:Tea_kettle_whistle.ogg",
+      "keywords": [
+        "field recording",
+        "kettle",
+        "40 seconds"
+      ],
+      "language": "und",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "everyday sound"
+          ],
+          "topic": [
+            "field recording",
+            "kettle",
+            "40 seconds"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "40 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Luisalvaz"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-03T23:00:33.352Z",
+          "note": "File page and original audio fetched; the file was identified as 40.49 seconds of Vorbis audio. In-page playback was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Tea_kettle_whistle.ogg",
+          "label": "Original work or text"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Tea_kettle_whistle.ogg",
+          "label": "Original 40-second audio"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "label": "Original recording license (CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "id": "okakura-book-of-tea-the-tearoom",
+      "type": "article",
+      "title": "The Room with One Thing to Look At",
+      "summary": "In chapter IV of The Book of Tea (1906), Okakura describes a tearoom arranged around a few carefully chosen objects.",
+      "comment": "Read the paragraph about not putting a painting of flowers next to real flowers. He has a point.",
+      "url": "https://standardebooks.org/ebooks/okakura-kakuzo/the-book-of-tea/text/chapter-4",
+      "keywords": [
+        "essay",
+        "tearoom",
+        "1906"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "essay",
+            "tearoom",
+            "1906"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short read"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Okakura Kakuzō"
+          ],
+          "platform": [
+            "Standard Ebooks"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-03T23:00:33.352Z",
+          "note": "The accessible chapter HTML and the matching passage were checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://standardebooks.org/ebooks/okakura-kakuzo/the-book-of-tea/text/chapter-4",
+          "label": "Original work or text"
+        },
+        {
+          "url": "https://www.loc.gov/item/2019299129/",
+          "label": "Library of Congress edition record"
+        }
+      ]
+    },
+    {
+      "id": "kyoto-national-museum-bunbuku-tea-kettle",
+      "type": "article",
+      "title": "The Kettle That Walks a Tightrope",
+      "summary": "Kyoto National Museum opens its kettle essay with two versions of a tanuki folktale, then explains why a kettle made such a good disguise.",
+      "comment": "You can stop after the story. Or stay for the medieval tea-tasting game.",
+      "url": "https://www.kyohaku.go.jp/eng/learn/home/dictio/kinkou/cha/",
+      "keywords": [
+        "folktale",
+        "tanuki",
+        "Japan"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "folklore"
+          ],
+          "topic": [
+            "folktale",
+            "tanuki",
+            "Japan"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short read"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Kyoto National Museum"
+          ],
+          "platform": [
+            "Kyoto National Museum"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-03T23:00:33.352Z",
+          "note": "The original English essay opened; both the folktale and the tea-tasting passage were checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.kyohaku.go.jp/eng/learn/home/dictio/kinkou/cha/",
+          "label": "Original work or text"
+        }
+      ]
+    }
+  ]
+}
