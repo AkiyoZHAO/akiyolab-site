@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-05",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "title": "Leave a Few Footprints",
+  "intro": "Set a snowy village to dusk, find a sled on a Dutch river, and listen to what snow sounds like underfoot.",
+  "items": [
+    {
+      "id": "village-world-winter-snow",
+      "type": "interactive",
+      "title": "Put a Snowy Village to Bed",
+      "summary": "Village World opens on a snowy hillside at 16:30. Move Time of day toward evening to dim the scene.",
+      "comment": "One slider, no errands. Leave the village a little darker than you found it.",
+      "url": "https://hilman2.github.io/village-world/?scene=winter-snow",
+      "keywords": [
+        "snow",
+        "dusk",
+        "miniature"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "creative coding"
+          ],
+          "topic": [
+            "snow",
+            "dusk",
+            "miniature"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "hands-on"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Manuel (hilman2)"
+          ],
+          "platform": [
+            "Village World"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-04T23:05:32.901Z",
+          "note": "Loaded the winter preset and operated Time of day in desktop Chromium and phone-width touch emulation; the scene clock changed on both."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://hilman2.github.io/village-world/?scene=winter-snow",
+          "label": "Playable winter preset"
+        },
+        {
+          "url": "https://github.com/hilman2/village-world/blob/main/CREDITS.md",
+          "label": "Creator's artwork terms"
+        },
+        {
+          "url": "https://github.com/hilman2/village-world/blob/main/LICENSE",
+          "label": "Full MIT copyright and permission notice"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-05-village-world.webp",
+        "alt": "The creator's rendered winter scene with snowy foothills, a church tower, and a stream.",
+        "kind": "screenshot",
+        "source_url": "https://raw.githubusercontent.com/hilman2/village-world/main/screenshots/winter-snow.png",
+        "verified_at": "2026-12-04T23:05:32.901Z",
+        "rights": {
+          "basis": "license",
+          "url": "https://github.com/hilman2/village-world/blob/main/CREDITS.md",
+          "note": "Copyright (c) 2026 Manuel (hilman2). MIT; full notice included in the image metadata."
+        }
+      }
+    },
+    {
+      "id": "nga-avercamp-frozen-river-2006-11-3",
+      "type": "article",
+      "title": "Find the Sled on the Frozen Ijssel",
+      "summary": "In Avercamp's drawing from around 1626, a Dutch river is a playground of skaters, sleds and tiny dogs.",
+      "comment": "Look for the horse-drawn sled, then pull back to that long pale horizon.",
+      "url": "https://www.nga.gov/artworks/75822-winter-games-frozen-river-ijssel",
+      "keywords": [
+        "ice skating",
+        "Dutch drawing",
+        "winter"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "ice skating",
+            "Dutch drawing",
+            "winter"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Hendrick Avercamp"
+          ],
+          "platform": [
+            "National Gallery of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-04T23:05:32.901Z",
+          "note": "Museum page and official image verified. Opened the zoom controls at phone width and tapped Zoom In; the full-resolution zoom image was not confirmed."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nga.gov/artworks/75822-winter-games-frozen-river-ijssel",
+          "label": "Collection record, credit line and public-domain statement"
+        },
+        {
+          "url": "https://api.nga.gov/iiif/5674378e-2d5e-4dda-b2df-315003615fec/full/%21800%2C800/0/default.jpg",
+          "label": "Official whole-image preview"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-05-avercamp.webp",
+        "alt": "People play and travel on a pale frozen river, with low buildings and boats on the horizon.",
+        "kind": "source-image",
+        "source_url": "https://api.nga.gov/iiif/5674378e-2d5e-4dda-b2df-315003615fec/full/%21800%2C800/0/default.jpg",
+        "verified_at": "2026-12-04T23:05:32.901Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.nga.gov/artworks/75822-winter-games-frozen-river-ijssel",
+          "note": "Hendrick Avercamp, National Gallery of Art, Woodner Collection, Gift of Andrea Woodner. Public domain."
+        }
+      }
+    },
+    {
+      "id": "free-sounds-library-crunchy-snow",
+      "type": "audio",
+      "title": "Nineteen Seconds of Crunchy Snow",
+      "summary": "A short sound effect from Free Sounds Library captures the crunch of walking on snow.",
+      "comment": "Start here if your window refuses to provide winter.",
+      "url": "https://commons.wikimedia.org/wiki/File:Crunchy_Snow_Walking_Sound_Effect_-_Human_Sounds.opus",
+      "keywords": [
+        "footsteps",
+        "snow",
+        "sound effect"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "sound"
+          ],
+          "topic": [
+            "footsteps",
+            "snow",
+            "sound effect"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "19 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Free Sounds Library"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-04T23:05:32.901Z",
+          "note": "Opened the file page and downloaded the original Opus; it decoded as 19 seconds of audio. The clip is linked, not republished."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Crunchy_Snow_Walking_Sound_Effect_-_Human_Sounds.opus",
+          "label": "Creator credit and audio player"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Crunchy_Snow_Walking_Sound_Effect_-_Human_Sounds.opus",
+          "label": "Original Opus file"
+        }
+      ]
+    },
+    {
+      "id": "met-buhot-winter-in-paris-17-21-5",
+      "type": "article",
+      "title": "Winter in Paris, in Ink",
+      "summary": "Félix-Hilaire Buhot made this winter print in 1879, using etching, drypoint and other printmaking techniques.",
+      "comment": "A much messier kind of snow day. Look at the marks around the edges before the center.",
+      "url": "https://www.metmuseum.org/art/collection/search/386068",
+      "keywords": [
+        "Paris",
+        "printmaking",
+        "snow"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "Paris",
+            "printmaking",
+            "snow"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Félix-Hilaire Buhot"
+          ],
+          "platform": [
+            "The Met"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-04T23:05:32.901Z",
+          "note": "Opened the Met object page and decoded the official public-domain image."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/386068",
+          "label": "Met object 17.21.5 and exact public-domain marking"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/386068/1928746/main-image",
+          "label": "Met's image of this impression"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-05-buhot.webp",
+        "alt": "A black-and-white winter street scene in Paris with small sketches around its margins.",
+        "kind": "source-image",
+        "source_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/386068/1928746/main-image",
+        "verified_at": "2026-12-04T23:05:32.901Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/386068",
+          "note": "Félix-Hilaire Buhot, The Metropolitan Museum of Art, Gift of David Keppel, 1917. Public domain."
+        }
+      }
+    },
+    {
+      "id": "thoreau-a-winter-walk-1843",
+      "type": "article",
+      "title": "A Winter Walk",
+      "summary": "Thoreau starts his 1843 essay indoors, with frost on the panes and a floor that creaks on the way to the window.",
+      "comment": "Read as far as the front door. You can decide there whether to go out with him.",
+      "url": "https://www.gutenberg.org/cache/epub/9846/pg9846-images.html#chap05",
+      "keywords": [
+        "walking",
+        "nature writing",
+        "winter"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "walking",
+            "nature writing",
+            "winter"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes to try"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Henry David Thoreau"
+          ],
+          "platform": [
+            "Project Gutenberg"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-04T23:05:32.901Z",
+          "note": "Opened the digitized text and verified the chapter anchor and the opening passage."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/9846/pg9846-images.html#chap05",
+          "label": "Full text of the essay, chapter anchor"
+        }
+      ]
+    },
+    {
+      "id": "nsidc-why-quiet-after-snow",
+      "type": "article",
+      "title": "Why Does Snow Turn the Volume Down?",
+      "summary": "Fresh snow absorbs sound. Melt it and let it refreeze, and the harder surface can reflect sound instead.",
+      "comment": "The shortest explanation here. It makes the footstep clip sound a little different.",
+      "url": "https://nsidc.org/learn/parts-cryosphere/snow/quick-facts-about-snow#why-is-it-so-quiet-after-it-snows",
+      "keywords": [
+        "snow",
+        "sound",
+        "acoustics"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "science"
+          ],
+          "topic": [
+            "snow",
+            "sound",
+            "acoustics"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "National Snow and Ice Data Center"
+          ],
+          "platform": [
+            "NSIDC"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-04T23:05:32.901Z",
+          "note": "Opened the NSIDC page and verified the snow-and-sound section; no image reused."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://nsidc.org/learn/parts-cryosphere/snow/quick-facts-about-snow#why-is-it-so-quiet-after-it-snows",
+          "label": "NSIDC explanation of fresh snow versus refrozen ice"
+        }
+      ]
+    }
+  ]
+}
