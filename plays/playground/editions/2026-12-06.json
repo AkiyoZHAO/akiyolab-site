@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-06",
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "title": "Before the Melody",
+  "intro": "Four spare bars, a harmonica that sounds like a train, and a call that travels across Lake Superior.",
+  "items": [
+    {
+      "id": "satie-gymnopedie-1-playable-score",
+      "type": "interactive",
+      "title": "Wait for Satie’s Melody",
+      "summary": "Press Play on Gymnopédie No. 1. A low note and a chord take turns for four bars before the melody comes in.",
+      "comment": "The first four bars are almost a whole room on their own.",
+      "url": "https://piano.org/songs/gymnopedie-no-1/",
+      "keywords": [
+        "piano",
+        "playable score",
+        "Satie"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "music"
+          ],
+          "topic": [
+            "piano",
+            "playable score",
+            "Satie"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "hands-on"
+          ],
+          "narrative": [],
+          "consumption": [
+            "30 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Erik Satie"
+          ],
+          "platform": [
+            "piano.org"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-05T23:03:02.892Z",
+          "note": "Pressed Play on desktop and tapped it in 390 px touch emulation. Sample requests succeeded and audio sources started on both."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://piano.org/songs/gymnopedie-no-1/",
+          "label": "Playable score"
+        },
+        {
+          "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37",
+          "label": "Independent score and MIDI for the opening"
+        },
+        {
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b52000852z",
+          "label": "BnF manuscript"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Gymnop%C3%A9die_1_d%27Erik_Satie,_autographe.jpg",
+          "label": "Exact manuscript preview and rights"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-06-satie-autograph.webp",
+        "alt": "First page of Satie’s handwritten score, with red markings and four opening bars before the melody.",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Gymnop%C3%A9die_1_d%27Erik_Satie%2C_autographe.jpg",
+        "verified_at": "2026-12-05T23:03:02.892Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://commons.wikimedia.org/wiki/File:Gymnop%C3%A9die_1_d%27Erik_Satie,_autographe.jpg",
+          "note": "Erik Satie; Bibliothèque nationale de France / Gallica. Public-domain manuscript scan; resized, not cropped."
+        }
+      }
+    },
+    {
+      "id": "deford-bailey-pan-american-blues",
+      "type": "audio",
+      "title": "A Freight Train in a Harmonica",
+      "summary": "In Pan American Blues, DeFord Bailey makes a harmonica sound like a train gathering speed.",
+      "comment": "Start with the rhythm; the locomotive arrives before you notice you were looking for it.",
+      "url": "https://www.countrymusichalloffame.org/hall-of-fame/deford-bailey",
+      "keywords": [
+        "harmonica",
+        "railroad",
+        "archival audio"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "music"
+          ],
+          "topic": [
+            "harmonica",
+            "railroad",
+            "archival audio"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "DeFord Bailey"
+          ],
+          "platform": [
+            "Country Music Hall of Fame and Museum"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-05T23:03:02.892Z",
+          "note": "Museum page loaded; its labeled Pan American Blues audio segment downloaded and decoded to the end. Audio remains on the museum site."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.countrymusichalloffame.org/hall-of-fame/deford-bailey",
+          "label": "Museum player: Pan American Blues"
+        },
+        {
+          "url": "https://loc.gov/static/programs/national-recording-preservation-board/documents/Grand-Ole-Opry_Kingsbury.pdf#page=3",
+          "label": "Library of Congress essay on Bailey’s train imitation"
+        }
+      ]
+    },
+    {
+      "id": "berlin-painter-kithara-amphora-56-171-38",
+      "type": "article",
+      "title": "A Song on the Side of a Jar",
+      "summary": "On an Athenian jar from around 490 BCE, a singer leans back with a kithara, a type of lyre used in public performance.",
+      "comment": "Follow the hanging cloth under the strings. It makes a still figure feel mid-song.",
+      "url": "https://www.metmuseum.org/art/collection/search/254896",
+      "keywords": [
+        "kithara",
+        "Greek pottery",
+        "performance"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "kithara",
+            "Greek pottery",
+            "performance"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Attributed to the Berlin Painter"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-05T23:03:02.892Z",
+          "note": "The collection record and its exact Open Access primary image were retrieved; the file decoded locally."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/254896",
+          "label": "Object 56.171.38 and public-domain label"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/254896",
+          "label": "Met API record for the exact image"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-06-berlin-painter-kithara.webp",
+        "alt": "A red-figure singer with a kithara on a black Athenian terracotta jar.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/gr/original/DP-16774-001.jpg",
+        "verified_at": "2026-12-05T23:03:02.892Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/254896",
+          "note": "Attributed to the Berlin Painter; The Metropolitan Museum of Art, Fletcher Fund, 1956. Public Domain."
+        }
+      }
+    },
+    {
+      "id": "isle-royale-windigo-loon-wail",
+      "type": "audio",
+      "title": "Hear a Loon Answer Back",
+      "summary": "A loon calls off Windigo Dock on Isle Royale; another answers. The 46-second recording is in the park’s Wildlife Soundscape.",
+      "comment": "Find ‘Loon Tremolo and Wail.’ The wavering call sounds less like a bird than a laugh carried over water.",
+      "url": "https://www.nps.gov/isro/learn/wildlife-soundscape.htm",
+      "keywords": [
+        "loon",
+        "Lake Superior",
+        "field recording"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature"
+          ],
+          "topic": [
+            "loon",
+            "Lake Superior",
+            "field recording"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "National Park Service"
+          ],
+          "platform": [
+            "Isle Royale National Park"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-05T23:03:02.892Z",
+          "note": "The NPS page loaded and the audio named under the loon heading downloaded and decoded; no park audio was republished."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nps.gov/isro/learn/wildlife-soundscape.htm",
+          "label": "Original player and field transcript"
+        },
+        {
+          "url": "https://www.nps.gov/nps-audiovideo/audiovideo/f5719a41-eac4-43e6-bf4c-b16500a57cc8.mp3",
+          "label": "Exact source audio"
+        }
+      ]
+    },
+    {
+      "id": "franklin-institute-spinning-glass-explainer",
+      "type": "article",
+      "title": "The Bowls Spin, the Fingers Stay",
+      "summary": "Franklin’s glass armonica turns nested bowls on a rod. Damp fingers touch the rims; bowl size and thickness set the notes.",
+      "comment": "Instead of chasing a note around a wineglass, let the rim come to you.",
+      "url": "https://fi.edu/en/science-and-education/collection/benjamin-franklins-glass-armonica",
+      "keywords": [
+        "glass",
+        "invention",
+        "acoustics"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "design"
+          ],
+          "topic": [
+            "glass",
+            "invention",
+            "acoustics"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "The Franklin Institute"
+          ],
+          "platform": [
+            "The Franklin Institute"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-05T23:03:02.892Z",
+          "note": "Opened and read the museum’s explanation of the nested bowls and foot pedal."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://fi.edu/en/science-and-education/collection/benjamin-franklins-glass-armonica",
+          "label": "Collection explainer: how the mechanism works"
+        }
+      ]
+    },
+    {
+      "id": "john-cage-trust-433-listening",
+      "type": "article",
+      "title": "The Room Gets a Solo",
+      "summary": "In John Cage’s 4′33″, the performer makes no deliberate musical sounds. The sounds already in the room get their turn.",
+      "comment": "Try ten seconds before opening another tab. A fan or a passing bus gets a very good part.",
+      "url": "https://johncage.org/about",
+      "keywords": [
+        "silence",
+        "listening",
+        "John Cage"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "music"
+          ],
+          "topic": [
+            "silence",
+            "listening",
+            "John Cage"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "John Cage Trust"
+          ],
+          "platform": [
+            "John Cage Trust"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-05T23:03:02.892Z",
+          "note": "Trust page loaded and the description of the work was verified. No recording or score is supplied on this card."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://johncage.org/about",
+          "label": "Trust’s description of the work"
+        },
+        {
+          "url": "https://www.moma.org/collection/works/163616",
+          "label": "MoMA’s record of the surviving score"
+        }
+      ]
+    }
+  ]
+}
