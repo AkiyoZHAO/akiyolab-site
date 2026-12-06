@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-07",
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "title": "A City on Paper",
+  "intro": "Start on an imagined canal, stop at a night market, then see what a city leaves out when it becomes a map.",
+  "items": [
+    {
+      "id": "canaletto-imaginary-venice-1971-30-5",
+      "type": "article",
+      "title": "A Venice You Can’t Navigate To",
+      "summary": "Canaletto’s 1741 etching puts boats, ruins and a distant dome into an imagined Venice.",
+      "comment": "Start at the nearest boat and work back to the skyline. No directions required.",
+      "url": "https://www.nga.gov/artworks/52487-imaginary-view-venice",
+      "keywords": [
+        "Venice",
+        "etching",
+        "imaginary city"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "Venice",
+            "etching",
+            "imaginary city"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Canaletto"
+          ],
+          "platform": [
+            "National Gallery of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-06T23:06:00Z",
+          "note": "Opened the gallery record and its zoom viewer in desktop Chromium. The gallery’s exact public-domain image decoded locally."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nga.gov/artworks/52487-imaginary-view-venice",
+          "label": "Collection record or original text"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-07-venice.webp",
+        "alt": "Canaletto’s etched canal, with boats and tall buildings around a far-off dome.",
+        "kind": "source-image",
+        "source_url": "https://api.nga.gov/iiif/ac29b306-e0e2-4a17-925f-5575cd627b58/full/!800,800/0/default.jpg",
+        "verified_at": "2026-12-06T23:06:00Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.nga.gov/artworks/52487-imaginary-view-venice",
+          "note": "Canaletto; National Gallery of Art, Ailsa Mellon Bruce Fund, 1971.30.5. Public Domain; uncropped WebP."
+        }
+      }
+    },
+    {
+      "id": "hiroshige-junkei-night-market-jp1202",
+      "type": "article",
+      "title": "At the Night Market",
+      "summary": "In Hiroshige’s woodblock print from around 1828, people gather around stalls under a dark blue sky.",
+      "comment": "Pick one stall and see where your eye goes next.",
+      "url": "https://www.metmuseum.org/art/collection/search/55120",
+      "keywords": [
+        "Japan",
+        "woodblock print",
+        "night market"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "Japan",
+            "woodblock print",
+            "night market"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Utagawa Hiroshige"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-06T23:06:00Z",
+          "note": "Opened the object page in desktop Chromium. Retrieved and decoded the exact public-domain image named by the Met API."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/55120",
+          "label": "Collection record or original text"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/55120",
+          "label": "Image identity and open-access status"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-07-met.webp",
+        "alt": "Small crowds browse trays and stalls in Hiroshige’s Japanese night-market print.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/original/DP121549.jpg",
+        "verified_at": "2026-12-06T23:06:00Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/55120",
+          "note": "Utagawa Hiroshige; The Metropolitan Museum of Art, Rogers Fund, 1919, JP1202. Public Domain; uncropped WebP."
+        }
+      }
+    },
+    {
+      "id": "turgot-paris-general-map-leventhal",
+      "type": "article",
+      "title": "Paris Before You Turn the Page",
+      "summary": "The overview sheet of the 1739 Turgot map puts a grid over Paris to show how its detailed sheets fit together.",
+      "comment": "Follow the Seine until you cross a sheet boundary. The river has no idea there’s a page break.",
+      "url": "https://commons.wikimedia.org/wiki/File:Turgot_map_of_Paris,_general_map_-_Norman_B._Leventhal_Map_Center.jpg",
+      "keywords": [
+        "Paris",
+        "maps",
+        "Seine"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "cartography"
+          ],
+          "topic": [
+            "Paris",
+            "maps",
+            "Seine"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Louis Bretez and Claude Lucas"
+          ],
+          "platform": [
+            "Wikimedia Commons / Leventhal Map Center"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-06T23:06:00Z",
+          "note": "Opened the Commons file record and downloaded its credited full-frame 960 px image, which decoded locally."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Turgot_map_of_Paris,_general_map_-_Norman_B._Leventhal_Map_Center.jpg",
+          "label": "Collection record or original text"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-07-turgot.webp",
+        "alt": "The Seine winds through the sheet grid on the overview map of eighteenth-century Paris.",
+        "kind": "source-image",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Turgot_map_of_Paris%2C_general_map_-_Norman_B._Leventhal_Map_Center.jpg/960px-Turgot_map_of_Paris%2C_general_map_-_Norman_B._Leventhal_Map_Center.jpg",
+        "verified_at": "2026-12-06T23:06:00Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://commons.wikimedia.org/wiki/File:Turgot_map_of_Paris,_general_map_-_Norman_B._Leventhal_Map_Center.jpg",
+          "note": "Louis Bretez and Claude Lucas; Norman B. Leventhal Map & Education Center at Boston Public Library, via Wikimedia Commons. Public Domain; resized without cropping."
+        }
+      }
+    },
+    {
+      "id": "london-museum-cheapside-market-names",
+      "type": "article",
+      "title": "London’s Streets Still Read Like a Menu",
+      "summary": "Bread Street, Poultry and Honey Lane are clues to the old market around Cheapside.",
+      "comment": "Before numbered shopfronts, a lion or a rose could tell you where to look. Start with ‘Shopping in Cheapside.’",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/cheapside-londons-original-high-street/",
+      "keywords": [
+        "London",
+        "street names",
+        "markets"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "urban history"
+          ],
+          "topic": [
+            "London",
+            "street names",
+            "markets"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "London Museum"
+          ],
+          "platform": [
+            "London Museum"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-06T23:06:00Z",
+          "note": "Opened the museum essay in desktop Chromium and checked its passages on shops, signs and street names."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.londonmuseum.org.uk/collections/london-stories/cheapside-londons-original-high-street/",
+          "label": "Collection record or original text"
+        }
+      ]
+    },
+    {
+      "id": "manhattan-1811-grid-block-widths",
+      "type": "article",
+      "title": "Not Every New York Block Is Equal",
+      "summary": "Manhattan’s 1811 plan gave blocks a consistent north–south dimension but varied their widths from east to west.",
+      "comment": "A numbered grid looks like graph paper until you try walking across it.",
+      "url": "https://thegreatestgrid.mcny.org/greatest-grid/making-the-plan/12",
+      "keywords": [
+        "New York",
+        "street grid",
+        "urban planning"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "urban history"
+          ],
+          "topic": [
+            "New York",
+            "street grid",
+            "urban planning"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Museum of the City of New York"
+          ],
+          "platform": [
+            "The Greatest Grid"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-06T23:06:00Z",
+          "note": "Opened the museum’s public essay and checked its account of block dimensions; this pick links to the reading, not the interactive map."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://thegreatestgrid.mcny.org/greatest-grid/making-the-plan/12",
+          "label": "Collection record or original text"
+        }
+      ]
+    },
+    {
+      "id": "london-transport-museum-tube-map-distance",
+      "type": "article",
+      "title": "The Map That Stretches Central London",
+      "summary": "The Tube diagram enlarges the tangle of lines in the centre and compresses the suburbs so both fit clearly.",
+      "comment": "It’s a map for changing trains, not for deciding how far to walk.",
+      "url": "https://library.ltmuseum.co.uk/portal/Default/en-GB/RecordView/Index/62",
+      "keywords": [
+        "London",
+        "transit",
+        "information design"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "design"
+          ],
+          "topic": [
+            "London",
+            "transit",
+            "information design"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "London Transport Museum"
+          ],
+          "platform": [
+            "London Transport Museum Library"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-06T23:06:00Z",
+          "note": "Opened the museum library’s short explanation about the difference between its route diagram and a geographic map."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://library.ltmuseum.co.uk/portal/Default/en-GB/RecordView/Index/62",
+          "label": "Collection record or original text"
+        },
+        {
+          "url": "https://library.ltmuseum.co.uk/portal/Default/en-GB/RecordView/Index/106",
+          "label": "Library note on Beck’s 1933 diagram"
+        }
+      ]
+    }
+  ]
+}
