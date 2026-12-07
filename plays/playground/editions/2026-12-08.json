@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-08",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "title": "A Seed’s Way Out",
+  "intro": "A print made without a camera, a maple’s little helicopter, and a cucumber going from still life to action shot.",
+  "items": [
+    {
+      "id": "talbot-dandelion-seeds-2004-111",
+      "type": "article",
+      "title": "A Dandelion Without a Camera",
+      "summary": "William Henry Fox Talbot laid dandelion seeds on a light-sensitive copper plate to make this portable little print.",
+      "comment": "Pick a single thread of fluff and follow it. There’s more in here than a whole lawn usually gets you.",
+      "url": "https://www.metmuseum.org/art/collection/search/285342",
+      "keywords": [
+        "dandelion",
+        "photogravure",
+        "early photography"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "dandelion",
+            "photogravure",
+            "early photography"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "William Henry Fox Talbot"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-07T23:06:06Z",
+          "note": "Read the Met’s object record and retrieved and decoded its exact public-domain image."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/285342",
+          "label": "Original work or source text"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-08-talbot.webp",
+        "alt": "Fine dandelion filaments spread across Talbot’s dark photogravure.",
+        "kind": "source-image",
+        "source_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/285342/595957/main-image",
+        "verified_at": "2026-12-07T23:06:06Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/285342",
+          "note": "William Henry Fox Talbot; The Metropolitan Museum of Art, Rogers Fund, 2004, 2004.111. Public Domain; resized to WebP without cropping."
+        }
+      }
+    },
+    {
+      "id": "toulouse-sycamore-maple-samaras-2004-0-461",
+      "type": "article",
+      "title": "The Maple’s Little Helicopters",
+      "summary": "This museum specimen shows the winged fruits of a sycamore maple. Once separated, they can spin as they fall.",
+      "comment": "Look where the weight sits: all the way at one end of each wing.",
+      "url": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_MHNT.BOT.2004.0.461.jpg",
+      "keywords": [
+        "maple",
+        "samara",
+        "flight"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "botany"
+          ],
+          "topic": [
+            "maple",
+            "samara",
+            "flight"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Didier Descouens"
+          ],
+          "platform": [
+            "Muséum de Toulouse via Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-07T23:06:06Z",
+          "note": "Opened the Commons file record and decoded the credited photograph; the linked research abstract explains the spinning descent."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_MHNT.BOT.2004.0.461.jpg",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://authors.library.caltech.edu/records/aa4ac-0vp85",
+          "label": "Research on maple flight"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-08-maple.webp",
+        "alt": "Two brown winged fruits from a sycamore maple on a pale background.",
+        "kind": "source-image",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Acer_pseudoplatanus_MHNT.BOT.2004.0.461.jpg/960px-Acer_pseudoplatanus_MHNT.BOT.2004.0.461.jpg",
+        "verified_at": "2026-12-07T23:06:06Z",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Didier Descouens / Muséum de Toulouse, MHNT.BOT.2004.0.461, via Wikimedia Commons. CC BY-SA 4.0; uncropped, resized WebP under the same license."
+        }
+      }
+    },
+    {
+      "id": "edinburgh-dandelion-humidity-hinge",
+      "type": "article",
+      "title": "A Parachute That Folds in the Rain",
+      "summary": "When it gets damp, a tiny ring of tissue swells and folds the dandelion’s bristles inward. They spread out again in dry air.",
+      "comment": "A rain delay, no weather app required.",
+      "url": "https://biology.ed.ac.uk/news-events/news-2022/how-the-dandelion-decides-when-to-fly",
+      "keywords": [
+        "dandelion",
+        "humidity",
+        "plant movement"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "botany"
+          ],
+          "topic": [
+            "dandelion",
+            "humidity",
+            "plant movement"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "University of Edinburgh School of Biological Sciences"
+          ],
+          "platform": [
+            "University of Edinburgh"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-07T23:06:06Z",
+          "note": "Read the university’s account of the water-sensitive hinge and its reversible movement."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://biology.ed.ac.uk/news-events/news-2022/how-the-dandelion-decides-when-to-fly",
+          "label": "Original work or source text"
+        }
+      ]
+    },
+    {
+      "id": "box-squirting-cucumber-pnas-2410420121",
+      "type": "article",
+      "title": "The Cucumber That Won’t Wait for Wind",
+      "summary": "A ripe squirting cucumber comes off its stem and sends out a jet of seeds. The last row of Figure 1 catches the first 20 milliseconds.",
+      "comment": "Read that row like a four-panel comic. The tiny dots get very busy.",
+      "url": "https://www.pnas.org/doi/full/10.1073/pnas.2410420121",
+      "keywords": [
+        "cucumber",
+        "seed dispersal",
+        "high-speed photography"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "botany"
+          ],
+          "topic": [
+            "cucumber",
+            "seed dispersal",
+            "high-speed photography"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Finn Box and coauthors"
+          ],
+          "platform": [
+            "Proceedings of the National Academy of Sciences"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-07T23:06:06Z",
+          "note": "Checked the open article’s Figure 1 caption and license, cross-checked the account with Oxford, and decoded the figure image. No video playback claimed."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.pnas.org/doi/full/10.1073/pnas.2410420121",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://www.ox.ac.uk/news/2024-11-26-new-study-reveals-explosive-secret-squirting-cucumber",
+          "label": "Oxford’s short explanation"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-08-cucumber.webp",
+        "alt": "Four sets of images show a cucumber plant, a fruit scan, the fruit tilting and a high-speed sequence of seeds leaving it.",
+        "kind": "source-image",
+        "source_url": "https://www.pnas.org/cms/10.1073/pnas.2410420121/asset/268d4651-e65f-4b92-a5e7-2bfb25c84cd3/assets/images/large/pnas.2410420121fig01.jpg",
+        "verified_at": "2026-12-07T23:06:06Z",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "note": "Finn Box et al., PNAS (2024), Figure 1, doi:10.1073/pnas.2410420121. CC BY 4.0; resized to WebP without cropping."
+        }
+      }
+    },
+    {
+      "id": "usfs-cocos-nucifera-ocean-dispersal",
+      "type": "article",
+      "title": "A Coconut Can Take the Slow Boat",
+      "summary": "A U.S. Forest Service account notes that mature coconuts can stay afloat for months and still sprout. People moved them around, too.",
+      "comment": "Jump to ‘Seed Production and Dissemination’ on page 3. The ocean is only half the story.",
+      "url": "https://data.fs.usda.gov/research/pubs/iitf/sm_iitf057%20%20%287%29.pdf#page=3",
+      "keywords": [
+        "coconut",
+        "ocean currents",
+        "seed dispersal"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "botany"
+          ],
+          "topic": [
+            "coconut",
+            "ocean currents",
+            "seed dispersal"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "USDA Forest Service"
+          ],
+          "platform": [
+            "International Institute of Tropical Forestry"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-07T23:06:06Z",
+          "note": "Opened page 3 of the public species account and checked its text on flotation and human transport."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://data.fs.usda.gov/research/pubs/iitf/sm_iitf057%20%20%287%29.pdf#page=3",
+          "label": "Original work or source text"
+        }
+      ]
+    },
+    {
+      "id": "nordgen-svalbard-seed-vault-black-box",
+      "type": "article",
+      "title": "The Arctic Backup That Stays Sealed",
+      "summary": "Svalbard keeps duplicate samples from other seed banks at −18°C. A depositor keeps ownership and can retrieve its own copies.",
+      "comment": "It’s a backup, not a seed shop. And coconuts are among the crops that can’t be banked this way.",
+      "url": "https://seedvault.nordgen.org/Information/Faq",
+      "keywords": [
+        "seed bank",
+        "Svalbard",
+        "crop diversity"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "conservation"
+          ],
+          "topic": [
+            "seed bank",
+            "Svalbard",
+            "crop diversity"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "NordGen"
+          ],
+          "platform": [
+            "Svalbard Global Seed Vault"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-07T23:06:06Z",
+          "note": "Read the operator’s public FAQ and cross-checked storage and depositor rules against the official operations page."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://seedvault.nordgen.org/Information/Faq",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://www.seedvault.no/about/purpose-operations-and-organisation/",
+          "label": "Seed Vault operating and deposit rules"
+        }
+      ]
+    }
+  ]
+}
