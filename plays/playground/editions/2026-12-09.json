@@ -1,0 +1,490 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-09",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "title": "The Moon at the Window",
+  "intro": "Pick a date for the Moon, step into an Edo teahouse, and watch the longest shadows sweep across a crater.",
+  "items": [
+    {
+      "id": "nasa-svs-dial-a-moon-2026",
+      "type": "interactive",
+      "title": "Dial a Moon",
+      "summary": "NASA’s calendar renders the Moon’s phase and tilt for any hour in 2026.",
+      "comment": "Try December 17 at noon UTC, then flip the North Up switch. The craters along the shadow line are the best part.",
+      "url": "https://svs.gsfc.nasa.gov/5587/#media_group_379188",
+      "keywords": [
+        "Moon phases",
+        "craters",
+        "libration"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "astronomy"
+          ],
+          "topic": [
+            "Moon phases",
+            "craters",
+            "libration"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "pick a date"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "NASA Scientific Visualization Studio"
+          ],
+          "platform": [
+            "NASA Goddard"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-08T23:03:27Z",
+          "note": "In a touch-enabled mobile browser simulation, waited for initial load, set December 17 at 12:00 UTC, and switched North Up to South Up. Both exact 730-pixel frames rendered."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://svs.gsfc.nasa.gov/5587/#media_group_379188",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://svs.gsfc.nasa.gov/api/dialamoon/2026-12-17T12:00",
+          "label": "Exact date and frame metadata"
+        },
+        {
+          "url": "https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005587/frames/730x730_1x1_30p/moon.8413.jpg",
+          "label": "Open the December 17 image directly"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-09-dial.webp",
+        "alt": "A rendered partly lit Moon against black, with craters along the shadow line.",
+        "kind": "source-image",
+        "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005587/frames/730x730_1x1_30p/moon.8413.jpg",
+        "verified_at": "2026-12-08T23:02:08Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://science.nasa.gov/svs/svs-help/",
+          "note": "NASA Scientific Visualization Studio; Ernie Wright. Public-domain Dial-A-Moon frame, converted to WebP without cropping."
+        }
+      }
+    },
+    {
+      "id": "toyoharu-moon-viewing-teahouse-met-jp1603",
+      "type": "article",
+      "title": "A Window Seat for the Moon",
+      "summary": "Utagawa Toyoharu’s Edo-period woodblock print sets mid-autumn moon-viewing in and around a teahouse.",
+      "comment": "The moon is smaller than you expect. Spend a moment wandering the verandas before you look up.",
+      "url": "https://www.metmuseum.org/art/collection/search/55767",
+      "keywords": [
+        "moon-viewing",
+        "woodblock print",
+        "teahouse"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "cultural history"
+          ],
+          "topic": [
+            "moon-viewing",
+            "woodblock print",
+            "teahouse"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Utagawa Toyoharu"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-08T23:02:08Z",
+          "note": "Read The Met object record and verified its match to the Open Access API image, JP1603."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/55767",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/55767",
+          "label": "Accession and original image metadata"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-09-tea.webp",
+        "alt": "A broad wooden teahouse with open verandas and a tiny moon above its garden.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP137026.jpg",
+        "verified_at": "2026-12-08T23:02:08Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "Utagawa Toyoharu, The Metropolitan Museum of Art, H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929, JP1603. CC0; converted to WebP."
+        }
+      }
+    },
+    {
+      "id": "eso-earthshine-calcada-eso1210c",
+      "type": "article",
+      "title": "Earth Lights the Other Half",
+      "summary": "The faint glow inside a crescent is sunlight that reflected off Earth before it reached the Moon. ESO’s illustration traces both light paths.",
+      "comment": "The Earth gets to be the lamp for once.",
+      "url": "https://www.eso.org/public/images/eso1210c/",
+      "keywords": [
+        "earthshine",
+        "reflected light",
+        "crescent"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "astronomy",
+            "illustration"
+          ],
+          "topic": [
+            "earthshine",
+            "reflected light",
+            "crescent"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "trace the light"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "ESO/L. Calçada"
+          ],
+          "platform": [
+            "European Southern Observatory"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-08T23:02:08Z",
+          "note": "Opened the original artwork record and decoded ESO’s matching screen image. The image is an illustration, not a telescope photograph."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.eso.org/public/images/eso1210c/",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "label": "CC BY 4.0 license"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-09-earthshine.webp",
+        "alt": "An illustration of light from the Sun reaching the Moon directly and by reflection off Earth.",
+        "kind": "source-image",
+        "source_url": "https://cdn.eso.org/images/screen/eso1210c.jpg",
+        "verified_at": "2026-12-08T23:02:08Z",
+        "rights": {
+          "basis": "license",
+          "url": "https://www.eso.org/public/copyright/",
+          "note": "ESO/L. Calçada. CC BY 4.0; resized and converted to WebP without cropping."
+        }
+      }
+    },
+    {
+      "id": "nasa-svs-shadows-lunar-south-pole-4893",
+      "type": "video",
+      "title": "The Shadows Go Around",
+      "summary": "An 80-second NASA visualization follows two lunar days near the south pole, where low sunlight casts long shadows across the cratered ground.",
+      "comment": "Pick one bright ridge and watch the shadow pass it. This version is silent.",
+      "url": "https://svs.gsfc.nasa.gov/4893/#media_group_317767",
+      "keywords": [
+        "south pole",
+        "shadows",
+        "lunar terrain"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "astronomy"
+          ],
+          "topic": [
+            "south pole",
+            "shadows",
+            "lunar terrain"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "video",
+            "visual"
+          ],
+          "interaction": [
+            "watch"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "NASA Scientific Visualization Studio"
+          ],
+          "platform": [
+            "NASA Goddard"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-08T23:02:08Z",
+          "note": "Opened NASA’s original page and decoded the linked 80-second silent WebM and its matching still."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://svs.gsfc.nasa.gov/4893/#media_group_317767",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004893/moon_spzoom_exr_720p30.webm",
+          "label": "Silent visualization (WebM)"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-09-shadows.webp",
+        "alt": "Deep shadows cut across sunlit craters and ridges near the Moon’s south pole.",
+        "kind": "source-image",
+        "source_url": "https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004893/moon.1500_print.jpg",
+        "verified_at": "2026-12-08T23:02:08Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://science.nasa.gov/svs/svs-help/",
+          "note": "NASA Scientific Visualization Studio; Ernie Wright. Still from the silent visualization, resized to WebP. No soundtrack reproduced."
+        }
+      }
+    },
+    {
+      "id": "nasa-moon-illusion-paper-tube",
+      "type": "article",
+      "title": "The Moon That Won’t Fit the Skyline",
+      "summary": "NASA explains why the low Moon can look huge and suggests a paper tube or two same-zoom photos to check it.",
+      "comment": "Save this for the next time the Moon looks absurdly oversized. The paper tube is the whole experiment.",
+      "url": "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+      "keywords": [
+        "moon illusion",
+        "perception",
+        "try outside"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "perception",
+            "astronomy"
+          ],
+          "topic": [
+            "moon illusion",
+            "perception",
+            "try outside"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "NASA Science"
+          ],
+          "platform": [
+            "NASA Science"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-08T23:02:08Z",
+          "note": "Read NASA’s original explanation and its paper-tube and same-zoom tests; no personal sky observation claimed."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+          "label": "Original work or source text"
+        }
+      ]
+    },
+    {
+      "id": "nasa-top-moon-questions-two-months",
+      "type": "article",
+      "title": "One Moon, Two Kinds of Month",
+      "summary": "The Moon orbits Earth in about 27.3 days, but one new moon to the next takes about 29.5, because Earth also moves around the Sun.",
+      "comment": "Go straight to “Does the Moon take about a month to orbit Earth?” for the two-day mystery.",
+      "url": "https://science.nasa.gov/moon/top-moon-questions/",
+      "keywords": [
+        "lunar month",
+        "orbits",
+        "calendar"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "astronomy"
+          ],
+          "topic": [
+            "lunar month",
+            "orbits",
+            "calendar"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "NASA Science"
+          ],
+          "platform": [
+            "NASA Science"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-08T23:02:08Z",
+          "note": "Read the Moon FAQ section comparing the orbital period with the phase cycle."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://science.nasa.gov/moon/top-moon-questions/",
+          "label": "Original work or source text"
+        }
+      ]
+    }
+  ]
+}
