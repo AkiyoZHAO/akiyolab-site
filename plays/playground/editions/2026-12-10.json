@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-10",
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "title": "When the Fog Comes In",
+  "intro": "Follow a road into Hiroshige’s mist, hear a horn beneath the Golden Gate, and spot a nearly white rainbow.",
+  "items": [
+    {
+      "id": "hiroshige-mishima-jp40",
+      "type": "article",
+      "title": "Morning Mist at Mishima",
+      "summary": "Hiroshige’s woodblock print lets the travelers in the foreground keep their color while the village fades behind them.",
+      "comment": "Follow the road past the gate. The farther you look, the less ink you seem to need.",
+      "url": "https://www.metmuseum.org/art/collection/search/36520",
+      "keywords": [
+        "woodblock print",
+        "mist",
+        "Edo Japan"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "woodblock print",
+            "mist",
+            "Edo Japan"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Utagawa Hiroshige"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-09T23:03:06.618Z",
+          "note": "Read the Met’s object record and checked the Open Access API against the displayed print; the exact image was downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/36520",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/36520",
+          "label": "Open Access object record"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-10-mist.webp",
+        "alt": "Travelers, a gate and dark trees stand out against the nearly blank, misty road.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP122173.jpg",
+        "verified_at": "2026-12-09T23:03:06.618Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/36520",
+          "note": "Utagawa Hiroshige; The Metropolitan Museum of Art, Rogers Fund, 1914, JP40. Public Domain; uncropped WebP."
+        }
+      }
+    },
+    {
+      "id": "nasa-eo-san-francisco-fog-79119",
+      "type": "article",
+      "title": "Fog Takes the Golden Gate",
+      "summary": "A 2012 NASA satellite image catches a tongue of marine fog entering San Francisco Bay from the Pacific.",
+      "comment": "The Bay Bridge is still in view. The Golden Gate is the one under the blanket.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/another-foggy-day-in-san-francisco-79119/",
+      "keywords": [
+        "satellite image",
+        "marine fog",
+        "San Francisco"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "weather",
+            "geography"
+          ],
+          "topic": [
+            "satellite image",
+            "marine fog",
+            "San Francisco"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Jesse Allen and Robert Simmon"
+          ],
+          "platform": [
+            "NASA Earth Observatory"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-09T23:03:06.618Z",
+          "note": "Read NASA’s dated caption and credits, checked the reuse policy, and decoded the exact labeled satellite image."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://science.nasa.gov/earth/earth-observatory/another-foggy-day-in-san-francisco-79119/",
+          "label": "Original work or source text"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-10-gate.webp",
+        "alt": "A white marine layer over the coast and a narrow tongue of fog extending into San Francisco Bay.",
+        "kind": "source-image",
+        "source_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/79000/79119/sanfrancisco_ali_2012229.jpg?w=720&h=720&fit=clip",
+        "verified_at": "2026-12-09T23:03:06.618Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://science.nasa.gov/earth/faq/",
+          "note": "NASA Earth Observatory / Jesse Allen and Robert Simmon, using EO-1 ALI data from the NASA EO-1 team. NASA reuse policy; uncropped WebP."
+        }
+      }
+    },
+    {
+      "id": "heidi-vosu-udukaar-fogbow",
+      "type": "article",
+      "title": "A Rainbow with the Color Turned Down",
+      "summary": "Heidi Võsu photographed a pale fogbow over a track between green fields in October 2025.",
+      "comment": "Give the sky a second. The track points right into the arc.",
+      "url": "https://commons.wikimedia.org/wiki/File:Udukaar._Fogbow.jpg",
+      "keywords": [
+        "fogbow",
+        "field",
+        "Estonia"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "weather",
+            "photography"
+          ],
+          "topic": [
+            "fogbow",
+            "field",
+            "Estonia"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Heidi Võsu"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-09T23:03:06.618Z",
+          "note": "Checked the photographer’s file record, date and CC0 release; downloaded and decoded the exact image."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Udukaar._Fogbow.jpg",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://cloudatlas.wmo.int/fog-bow.html",
+          "label": "WMO Cloud Atlas: fog bow"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-10-bow.webp",
+        "alt": "A faint white arc straddles a straight dirt track between green fields.",
+        "kind": "source-image",
+        "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Udukaar._Fogbow.jpg/960px-Udukaar._Fogbow.jpg",
+        "verified_at": "2026-12-09T23:03:06.618Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "Heidi Võsu, Wikimedia Commons. CC0 1.0; uncropped WebP."
+        }
+      }
+    },
+    {
+      "id": "rtb45-golden-gate-fog-horn-746299",
+      "type": "audio",
+      "title": "Under the Bridge, a Foghorn",
+      "summary": "RTB45 recorded the Golden Gate foghorn from below the south pier. The field recording runs just over three minutes.",
+      "comment": "Start quietly. A bridge you can hear is a different kind of landmark.",
+      "url": "https://freesound.org/people/RTB45/sounds/746299/",
+      "keywords": [
+        "foghorn",
+        "field recording",
+        "Golden Gate"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "sound",
+            "places"
+          ],
+          "topic": [
+            "foghorn",
+            "field recording",
+            "Golden Gate"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "3 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "RTB45"
+          ],
+          "platform": [
+            "Freesound"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-09T23:03:06.618Z",
+          "note": "Opened the uploader’s record and checked its 184-second preview file; the source recording is streamed externally, not republished."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://freesound.org/people/RTB45/sounds/746299/",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://www.goldengate.org/bridge/history-research/bridge-features/foghorns-beacons/",
+          "label": "Bridge district: distinct horn signals"
+        },
+        {
+          "url": "https://cdn.freesound.org/previews/746/746299_2409224-hq.mp3",
+          "label": "Freesound preview audio"
+        }
+      ]
+    },
+    {
+      "id": "mit-park-chile-fog-collectors",
+      "type": "article",
+      "title": "A Net That Catches Fog",
+      "summary": "MIT and Chilean researchers tested meshes that catch windborne droplets and drain the collected water below.",
+      "comment": "Think tennis net, except the points come in drops.",
+      "url": "https://news.mit.edu/2013/how-to-get-fresh-water-out-of-thin-air-0830",
+      "keywords": [
+        "fog harvesting",
+        "mesh",
+        "Chile"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "engineering",
+            "water"
+          ],
+          "topic": [
+            "fog harvesting",
+            "mesh",
+            "Chile"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "3 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "MIT and Pontifical Catholic University of Chile research team"
+          ],
+          "platform": [
+            "MIT News"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-09T23:03:06.618Z",
+          "note": "Read MIT’s account of the Chile field tests and how droplets drain from the mesh."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://news.mit.edu/2013/how-to-get-fresh-water-out-of-thin-air-0830",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://www.oas.org/dsd/publications/Unit/oea59e/ch33.htm",
+          "label": "OAS case study: fog harvesting in Chile"
+        }
+      ]
+    },
+    {
+      "id": "burgess-dawson-redwood-fog-2004",
+      "type": "article",
+      "title": "A Redwood Can Drink Through Its Leaves",
+      "summary": "Experiments found that coast redwood leaves absorb some fog water directly. Fog can also slow water loss from the leaves.",
+      "comment": "A forest can get a drink before anything drips to the ground.",
+      "url": "https://research-repository.uwa.edu.au/en/publications/the-contribution-of-fog-to-the-water-relations-of-sequoia-semperv/",
+      "keywords": [
+        "redwoods",
+        "water uptake",
+        "fog"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "ecology",
+            "plants"
+          ],
+          "topic": [
+            "redwoods",
+            "water uptake",
+            "fog"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Stephen Burgess and Todd Dawson"
+          ],
+          "platform": [
+            "University of Western Australia research repository"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-09T23:03:06.618Z",
+          "note": "Read the authors’ abstract and checked the distinction between direct uptake and reduced water loss."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://research-repository.uwa.edu.au/en/publications/the-contribution-of-fog-to-the-water-relations-of-sequoia-semperv/",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2727584/",
+          "label": "Related experiment across redwood-forest plants"
+        }
+      ]
+    }
+  ]
+}
