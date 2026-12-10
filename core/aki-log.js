@@ -12,10 +12,10 @@ export const eventColumns = [
 export async function queryAkiLogRegistry() {
   await requireOwner();
   const { data, error } = await db.from(registry)
-    .select('registry_version, event_type, label, definition, position, subject_mode, accepts_budget, active')
+    .select('registry_version, event_type, subject_mode, accepts_budget, active')
     .order('registry_version', { ascending: false }).order('position');
   if (error) throw error;
-  if (!data.length) throw new Error('事件类型尚未配置');
+  if (!data.length) throw new Error('No event types are configured.');
   return data;
 }
 

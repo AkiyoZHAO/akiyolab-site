@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -52,64 +52,64 @@
 </head>
 <body>
 <main>
-  <a class="back" href="../../">← 首页</a>
+  <a class="back" href="../../">← Home</a>
   <h1>aki-log</h1>
 
   <div id="gate">
-    <p id="gateStatus" role="status">正在检查登录状态…</p>
-    <a id="login" href="../../auth/" hidden>Owner 登录</a>
+    <p id="gateStatus" role="status">Checking sign-in…</p>
+    <a id="login" href="../../auth/" hidden>Owner sign-in</a>
   </div>
 
   <div id="capture" hidden>
     <form id="entry">
       <fieldset id="fields" disabled>
         <div class="field">
-          <label for="type">事件类型</label>
+          <label for="type">Event type</label>
           <select id="type" required></select>
         </div>
-        <label id="subjectField" hidden>主题
+        <label id="subjectField" hidden>Subject
           <input id="subject" type="text" maxlength="160" autocomplete="off">
         </label>
-        <label id="budgetField" hidden><span id="budgetLabel">计划预算（分钟）</span>
+        <label id="budgetField" hidden><span id="budgetLabel">Budget (min)</span>
           <input id="budget" type="number" min="1" max="2147483647" step="1" inputmode="numeric">
         </label>
         <div class="field">
-          <label for="timeMode">发生时间</label>
+          <label for="timeMode">Event time and source</label>
           <select id="timeMode">
-            <option value="now">现在</option>
-            <option value="earlier">补录 · 指定时间</option>
-            <option value="unknown">补录 · 时间未知</option>
+            <option value="now">manual · now</option>
+            <option value="earlier">backfill · set event time</option>
+            <option value="unknown">backfill · unknown event time</option>
           </select>
         </div>
-        <label id="eventTimeField" hidden>当地日期和时间
+        <label id="eventTimeField" hidden>Event time (local)
           <input id="eventTime" type="datetime-local">
         </label>
         <div class="field" id="loopField">
           <label for="loop">Work Loop</label>
           <select id="loop"></select>
         </div>
-        <label>备注（可选）
+        <label>Note (optional)
           <textarea id="note" rows="2" maxlength="2000"></textarea>
         </label>
         <div class="actions">
-          <button class="primary" type="submit">保存记录</button>
+          <button class="primary" type="submit">Append record</button>
         </div>
       </fieldset>
       <p id="status" class="muted" role="status"></p>
-      <button id="reload" type="button" hidden>重新加载</button>
+      <button id="reload" type="button" hidden>Reload</button>
     </form>
 
     <section id="history" aria-labelledby="historyTitle">
       <div class="toolbar">
-        <h2 id="historyTitle">最近记录</h2>
+        <h2 id="historyTitle">Recent records</h2>
         <div class="actions">
-          <button id="csv" type="button" disabled>导出 CSV</button>
-          <button id="jsonl" type="button" disabled>导出 JSONL</button>
+          <button id="csv" type="button" disabled>Export CSV</button>
+          <button id="jsonl" type="button" disabled>Export JSONL</button>
         </div>
       </div>
       <p id="historyStatus" class="muted" role="status"></p>
       <ol id="records" hidden></ol>
-      <button id="more" type="button" hidden>显示更多</button>
+      <button id="more" type="button" hidden>Show more</button>
     </section>
   </div>
 </main>
