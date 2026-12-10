@@ -3,7 +3,7 @@ import { appendAkiLogEvent, eventColumns, queryAkiLogEvents, queryAkiLogRegistry
 
 const $ = id => document.getElementById(id);
 const form = $('entry');
-const dateTime = new Intl.DateTimeFormat('zh-CN', { dateStyle: 'medium', timeStyle: 'short' });
+const dateTime = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
 const pageLength = 20;
 let events = [];
 let definitions = [];
@@ -29,7 +29,7 @@ function syncFields() {
   $('subject').required = subjectMode === 'required';
   $('budgetField').hidden = $('budget').disabled = !type?.accepts_budget;
   $('budgetLabel').textContent = type?.event_type === 'focus.extend'
-    ? '计划追加（分钟）' : '计划预算（分钟）';
+    ? 'Additional budget (min)' : 'Budget (min)';
   $('eventTimeField').hidden = $('timeMode').value !== 'earlier';
   $('eventTime').disabled = $('eventTimeField').hidden;
   $('eventTime').required = !$('eventTimeField').hidden;
@@ -46,11 +46,11 @@ function renderLoops() {
     return start <= now && start.toDateString() === now.toDateString();
   });
   const options = loops.map(loop => {
-    const label = [loop.subject, loop.event_at ? dateTime.format(new Date(loop.event_at)) : '时间未知']
+    const label = [loop.subject, loop.event_at ? dateTime.format(new Date(loop.event_at)) : 'Unknown event time']
       .filter(Boolean).join(' · ');
     return new Option(label, loop.loop_id);
   });
-  $('loop').replaceChildren(new Option('不关联', ''), ...options);
+  $('loop').replaceChildren(new Option('No loop (null)', ''), ...options);
   if ($('timeMode').value === 'now' && active.length === 1) $('loop').value = active[0].loop_id;
 }
 
@@ -62,15 +62,14 @@ function resetForm() {
 
 function renderRecords() {
   const rows = events.slice(0, visibleCount).map(event => {
-    const type = definitions.find(item => item.registry_version === event.registry_version && item.event_type === event.event_type);
     const title = document.createElement('p');
-    title.textContent = [type?.label ?? event.event_type, event.subject, event.budget_min === null ? '' : `${event.budget_min} 分钟`]
+    title.textContent = [event.event_type, event.subject, event.budget_min === null ? '' : `${event.budget_min} min`]
       .filter(Boolean).join(' · ');
     const details = document.createElement('p');
     details.className = 'muted';
-    const occurred = event.event_at ? dateTime.format(new Date(event.event_at)) : '未知';
+    const occurred = event.event_at ? dateTime.format(new Date(event.event_at)) : 'null';
     const recorded = dateTime.format(new Date(event.recorded_at));
-    details.textContent = `发生 ${occurred} · 记录 ${recorded}${event.source === 'backfill' ? ' · 补录' : ''}`;
+    details.textContent = `event_at ${occurred} · recorded_at ${recorded} · source ${event.source}`;
     const row = document.createElement('li');
     row.append(title, details);
     if (event.note) {
@@ -84,14 +83,14 @@ function renderRecords() {
   $('records').replaceChildren(...rows);
   $('records').hidden = rows.length === 0;
   $('more').hidden = events.length <= visibleCount;
-  $('historyStatus').textContent = events.length ? `${events.length} 条记录` : '暂无记录';
+  $('historyStatus').textContent = events.length ? `${events.length} ${events.length === 1 ? 'record' : 'records'}` : 'No records yet.';
   $('csv').disabled = $('jsonl').disabled = !events.length;
 }
 
 async function load(version) {
   $('fields').disabled = true;
   $('reload').hidden = true;
-  setStatus('正在加载…');
+  setStatus('Loading records…');
   try {
     const [registry, records] = await Promise.all([queryAkiLogRegistry(), queryAkiLogEvents()]);
     if (version !== sessionVersion) return;
@@ -99,15 +98,15 @@ async function load(version) {
     events = records;
     const current = registry[0].registry_version;
     const options = registry.filter(item => item.registry_version === current && item.active)
-      .map(item => new Option(item.label, item.event_type));
-    $('type').replaceChildren(new Option('选择类型', ''), ...options);
+      .map(item => new Option(item.event_type, item.event_type));
+    $('type').replaceChildren(new Option('Select an event type', ''), ...options);
     resetForm();
     renderRecords();
     $('fields').disabled = false;
     setStatus('');
   } catch {
     if (version !== sessionVersion) return;
-    setStatus('加载失败，请重试。', true);
+    setStatus('Could not load records. Try again.', true);
     $('reload').hidden = false;
   }
 }
@@ -126,7 +125,7 @@ function renderSession(session) {
   renderRecords();
   setStatus('');
   $('gate').hidden = Boolean(ownerId);
-  $('gateStatus').textContent = session ? '此页面需要 Owner 权限。' : '登录后即可记录和查看事件。';
+  $('gateStatus').textContent = session ? 'This page requires Owner access.' : 'Sign in to append and view records.';
   $('login').hidden = false;
   $('capture').hidden = !ownerId;
   if (ownerId) void load(version);
@@ -139,12 +138,12 @@ function readDraft() {
   if (mode === 'earlier') {
     const date = new Date($('eventTime').value);
     if (!Number.isFinite(date.getTime()) || date.getTime() > Date.now()) {
-      throw new Error('请选择已经发生的日期和时间。');
+      throw new Error('Choose an event date and time in the past.');
     }
     time = date.toISOString();
   }
   const subject = $('subjectField').hidden ? null : $('subject').value.trim() || null;
-  if (type.subject_mode === 'required' && !subject) throw new Error('请填写主题。');
+  if (type.subject_mode === 'required' && !subject) throw new Error('Enter a subject.');
   return {
     event_type: type.event_type,
     registry_version: type.registry_version,
@@ -184,7 +183,7 @@ form.addEventListener('submit', async event => {
   }
 
   $('fields').disabled = true;
-  setStatus('正在保存…');
+  setStatus('Appending record…');
   try {
     const saved = await appendAkiLogEvent(pending.event);
     if (version !== sessionVersion) return;
@@ -192,11 +191,11 @@ form.addEventListener('submit', async event => {
     pending = undefined;
     resetForm();
     renderRecords();
-    setStatus('已保存。');
+    setStatus('Record appended.');
   } catch (error) {
     if (version !== sessionVersion) return;
     if (error.code === '23514') $('reload').hidden = false;
-    setStatus('保存未确认。保留原输入重试可避免重复。', true);
+    setStatus('Append not confirmed. Retry with the same inputs to avoid duplicates.', true);
   } finally {
     if (version === sessionVersion) $('fields').disabled = false;
   }
@@ -228,7 +227,7 @@ async function exportEvents(format) {
     link.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   } catch {
-    if (version === sessionVersion) $('historyStatus').textContent = '导出失败，请重试。';
+    if (version === sessionVersion) $('historyStatus').textContent = 'Export failed. Try again.';
   } finally {
     if (version === sessionVersion) $('csv').disabled = $('jsonl').disabled = !events.length;
   }
