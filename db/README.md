@@ -19,7 +19,8 @@
 5. 执行 [`2026-09-11-engineering.sql`](2026-09-11-engineering.sql) 创建 Career 原子保存与备份恢复 RPC。
 6. 执行 [词汇盒子迁移](2026-11-19-vocabulary.sql) 创建 Owner 专用的追加记录表。
 7. 执行 [词汇设备类型迁移](2026-11-19-vocabulary-device.sql) 增加设备类型。
-8. 重新登录，使新的 `app_metadata` 进入 JWT。
+8. 执行 [aki-log 迁移](2026-12-10-aki-log.sql) 创建私有事件表和类型登记表。
+9. 重新登录，使新的 `app_metadata` 进入 JWT。
 
 完成后在仓库根目录运行：
 
@@ -42,3 +43,9 @@ node scripts/check-remote.mjs
 - `panel_states`：公开摘要，匿名可读、仅 Owner 可写；不要存公司、薪资、联系人、具体经历或私人判断。
 - `panel_private`：敏感正文与私有上下文，仅 Owner 可读写。
 - `events`：只记录面板状态跨档等里程碑，不承担当前状态重建。
+
+## aki-log
+
+`aki_log_events` 是仅 Owner 可读取和追加的私人流水。`aki_log_event_types` 保存每版事件类型和表单条件。发布站点前先在目标 Supabase 应用迁移，并在测试环境验证 Owner 可追加和读取，匿名与登录但无 Owner 角色的请求均无法访问日志。
+
+aki-log 页面提供独立的 CSV / JSONL 导出。数据库级备份应包含两张 aki-log 表。恢复数据库备份时先恢复类型版本，再按主键顺序恢复事件，保留原始 UUID 和时间。`auth/` 页面的站点备份仍使用版本 1 格式，aki-log 文件由其专用页面导出。
