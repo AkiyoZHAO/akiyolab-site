@@ -1,6 +1,14 @@
 {
   "plays": [
     {
+      "id": "aki-log",
+      "name": "aki-log",
+      "desc": "记录 Work Loop、观察与想法。",
+      "icon": "·",
+      "path": "plays/aki-log/",
+      "status": "active"
+    },
+    {
       "id": "vocabulary",
       "name": "Vocabulary",
       "desc": "随手收下想到的词，按出现次数回顾，或随机翻出几个。",

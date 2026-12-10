@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>aki-log · akiyolab</title>
+<link rel="stylesheet" href="../../design/tokens.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.116.0"></script>
+<style>
+  main { max-width: var(--content-narrow); margin: auto; padding: var(--sp-6) var(--sp-4) var(--sp-8); }
+  h1, h2 { margin: 0; font-family: var(--font-serif); font-weight: var(--fw-normal); }
+  h1 { margin: var(--sp-6) 0 var(--sp-4); font-size: var(--fs-2xl); }
+  h2 { font-size: var(--fs-lg); }
+  p { margin: 0; }
+  .muted, .back { color: var(--c-text-muted); font-size: var(--fs-sm); }
+  .back:hover, #login { text-decoration: underline; }
+  form, #gate {
+    padding: var(--sp-4);
+    border: 1px solid var(--c-line);
+    border-radius: var(--radius-lg);
+    background: var(--c-surface);
+  }
+  fieldset { display: grid; gap: var(--sp-3); min-width: 0; margin: 0; padding: 0; border: 0; }
+  .field, label { display: grid; gap: var(--sp-1); min-width: 0; font-size: var(--fs-sm); }
+  input, select, textarea, button {
+    min-height: var(--sp-7);
+    padding: var(--sp-2) var(--sp-3);
+    border: 1px solid var(--c-line-strong);
+    border-radius: var(--radius-md);
+    background: var(--c-surface);
+    color: var(--c-text);
+    font: inherit;
+  }
+  input, select, textarea { width: 100%; min-width: 0; font-size: var(--fs-base); }
+  textarea { resize: vertical; }
+  button:disabled { cursor: default; opacity: 0.55; }
+  :focus-visible { outline: 2px solid var(--c-accent); outline-offset: 2px; }
+  [hidden] { display: none !important; }
+  .primary { background: var(--c-accent); border-color: var(--c-accent); color: var(--c-surface); }
+  .primary:hover:not(:disabled) { background: var(--c-accent-hover); }
+  .actions, .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); }
+  .toolbar { justify-content: space-between; }
+  #history { margin-top: var(--sp-5); }
+  #historyStatus, #status:not(:empty), #reload, #more { margin-top: var(--sp-2); }
+  [data-error] { color: var(--c-negative); }
+  ol { list-style: none; margin: var(--sp-3) 0 0; padding: 0; border-top: 1px solid var(--c-line); }
+  li { padding: var(--sp-3) 0; border-bottom: 1px solid var(--c-line); overflow-wrap: anywhere; }
+  li p + p { margin-top: var(--sp-1); }
+  .note { white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../../">← 首页</a>
+  <h1>aki-log</h1>
+
+  <div id="gate">
+    <p id="gateStatus" role="status">正在检查登录状态…</p>
+    <a id="login" href="../../auth/" hidden>Owner 登录</a>
+  </div>
+
+  <div id="capture" hidden>
+    <form id="entry">
+      <fieldset id="fields" disabled>
+        <div class="field">
+          <label for="type">事件类型</label>
+          <select id="type" required></select>
+        </div>
+        <label id="subjectField" hidden>主题
+          <input id="subject" type="text" maxlength="160" autocomplete="off">
+        </label>
+        <label id="budgetField" hidden><span id="budgetLabel">计划预算（分钟）</span>
+          <input id="budget" type="number" min="1" max="2147483647" step="1" inputmode="numeric">
+        </label>
+        <div class="field">
+          <label for="timeMode">发生时间</label>
+          <select id="timeMode">
+            <option value="now">现在</option>
+            <option value="earlier">补录 · 指定时间</option>
+            <option value="unknown">补录 · 时间未知</option>
+          </select>
+        </div>
+        <label id="eventTimeField" hidden>当地日期和时间
+          <input id="eventTime" type="datetime-local">
+        </label>
+        <div class="field" id="loopField">
+          <label for="loop">Work Loop</label>
+          <select id="loop"></select>
+        </div>
+        <label>备注（可选）
+          <textarea id="note" rows="2" maxlength="2000"></textarea>
+        </label>
+        <div class="actions">
+          <button class="primary" type="submit">保存记录</button>
+        </div>
+      </fieldset>
+      <p id="status" class="muted" role="status"></p>
+      <button id="reload" type="button" hidden>重新加载</button>
+    </form>
+
+    <section id="history" aria-labelledby="historyTitle">
+      <div class="toolbar">
+        <h2 id="historyTitle">最近记录</h2>
+        <div class="actions">
+          <button id="csv" type="button" disabled>导出 CSV</button>
+          <button id="jsonl" type="button" disabled>导出 JSONL</button>
+        </div>
+      </div>
+      <p id="historyStatus" class="muted" role="status"></p>
+      <ol id="records" hidden></ol>
+      <button id="more" type="button" hidden>显示更多</button>
+    </section>
+  </div>
+</main>
+<script type="module" src="./aki-log.js"></script>
+</body>
+</html>
