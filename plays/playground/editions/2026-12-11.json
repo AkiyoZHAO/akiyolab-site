@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-11",
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "title": "Small Things in Blue",
+  "intro": "Nine round snapshots, a Great Lakes port, and a sprig of seaweed. Same blue, three ways of keeping a moment.",
+  "items": [
+    {
+      "id": "met-cyanotype-281975",
+      "type": "article",
+      "title": "Amateur Snapshot Album",
+      "summary": "An 1890s album from Corning, New York, turns everyday streets, houses, and people into a quiet visual diary.",
+      "comment": "Pick one circle before you look at the rest. I’m taking the bare tree at bottom center.",
+      "url": "https://www.metmuseum.org/art/collection/search/281975",
+      "keywords": [
+        "snapshots",
+        "photo album",
+        "cyanotype"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "photography",
+            "art"
+          ],
+          "topic": [
+            "snapshots",
+            "photo album",
+            "cyanotype"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unknown American photographer"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-10T23:06:00Z",
+          "note": "Read the Met record, matched its public-domain Open Access image, and inspected the exact downloaded preview."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/281975",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/281975",
+          "label": "Open Access object record"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-11-album.webp",
+        "alt": "Nine blue, circular photographs in a three-by-three grid on a cream album page.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/ph/web-large/DP110391.jpg",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/281975",
+          "note": "Unknown American photographer · The Metropolitan Museum of Art, Funds from various donors, 1997, 1997.54. Public Domain; uncropped WebP."
+        },
+        "verified_at": "2026-12-10T23:06:00Z"
+      }
+    },
+    {
+      "id": "met-cyanotype-266873",
+      "type": "article",
+      "title": "Port Scene on the Great Lakes",
+      "summary": "An unnamed photographer framed a stretch of water, moored boats, and the waterfront in a circular cyanotype around 1895.",
+      "comment": "Start with the ripples and work inward. It feels like looking through a porthole without leaving your chair.",
+      "url": "https://www.metmuseum.org/art/collection/search/266873",
+      "keywords": [
+        "harbor",
+        "cyanotype",
+        "Great Lakes"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "photography",
+            "art"
+          ],
+          "topic": [
+            "harbor",
+            "cyanotype",
+            "Great Lakes"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unknown photographer"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-10T23:06:00Z",
+          "note": "Read the Met record, matched its public-domain Open Access image, and inspected the exact downloaded preview."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/266873",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/266873",
+          "label": "Open Access object record"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-11-port.webp",
+        "alt": "A circular blue photograph of boats and tall waterfront buildings along a broad stretch of water.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/ph/web-large/DP71303.jpg",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/266873",
+          "note": "Unknown photographer · The Metropolitan Museum of Art, Gift of Charles Isaacs, 1992, 1992.5165. Public Domain; uncropped WebP."
+        },
+        "verified_at": "2026-12-10T23:06:00Z"
+      }
+    },
+    {
+      "id": "met-cyanotype-291506",
+      "type": "article",
+      "title": "Cystoseira fæniculacea",
+      "summary": "Anna Atkins’s seaweed print lets the pale specimen and its handwritten label share one blue page.",
+      "comment": "At the tips, the branches thin almost to nothing. Then there’s that tiny label, like a sign at the edge of a garden.",
+      "url": "https://www.metmuseum.org/art/collection/search/291506",
+      "keywords": [
+        "seaweed",
+        "contact print",
+        "botany"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "photography",
+            "art"
+          ],
+          "topic": [
+            "seaweed",
+            "contact print",
+            "botany"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Anna Atkins"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-10T23:06:00Z",
+          "note": "Read the Met record, matched its public-domain Open Access image, and inspected the exact downloaded preview."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/291506",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/291506",
+          "label": "Open Access object record"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-11-seaweed.webp",
+        "alt": "A fine, branching seaweed silhouette and small handwritten label on a blue page with its binding visible.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/ph/web-large/DP-17302-012.jpg",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/291506",
+          "note": "Anna Atkins · The Metropolitan Museum of Art, Gilman Collection, 2005, 2005.100.557 (9). Public Domain; uncropped WebP."
+        },
+        "verified_at": "2026-12-10T23:06:00Z"
+      }
+    },
+    {
+      "id": "vam-cyanotype-process-guide",
+      "type": "article",
+      "title": "What the Paper Sees",
+      "summary": "The V&A explains how a photogram forms when an object blocks light on a sensitized sheet.",
+      "comment": "Find the Cyanotype section. It’s a quick way to see why the seaweed is pale and the space around it isn’t.",
+      "url": "https://www.vam.ac.uk/info/collection-selection-boxes-photography-processes-and-techniques",
+      "keywords": [
+        "camera-less photography",
+        "cyanotype",
+        "process"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "photography"
+          ],
+          "topic": [
+            "camera-less photography",
+            "cyanotype",
+            "process"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "3 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Victoria and Albert Museum"
+          ],
+          "platform": [
+            "V&A"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-10T23:06:00Z",
+          "note": "Opened the museum guide and verified the Cyanotype section; the linked text is the recommendation."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.vam.ac.uk/info/collection-selection-boxes-photography-processes-and-techniques",
+          "label": "Original work or source text"
+        }
+      ]
+    },
+    {
+      "id": "herschel-solar-spectrum-1842-pt-26-11",
+      "type": "article",
+      "title": "Before It Was a Blueprint",
+      "summary": "The Royal Society’s archive holds John Herschel’s 1842 paper on sunlight, plant colors, and new photographic processes.",
+      "comment": "The archival description is the short route. The paper itself is there when you want the long one.",
+      "url": "https://makingscience.royalsociety.org/items/pt_26_11/paper-on-the-action-of-the-rays-of-the-solar-spectrum-on-vegetable-colours-by-sir-john-f-w-frederick-william-herschel",
+      "keywords": [
+        "history of photography",
+        "Herschel",
+        "light"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "history"
+          ],
+          "topic": [
+            "history of photography",
+            "Herschel",
+            "light"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "3 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "John Herschel"
+          ],
+          "platform": [
+            "Royal Society Archives"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-10T23:06:00Z",
+          "note": "Read the dated archival record and confirmed the linked scan returned a PDF."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://makingscience.royalsociety.org/items/pt_26_11/paper-on-the-action-of-the-rays-of-the-solar-spectrum-on-vegetable-colours-by-sir-john-f-w-frederick-william-herschel",
+          "label": "Original work or source text"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/On_the_Action_of_the_Rays_of_the_Solar_Spectrum_on_Vegetable_Colours%2C_and_on_Some_New_Photographic_Processes_%28IA_jstor-108152%29.pdf",
+          "label": "Read the 1842 published paper (PDF)"
+        }
+      ]
+    },
+    {
+      "id": "mike-ware-cyanotype-dark-regain",
+      "type": "article",
+      "title": "Blue That Comes Back in the Dark",
+      "summary": "Conservator Mike Ware measured how some cyanotype test prints regained much of their color after light exposure when stored in darkness with air.",
+      "comment": "Look for “Fading.” The paper keeps this reversible change separate from damage that darkness won’t undo.",
+      "url": "https://resources.culturalheritage.org/pmgtopics/2003-volume-ten/10_02_Ware.html",
+      "keywords": [
+        "Prussian blue",
+        "conservation",
+        "fading"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "conservation",
+            "chemistry"
+          ],
+          "topic": [
+            "Prussian blue",
+            "conservation",
+            "fading"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "3 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Mike Ware"
+          ],
+          "platform": [
+            "American Institute for Conservation"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-10T23:06:00Z",
+          "note": "Opened the paper and checked the experimental conditions and the reported dark regain; this card links to the text."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://resources.culturalheritage.org/pmgtopics/2003-volume-ten/10_02_Ware.html",
+          "label": "Original work or source text"
+        }
+      ]
+    }
+  ]
+}
