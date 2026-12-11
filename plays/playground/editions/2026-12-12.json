@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-12",
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "title": "Before the Bubble Pops",
+  "intro": "Ice stars in a soap film, a tiny window reflected in a print, and a ball of fizz floating on the space station.",
+  "items": [
+    {
+      "id": "ahmadi-2019-freezing-bubble-fig2a",
+      "type": "article",
+      "title": "A Snow Globe Made of Soap",
+      "summary": "Four frames from a 2019 experiment show ice crystals spreading through the film of a soap bubble on an ice disk.",
+      "comment": "Skip from one second to three. Those tiny specks turn into stars.",
+      "language": "en",
+      "url": "https://doi.org/10.1038/s41467-019-10021-6",
+      "keywords": [
+        "ice crystals",
+        "soap film",
+        "time lapse"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "physics"
+          ],
+          "topic": [
+            "ice crystals",
+            "soap film",
+            "time lapse"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "S. Farzad Ahmadi, Saurabh Nath, Christian M. Kingett, Pengtao Yue and Jonathan B. Boreyko"
+          ],
+          "platform": [
+            "Nature Communications"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-11T23:07:32Z",
+          "note": "Matched the published Figure 2a and its CC BY text in the repository PDF; inspected all four panels in the exact local preview."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1038/s41467-019-10021-6",
+          "label": "Original work or source"
+        },
+        {
+          "url": "https://vtechworks.lib.vt.edu/bitstream/10919/92045/1/s41467-019-10021-6.pdf",
+          "label": "Publisher PDF in the Virginia Tech repository, Figure 2a and license on pp. 4 and 10"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-12-freeze.webp",
+        "alt": "Four blue-toned frames at 0, 1, 3 and 23 seconds show tiny crystals becoming a frozen shell.",
+        "kind": "source-image",
+        "source_url": "https://vtechworks.lib.vt.edu/bitstream/10919/92045/1/s41467-019-10021-6.pdf#page=4",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "note": "Ahmadi, Nath, Kingett, Yue & Boreyko, How soap bubbles freeze (2019), doi:10.1038/s41467-019-10021-6, Figure 2a. CC BY 4.0; panel cropped from the page, resized and converted to WebP."
+        },
+        "verified_at": "2026-12-11T23:07:32Z"
+      }
+    },
+    {
+      "id": "nga-chardin-soap-bubbles-994",
+      "type": "article",
+      "title": "Soap Bubbles",
+      "summary": "In Chardin’s painting, a young man blows a bubble over a stone ledge while a child peers over the edge.",
+      "comment": "The child gets about an inch of canvas and somehow steals the scene.",
+      "language": "en",
+      "url": "https://www.nga.gov/artworks/994-soap-bubbles",
+      "keywords": [
+        "Chardin",
+        "painting",
+        "small scenes"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "Chardin",
+            "painting",
+            "small scenes"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Jean Siméon Chardin"
+          ],
+          "platform": [
+            "National Gallery of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-11T23:07:32Z",
+          "note": "Read the artwork record and public-domain notice; downloaded and visually matched the museum’s exact IIIF image."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nga.gov/artworks/994-soap-bubbles",
+          "label": "Original work or source"
+        },
+        {
+          "url": "https://www.nga.gov/terms-and-notices",
+          "label": "National Gallery Open Access policy"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-12-chardin.webp",
+        "alt": "A young man leans over a stone ledge, blowing a bubble as a child in a hat looks on.",
+        "kind": "source-image",
+        "source_url": "https://api.nga.gov/iiif/4e9f8ae3-d333-487c-8120-adeb9d4c84e9/full/%21800%2C800/0/default.jpg",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.nga.gov/artworks/994-soap-bubbles",
+          "note": "Jean Siméon Chardin · National Gallery of Art, Gift of Mrs. John W. Simpson, 1942.5.1. Public Domain; resized uncropped WebP."
+        },
+        "verified_at": "2026-12-11T23:07:32Z"
+      }
+    },
+    {
+      "id": "wellcome-rapine-bubble-v0025367",
+      "type": "article",
+      "title": "A Window Reflected in a Bubble",
+      "summary": "A French print from around 1883 shows a dark, nearly transparent bubble with colored windowpanes reflected in its curve.",
+      "comment": "The border is almost invisible. The little panes give the whole thing away.",
+      "language": "fr",
+      "url": "https://commons.wikimedia.org/wiki/File:Optics;_a_soap_bubble_exhibiting_interference_colours._Colou_Wellcome_V0025367.jpg",
+      "keywords": [
+        "French print",
+        "reflection",
+        "optics"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "optics"
+          ],
+          "topic": [
+            "French print",
+            "reflection",
+            "optics"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "M. Rapine after B. Desgoffe"
+          ],
+          "platform": [
+            "Wellcome Collection / Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-11T23:07:32Z",
+          "note": "Checked the Wellcome catalogue image identifier against the credited Commons scan and inspected the exact downloaded file."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Optics;_a_soap_bubble_exhibiting_interference_colours._Colou_Wellcome_V0025367.jpg",
+          "label": "Original work or source"
+        },
+        {
+          "url": "https://api.wellcomecollection.org/catalogue/v2/works/sa5hj42s",
+          "label": "Wellcome catalogue record; image V0025367"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-12-rapine.webp",
+        "alt": "A large dark bubble hangs from a straw and reflects tiny multicolored windowpanes.",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Optics%3B_a_soap_bubble_exhibiting_interference_colours._Colou_Wellcome_V0025367.jpg",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "note": "M. Rapine after B. Desgoffe, Optics: a soap bubble exhibiting interference colours, c. 1883 · Wellcome Library, London, V0025367. CC BY 4.0 as noted on the archived scan; resized uncropped WebP."
+        },
+        "verified_at": "2026-12-11T23:07:32Z"
+      }
+    },
+    {
+      "id": "nasa-iss043e276537-virts",
+      "type": "article",
+      "title": "A Fizz That Floats",
+      "summary": "In this 2015 ISS photo, astronaut Terry Virts uses drinking water and an antacid tablet to make a floating sphere full of bubbles.",
+      "comment": "On Earth, my glass does the hard work of keeping the water together.",
+      "language": "en",
+      "url": "https://www.nasa.gov/image-article/expedition-43-commander-terry-virts-6/",
+      "keywords": [
+        "microgravity",
+        "International Space Station",
+        "fizz"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "space",
+            "physics"
+          ],
+          "topic": [
+            "microgravity",
+            "International Space Station",
+            "fizz"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "NASA"
+          ],
+          "platform": [
+            "NASA"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-11T23:07:32Z",
+          "note": "Opened NASA’s dated caption and imagery policy; downloaded, decoded and matched the NASA image to its record."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nasa.gov/image-article/expedition-43-commander-terry-virts-6/",
+          "label": "Original work or source"
+        },
+        {
+          "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "label": "NASA imagery reuse guidance"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-12-virts.webp",
+        "alt": "Terry Virts in a red shirt holds a syringe near a small floating white sphere in the space station.",
+        "kind": "source-image",
+        "source_url": "https://www.nasa.gov/wp-content/uploads/2023/03/iss043e276537.jpg?resize=768,511",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "note": "NASA, ISS043E276537, May 31, 2015. NASA imagery used for editorial context, no endorsement; uncropped WebP."
+        },
+        "verified_at": "2026-12-11T23:07:32Z"
+      }
+    },
+    {
+      "id": "exploratorium-bubble-colors-ronh",
+      "type": "article",
+      "title": "Why a Bubble Goes Dark",
+      "summary": "This short Exploratorium explainer follows the two reflections that give a soap film its colors, and explains why a very thin patch can look black.",
+      "comment": "Look for the explanation about the two sides of the film. That’s the neat bit.",
+      "language": "en",
+      "url": "https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html",
+      "keywords": [
+        "thin films",
+        "color",
+        "light"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "optics"
+          ],
+          "topic": [
+            "thin films",
+            "color",
+            "light"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Exploratorium"
+          ],
+          "platform": [
+            "Exploratorium"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-11T23:07:32Z",
+          "note": "Opened and read the text on the two reflecting surfaces and the dark patch; no interactive exhibit claimed."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html",
+          "label": "Original work or source"
+        }
+      ]
+    },
+    {
+      "id": "loc-edison-00694054-blowing-bubbles",
+      "type": "audio",
+      "title": "I’m Forever Blowing Bubbles",
+      "summary": "A short excerpt from a 1919 Edison recording by Helen Clark and George Wilton Ballard.",
+      "comment": "Fourteen seconds of a century-old record. No need to bring your own gramophone.",
+      "language": "en",
+      "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-edison/Im-forever-blowing-bubbles_00694054_001_00-00-00.mp3",
+      "keywords": [
+        "Edison recording",
+        "1919",
+        "archival audio"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "music",
+            "archives"
+          ],
+          "topic": [
+            "Edison recording",
+            "1919",
+            "archival audio"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "14 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Helen Clark and George Wilton Ballard"
+          ],
+          "platform": [
+            "Library of Congress / Citizen DJ"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-11T23:07:32Z",
+          "note": "Matched the Library of Congress recording to its Citizen DJ excerpt, downloaded the original MP3, and verified 13.8 seconds of decodable audio."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-edison/Im-forever-blowing-bubbles_00694054_001_00-00-00.mp3",
+          "label": "Original work or source"
+        },
+        {
+          "url": "https://www.loc.gov/item/00694054/?embed=resources",
+          "label": "Library of Congress original recording and credits"
+        },
+        {
+          "url": "https://citizen-dj.labs.loc.gov/loc-edison/remix/?itemId=00694054&itemStart=220000",
+          "label": "Citizen DJ recording record and rights note"
+        }
+      ]
+    }
+  ]
+}
