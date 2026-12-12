@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-13",
+  "date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "title": "Before You Seal It",
+  "intro": "A desk in a cube, a note in brown ink, and a sealed letter that finally got read. Six small stops in the life of a letter.",
+  "items": [
+    {
+      "id": "brienne-db1627-virtual-unfolding-fig6",
+      "type": "article",
+      "title": "A Letter Opened Without Opening It",
+      "summary": "An X-ray scan let researchers read a sealed 1697 letter asking for a copy of a death notice. The paper stayed folded.",
+      "comment": "Start at panel a. After all that clever imaging, the message is a perfectly ordinary errand.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7925573/#Fig6",
+      "keywords": [
+        "sealed letters",
+        "X-rays",
+        "1697"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "history",
+            "imaging"
+          ],
+          "topic": [
+            "sealed letters",
+            "X-rays",
+            "1697"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Jana Dambrogio, Amanda Ghassaei, Daniel Starza Smith, Holly Jackson and co-authors"
+          ],
+          "platform": [
+            "Nature Communications via PubMed Central"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-12T22:59:33.998Z",
+          "note": "Read the primary study and Figure 6 caption, checked its reuse terms, and inspected the downloaded figure."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7925573/#Fig6",
+          "label": "Original source"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41467-021-21326-w",
+          "label": "Published study"
+        },
+        {
+          "url": "https://letterlocking.org/uh0217",
+          "label": "Archival record for DB-1627"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-13-fold.webp",
+        "alt": "Four panels showing a grayscale letter reconstruction, a crease map and two detail views of a different letter.",
+        "kind": "source-image",
+        "source_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b386/7925573/4e6dabc15bd1/41467_2021_21326_Fig6_HTML.jpg",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "note": "Dambrogio et al., Unlocking history through automated virtual unfolding (2021), Figure 6. CC BY 4.0; uncropped WebP conversion."
+        },
+        "verified_at": "2026-12-12T22:59:33.998Z"
+      }
+    },
+    {
+      "id": "met-inkstand-192916",
+      "type": "article",
+      "title": "A Writing Desk in One Small Cube",
+      "summary": "This British pewter inkstand packs slots for four quills and two little drawers for seals and writing supplies.",
+      "comment": "My favorite bit is the bell-shaped lid. Everything has a place.",
+      "url": "https://www.metmuseum.org/art/collection/search/192916",
+      "keywords": [
+        "inkstand",
+        "tiny drawers",
+        "pewter"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "design",
+            "material culture"
+          ],
+          "topic": [
+            "inkstand",
+            "tiny drawers",
+            "pewter"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unidentified British maker"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-12T22:59:33.998Z",
+          "note": "Read the object record and inspected the exact public-domain main image linked by the Met."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/192916",
+          "label": "Original source"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-13-ink.webp",
+        "alt": "A square pewter inkstand with a bell-shaped lid and two partly opened drawers on a gray background.",
+        "kind": "source-image",
+        "source_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/192916/1711154/main-image",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/192916",
+          "note": "British inkstand, 18th century. The Metropolitan Museum of Art, Rogers Fund, 1914, 14.91.4a–c. Public Domain; resized and converted to WebP, uncropped."
+        },
+        "verified_at": "2026-12-12T22:59:33.998Z"
+      }
+    },
+    {
+      "id": "nga-writing-letter-212353",
+      "type": "article",
+      "title": "Writing Letter",
+      "summary": "A hand-colored photograph from around 1880 frames a kneeling woman holding a letter among boxes and painted fans.",
+      "comment": "Follow the edges of the boxes and mats. The whole room seems to point back to the paper.",
+      "url": "https://www.nga.gov/artworks/212353-writing-letter",
+      "keywords": [
+        "hand coloring",
+        "quiet rooms",
+        "writing"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "photography",
+            "art"
+          ],
+          "topic": [
+            "hand coloring",
+            "quiet rooms",
+            "writing"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "British 19th Century"
+          ],
+          "platform": [
+            "National Gallery of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-12T22:59:33.998Z",
+          "note": "Read the artwork record, verified the public-domain designation and decoded its linked IIIF preview."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nga.gov/artworks/212353-writing-letter",
+          "label": "Original source"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-13-writing.webp",
+        "alt": "A woman in a striped kimono kneels on woven mats holding paper, surrounded by boxes beside a fan-painted screen.",
+        "kind": "source-image",
+        "source_url": "https://api.nga.gov/iiif/dc694c9e-9a40-41e9-aae6-0b87e7a7691d/full/!800,800/0/default.jpg",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.nga.gov/artworks/212353-writing-letter",
+          "note": "British 19th Century, Writing Letter, c. 1880. National Gallery of Art, Gift of Charles Isaacs and Carol Nigro Ph.D, 2018.23.34. Public Domain; uncropped WebP conversion."
+        },
+        "verified_at": "2026-12-12T22:59:33.998Z"
+      }
+    },
+    {
+      "id": "met-delacroix-letter-pietri-747571",
+      "type": "article",
+      "title": "Delacroix, In Brown Ink",
+      "summary": "The Met keeps Delacroix’s letter of December 10, 1862, alongside its envelope. The scan keeps his slanted handwriting and generous margins intact.",
+      "comment": "The tall date at the top feels more deliberate than anything I’ve ever typed into a subject line.",
+      "url": "https://www.metmuseum.org/art/collection/search/747571",
+      "keywords": [
+        "handwriting",
+        "Delacroix",
+        "brown ink"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "manuscripts"
+          ],
+          "topic": [
+            "handwriting",
+            "Delacroix",
+            "brown ink"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Eugène Delacroix"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-12T22:59:33.998Z",
+          "note": "Read the object record and matched the downloaded public-domain image to the handwritten side, not the envelope."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/747571",
+          "label": "Original source"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-13-letter.webp",
+        "alt": "A cream sheet with slanted brown handwriting, a date at upper right, and a signature below the final line.",
+        "kind": "source-image",
+        "source_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/747571/1671640/main-image",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/art/collection/search/747571",
+          "note": "Eugène Delacroix, The Metropolitan Museum of Art, Gift from the Karen B. Cohen Collection of Eugène Delacroix, 2024, 2024.591.39a, b. Public Domain; resized and converted to WebP, uncropped."
+        },
+        "verified_at": "2026-12-12T22:59:33.998Z"
+      }
+    },
+    {
+      "id": "gutenberg-carroll-letter-writing-38065",
+      "type": "article",
+      "title": "Lewis Carroll’s Letter-Writing Rules",
+      "summary": "Carroll’s 1890 pamphlet has opinions on where to put the date, when to address the envelope, and what to do when you run out of room.",
+      "comment": "Go straight to section three. He once carried a letter around for a week, decoding it in installments.",
+      "url": "https://www.gutenberg.org/files/38065/38065-h/38065-h.htm#Page_12",
+      "keywords": [
+        "letter etiquette",
+        "Lewis Carroll",
+        "short read"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature",
+            "social history"
+          ],
+          "topic": [
+            "letter etiquette",
+            "Lewis Carroll",
+            "short read"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Lewis Carroll"
+          ],
+          "platform": [
+            "Project Gutenberg"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-12T22:59:33.998Z",
+          "note": "Opened the original transcribed pamphlet and read section three; this is a text recommendation."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.gutenberg.org/files/38065/38065-h/38065-h.htm#Page_12",
+          "label": "Original source"
+        }
+      ]
+    },
+    {
+      "id": "smithsonian-postal-reforms-penny-post",
+      "type": "article",
+      "title": "What a Penny Changed",
+      "summary": "The Smithsonian’s short explainer shows how British post moved away from rates based on distance and the number of sheets.",
+      "comment": "Imagine asking a friend to foot the bill because your postscript spilled onto another page.",
+      "url": "https://postalmuseum.si.edu/exhibition/the-queen%E2%80%99s-own/postal-reforms-that-transformed-the-mail",
+      "keywords": [
+        "Penny Post",
+        "postal rates",
+        "letters"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "history",
+            "design"
+          ],
+          "topic": [
+            "Penny Post",
+            "postal rates",
+            "letters"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Smithsonian National Postal Museum"
+          ],
+          "platform": [
+            "Smithsonian Institution"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-12T22:59:33.998Z",
+          "note": "Read the museum’s account of the flat-rate reform and stamp proofs; this is a text recommendation."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://postalmuseum.si.edu/exhibition/the-queen%E2%80%99s-own/postal-reforms-that-transformed-the-mail",
+          "label": "Original source"
+        }
+      ]
+    }
+  ]
+}
