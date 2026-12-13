@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-14",
+  "date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "title": "The Sky in Passing",
+  "intro": "Start with a burst of stars over Chile. Then look for Gemini on an old brass-mounted globe, or come back for Beijing’s sky camera tonight.",
+  "items": [
+    {
+      "id": "eso-paranal-geminids-lombardi-film-2012",
+      "type": "video",
+      "title": "A Meteor Shower Over Paranal",
+      "summary": "The Geminids sweep over ESO’s telescope domes in this short time-lapse from December 2012, not a live feed.",
+      "comment": "On ESO’s page, choose “Video Podcast.” Watch the dark between the domes first.",
+      "url": "https://www.eso.org/public/videos/Geminidstimelapse2/",
+      "keywords": [
+        "Geminids",
+        "Chile",
+        "time-lapse"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "astronomy"
+          ],
+          "topic": [
+            "Geminids",
+            "Chile",
+            "time-lapse"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual",
+            "video"
+          ],
+          "interaction": [
+            "watch"
+          ],
+          "narrative": [],
+          "consumption": [
+            "under a minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Gianluca Lombardi / ESO"
+          ],
+          "platform": [
+            "European Southern Observatory"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-13T22:57:53.752Z",
+          "note": "Opened the original ESO page, downloaded and decoded its Video Podcast file and inspected a frame. Direct playback on a Beijing mobile network was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.eso.org/public/videos/Geminidstimelapse2/",
+          "label": "Original video and producer credit"
+        },
+        {
+          "url": "https://cdn.eso.org/videos/medium_podcast/Geminidstimelapse2.m4v",
+          "label": "ESO Video Podcast file"
+        },
+        {
+          "url": "https://www.glphoto.it/",
+          "label": "ESO/Gianluca Lombardi (glphoto.it)"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-14-paranal.webp",
+        "alt": "A star-filled sky above the dark telescope domes at Paranal",
+        "kind": "screenshot",
+        "source_url": "https://www.eso.org/public/videos/Geminidstimelapse2/",
+        "verified_at": "2026-12-13T22:57:53.752Z",
+        "rights": {
+          "basis": "CC BY 4.0",
+          "url": "https://www.eso.org/public/copyright/",
+          "note": "ESO/Gianluca Lombardi (glphoto.it). Frame from the original time-lapse, re-encoded as WebP."
+        }
+      }
+    },
+    {
+      "id": "beijing-planetarium-geminids-2026-12-14",
+      "type": "news",
+      "title": "Beijing’s Geminids Camera Goes Live Tonight",
+      "summary": "Beijing Planetarium plans a sky-camera broadcast with live commentary on December 14, 21:00–24:00 Beijing time. Its official notice has a reservation QR, not a direct player.",
+      "comment": "Start with the Chile clip now. The live camera is an optional second look, not homework.",
+      "url": "https://www.bjp.org.cn/xwzx/gndt/4028c136a261940001a262d039650007.shtml",
+      "keywords": [
+        "Geminids",
+        "Beijing",
+        "21:00–24:00"
+      ],
+      "language": "zh",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "astronomy",
+            "events"
+          ],
+          "topic": [
+            "Geminids",
+            "Beijing",
+            "21:00–24:00"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "30 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Beijing Planetarium"
+          ],
+          "platform": [
+            "Beijing Planetarium"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "browser",
+            "reservation QR"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-13T22:57:53.752Z",
+          "note": "Opened the official organizer notice and checked the date, time, and QR instructions. Did not scan, reserve, or verify playback."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.bjp.org.cn/xwzx/gndt/4028c136a261940001a262d039650007.shtml",
+          "label": "Official schedule and reservation QR"
+        },
+        {
+          "url": "https://www.bjp.org.cn/xwzx/gndt/4028c136a261940001a263a267bd0016.shtml",
+          "label": "Organizer’s separate collaboration announcement"
+        }
+      ]
+    },
+    {
+      "id": "met-blaeu-celestial-globe-207816",
+      "type": "article",
+      "title": "The Night Sky on a Wooden Stand",
+      "summary": "Willem Jansz Blaeu’s celestial globe, made after 1621, combines stars from Tycho Brahe’s catalogue with engraved constellation figures.",
+      "comment": "Enlarge the globe and let your eye wander. On paper, the sky has seams.",
+      "url": "https://www.metmuseum.org/art/collection/search/207816",
+      "keywords": [
+        "celestial globe",
+        "Blaeu",
+        "engraving"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "design",
+            "astronomy"
+          ],
+          "topic": [
+            "celestial globe",
+            "Blaeu",
+            "engraving"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Willem Jansz Blaeu"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-13T22:57:53.752Z",
+          "note": "Opened the collection record and downloaded the exact Open Access image identified by the museum’s object API."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/207816",
+          "label": "Collection record and original image"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/207816",
+          "label": "Met API: image and public-domain flag"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-14-blaeu-globe.webp",
+        "alt": "An engraved paper celestial globe on its original wooden stand",
+        "kind": "source-image",
+        "source_url": "https://www.metmuseum.org/art/collection/search/207816",
+        "verified_at": "2026-12-13T22:57:53.752Z",
+        "rights": {
+          "basis": "CC0",
+          "url": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+          "note": "Willem Jansz Blaeu, Celestial globe, The Metropolitan Museum of Art. Purchase, Friends of European Sculpture and Decorative Arts Gifts, 1990. Re-encoded as WebP."
+        }
+      }
+    },
+    {
+      "id": "nga-vernet-moonlight-214332",
+      "type": "article",
+      "title": "Follow the Moon Down the Water",
+      "summary": "In Claude-Joseph Vernet’s 1772 Moonlight, a silver reflection slips past the ships and reaches the beach.",
+      "comment": "Find the small fire on shore. Once you see it, the painting has two temperatures.",
+      "url": "https://www.nga.gov/artworks/214332-moonlight",
+      "keywords": [
+        "moonlight",
+        "painting",
+        "harbor"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "moonlight",
+            "painting",
+            "harbor"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Claude-Joseph Vernet"
+          ],
+          "platform": [
+            "National Gallery of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-13T22:57:53.752Z",
+          "note": "Opened the object page, confirmed its public-domain media statement and decoded the full-composition IIIF image."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nga.gov/artworks/214332-moonlight",
+          "label": "Artwork, date and image rights"
+        },
+        {
+          "url": "https://api.nga.gov/iiif/372938c9-5631-4591-a485-fafef0780bb7/full/!960,960/0/default.jpg",
+          "label": "Full-composition image from NGA"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-14-vernet-moonlight.webp",
+        "alt": "Moonlight runs down a dark harbor between sailing ships toward the shore",
+        "kind": "source-image",
+        "source_url": "https://www.nga.gov/artworks/214332-moonlight",
+        "verified_at": "2026-12-13T22:57:53.752Z",
+        "rights": {
+          "basis": "Public domain",
+          "url": "https://www.nga.gov/artworks/214332-moonlight",
+          "note": "Claude-Joseph Vernet, Moonlight, 1772. National Gallery of Art, Washington. Re-encoded as WebP."
+        }
+      }
+    },
+    {
+      "id": "nasa-phaethon-tail-sodium-2023",
+      "type": "article",
+      "title": "An Asteroid With a Sodium Tail",
+      "summary": "Solar-telescope filters picked up sodium gas, not dust, in Phaethon’s visible tail. That still leaves a question: how did it supply the debris for the Geminids?",
+      "comment": "The satisfying bit is the comparison: one filter sees a tail, the other doesn’t.",
+      "url": "https://www.nasa.gov/solar-system/asteroids/asteroids-comet-like-tail-is-not-made-of-dust-solar-observatories-reveal/",
+      "keywords": [
+        "Phaethon",
+        "sodium",
+        "solar telescope"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "astronomy"
+          ],
+          "topic": [
+            "Phaethon",
+            "sodium",
+            "solar telescope"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "3 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "NASA"
+          ],
+          "platform": [
+            "NASA"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-13T22:57:53.752Z",
+          "note": "Read NASA’s account and its separate report on the debris stream. The card points to the 2023 article, not a new result."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nasa.gov/solar-system/asteroids/asteroids-comet-like-tail-is-not-made-of-dust-solar-observatories-reveal/",
+          "label": "NASA’s report on the filters"
+        },
+        {
+          "url": "https://science.nasa.gov/blogs/parker-solar-probe/2023/06/14/scientists-shed-light-on-the-unusual-origin-of-a-familiar-meteor-shower/",
+          "label": "Separate NASA account of the debris stream"
+        }
+      ]
+    },
+    {
+      "id": "whitman-learned-astronomer-gutenberg-17160",
+      "type": "article",
+      "title": "Whitman Steps Outside",
+      "summary": "In an eight-line poem, Walt Whitman walks out of an astronomy lecture to look at the stars himself.",
+      "comment": "Read it once at speaking speed. You can hear the room clear before you get outside.",
+      "url": "https://www.gutenberg.org/cache/epub/17160/pg17160-images.html#WHEN_I_HEARD_THE_LEARND_ASTRONOMER",
+      "keywords": [
+        "poetry",
+        "Walt Whitman",
+        "night"
+      ],
+      "language": "en",
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "poetry",
+            "Walt Whitman",
+            "night"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "30 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Walt Whitman"
+          ],
+          "platform": [
+            "Project Gutenberg"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-13T22:57:53.752Z",
+          "note": "Opened the public-domain anthology, checked the poem and confirmed the exact heading anchor in the HTML."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/17160/pg17160-images.html#WHEN_I_HEARD_THE_LEARND_ASTRONOMER",
+          "label": "Poem in the digitized anthology"
+        },
+        {
+          "url": "https://www.poetryfoundation.org/poems/45479/when-i-heard-the-learnd-astronomer",
+          "label": "Poetry Foundation text and credit"
+        }
+      ]
+    }
+  ]
+}
