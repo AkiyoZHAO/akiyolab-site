@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-15",
+  "date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "title": "The Light on Snow",
+  "intro": "A magpie on a gate, a lake that only looks frozen, and a crow with an eight-line plot twist.",
+  "items": [
+    {
+      "id": "monet-orsay-the-magpie-715",
+      "type": "article",
+      "title": "The Magpie",
+      "summary": "Monet paints a bird on a gate and blue shadows on almost bare snow.",
+      "comment": "Follow one fence shadow into the light. The bird can wait.",
+      "url": "https://www.musee-orsay.fr/en/artworks/la-pie-715",
+      "language": "en",
+      "keywords": [
+        "painting",
+        "winter light",
+        "snow"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art and landscape"
+          ],
+          "topic": [
+            "painting",
+            "winter light",
+            "snow"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Monet"
+          ],
+          "platform": [
+            "Musée d’Orsay"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-14T23:03:26.275Z",
+          "note": "Original source and image rights record checked; the preview was downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.musee-orsay.fr/en/artworks/la-pie-715",
+          "label": "Original work or source"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
+          "label": "Exact reproduction and public-domain record"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-15-monet.webp",
+        "alt": "A magpie on a gate above blue shadows cast across pale snow",
+        "kind": "source-image",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
+        "verified_at": "2026-12-14T23:03:26.275Z",
+        "rights": {
+          "basis": "Public Domain Mark 1.0",
+          "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "note": "Claude Monet / Musée d’Orsay; faithful reproduction via Wikimedia Commons (PD-Art). Resized to WebP."
+        }
+      }
+    },
+    {
+      "id": "nps-crater-lake-rim-village-skim-ice",
+      "type": "article",
+      "title": "Ice, or Just Wind?",
+      "summary": "Two neighboring Rim Village webcam frames show skim ice and wind ripples that can look like ice.",
+      "comment": "Start with the wide view, then try the two close looks. No waiting for a live camera.",
+      "url": "https://www.nps.gov/crla/learn/photosmultimedia/lakewebcamgallery.htm",
+      "language": "en",
+      "keywords": [
+        "Crater Lake",
+        "weather",
+        "fixed camera"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art and landscape"
+          ],
+          "topic": [
+            "Crater Lake",
+            "weather",
+            "fixed camera"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "compare"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "U.S. National Park Service"
+          ],
+          "platform": [
+            "Crater Lake National Park"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-14T23:03:26.275Z",
+          "note": "Original source and image rights record checked; the preview was downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nps.gov/crla/learn/photosmultimedia/lakewebcamgallery.htm",
+          "label": "Original work or source"
+        },
+        {
+          "url": "https://www.nps.gov/crla/learn/photosmultimedia/images/sinnottt-cam-54345-ice2-1024.jpg",
+          "label": "Open the skim-ice frame"
+        },
+        {
+          "url": "https://www.nps.gov/crla/learn/photosmultimedia/images/sinnott-cam-40241-clouds-reflecting-and-wind-1024.jpg",
+          "label": "Open the wind-ripple frame"
+        },
+        {
+          "url": "https://npgallery.nps.gov/AssetDetail/C1F20DB6-1DD8-B71B-0BA19A3E27A31449",
+          "label": "Winter Panoramic credit and rights"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-15-lake.webp",
+        "alt": "Snowy Watchman Peak lookout above Crater Lake in a separate winter panorama",
+        "kind": "source-image",
+        "source_url": "https://npgallery.nps.gov/AssetDetail/C1F20DB6-1DD8-B71B-0BA19A3E27A31449",
+        "verified_at": "2026-12-14T23:03:26.275Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://npgallery.nps.gov/AssetDetail/C1F20DB6-1DD8-B71B-0BA19A3E27A31449",
+          "note": "U.S. National Park Service. Winter Panoramic is public domain; a separate winter view, not either webcam frame. Resized to WebP."
+        }
+      }
+    },
+    {
+      "id": "nga-eaton-woods-in-winter-205411",
+      "type": "article",
+      "title": "Woods in Winter",
+      "summary": "Charles Warren Eaton’s 1886 painting sets dark, straight trunks against a pale forest floor.",
+      "comment": "Try looking past the foreground trees. The clearing almost becomes a second sky.",
+      "url": "https://www.nga.gov/artworks/205411-woods-winter",
+      "language": "en",
+      "keywords": [
+        "painting",
+        "woods",
+        "winter"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art and landscape"
+          ],
+          "topic": [
+            "painting",
+            "woods",
+            "winter"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Charles Warren Eaton"
+          ],
+          "platform": [
+            "National Gallery of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-14T23:03:26.275Z",
+          "note": "Original source and image rights record checked; the preview was downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nga.gov/artworks/205411-woods-winter",
+          "label": "Original work or source"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-15-woods.webp",
+        "alt": "Dark trees and pale snow in Charles Warren Eaton’s Woods in Winter",
+        "kind": "source-image",
+        "source_url": "https://www.nga.gov/artworks/205411-woods-winter",
+        "verified_at": "2026-12-14T23:03:26.275Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.nga.gov/artworks/205411-woods-winter",
+          "note": "Charles Warren Eaton / National Gallery of Art. Public-domain collection image, resized to WebP."
+        }
+      }
+    },
+    {
+      "id": "frost-dust-of-snow-new-hampshire-58611",
+      "type": "article",
+      "title": "Dust of Snow",
+      "summary": "In eight lines, a crow shakes snow off a hemlock and changes the speaker’s day.",
+      "comment": "A very small plot twist. Read it once for the bird, then once for the last line.",
+      "url": "https://www.gutenberg.org/cache/epub/58611/pg58611-images.html#ch20",
+      "language": "en",
+      "keywords": [
+        "poetry",
+        "crow",
+        "snow"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "reading"
+          ],
+          "topic": [
+            "poetry",
+            "crow",
+            "snow"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Robert Frost"
+          ],
+          "platform": [
+            "Project Gutenberg"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-14T23:03:26.275Z",
+          "note": "Linked text and the relevant passage checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/58611/pg58611-images.html#ch20",
+          "label": "Original work or source"
+        }
+      ]
+    },
+    {
+      "id": "nsidc-science-of-snow-blue-depth",
+      "type": "article",
+      "title": "Why Deep Snow Can Look Blue",
+      "summary": "NSIDC explains why light that travels far enough through snow can come out bluer.",
+      "comment": "Monet’s shadows got us started. This is a different blue: the one down inside a snowbank.",
+      "url": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow",
+      "language": "en",
+      "keywords": [
+        "light",
+        "snow",
+        "optics"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "reading"
+          ],
+          "topic": [
+            "light",
+            "snow",
+            "optics"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "National Snow and Ice Data Center"
+          ],
+          "platform": [
+            "NSIDC"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-14T23:03:26.275Z",
+          "note": "Linked text and the relevant passage checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow",
+          "label": "Original work or source"
+        }
+      ]
+    },
+    {
+      "id": "nasa-dusting-the-virtues-of-snow-2013",
+      "type": "article",
+      "title": "When Snow Stops Being a Mirror",
+      "summary": "A NASA Earth Observatory feature follows research on how light-absorbing dust changes snow reflectivity and snowmelt.",
+      "comment": "A light dusting can matter even when the hillside still looks white from far away.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/dusting-the-virtues-of-snow/",
+      "language": "en",
+      "keywords": [
+        "snow",
+        "reflectivity",
+        "dust"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "reading"
+          ],
+          "topic": [
+            "snow",
+            "reflectivity",
+            "dust"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "NASA Earth Observatory"
+          ],
+          "platform": [
+            "NASA"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-14T23:03:26.275Z",
+          "note": "Linked text and the relevant passage checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://science.nasa.gov/earth/earth-observatory/dusting-the-virtues-of-snow/",
+          "label": "Original work or source"
+        }
+      ]
+    }
+  ]
+}
