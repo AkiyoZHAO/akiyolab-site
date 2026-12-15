@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-16",
+  "date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "title": "Things That Make a Sound",
+  "intro": "A tray of singing glass, a bass horn in a coil, and a tuning fork that gets louder when you hide half of it.",
+  "items": [
+    {
+      "id": "met-harmonicon-503377",
+      "type": "article",
+      "title": "Grand Harmonicon",
+      "summary": "Around 1830, Francis H. Smith Sr. made this friction instrument from wood and glass.",
+      "comment": "It looks like a serving tray that went to music school.",
+      "url": "https://www.metmuseum.org/art/collection/search/503377",
+      "language": "en",
+      "keywords": [
+        "glass",
+        "friction",
+        "Baltimore"
+      ],
+      "preview": {
+        "url": "previews/2026-12-16-harmonicon.webp",
+        "alt": "Museum photograph of the Grand Harmonicon and its graduated glass vessels",
+        "kind": "source-image",
+        "source_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/503377/1026369/main-image",
+        "verified_at": "2026-12-15T22:59:21.445Z",
+        "rights": {
+          "basis": "Met Open Access (CC0)",
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "note": "Francis H. Smith Sr. / The Metropolitan Museum of Art. Public-domain collection image; resized."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "musical instruments"
+          ],
+          "topic": [
+            "glass",
+            "friction",
+            "Baltimore"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Francis H. Smith Sr."
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-15T22:59:21.445Z",
+          "note": "Museum collection record and exact open-access source photograph verified."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/503377",
+          "label": "Collection record and object credit"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/503377/1026369/main-image",
+          "label": "Exact museum photograph"
+        }
+      ]
+    },
+    {
+      "id": "met-serpent-504257",
+      "type": "article",
+      "title": "The Serpent",
+      "summary": "A French bass wind instrument, made of wood and covered in leather, coils back on itself.",
+      "comment": "Follow the bends until you find the finger holes.",
+      "url": "https://www.metmuseum.org/art/collection/search/504257",
+      "language": "en",
+      "keywords": [
+        "wind instruments",
+        "leather",
+        "church music"
+      ],
+      "preview": {
+        "url": "previews/2026-12-16-serpent.webp",
+        "alt": "A dark coiled French serpent with finger holes, photographed by the Met",
+        "kind": "source-image",
+        "source_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/504257/1026599/main-image",
+        "verified_at": "2026-12-15T22:59:21.445Z",
+        "rights": {
+          "basis": "Met Open Access (CC0)",
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "note": "Unknown French maker / The Metropolitan Museum of Art. Public-domain collection image; resized."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "musical instruments"
+          ],
+          "topic": [
+            "wind instruments",
+            "leather",
+            "church music"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unknown French maker"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-15T22:59:21.445Z",
+          "note": "Museum collection record and exact open-access source photograph verified."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/504257",
+          "label": "Collection record and object credit"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/504257/1026599/main-image",
+          "label": "Exact museum photograph"
+        }
+      ]
+    },
+    {
+      "id": "tyndall-sound-one-prong-54969",
+      "type": "article",
+      "title": "One Prong Is Louder?",
+      "summary": "John Tyndall describes making a tuning fork sound louder by partly shielding one of its prongs.",
+      "comment": "Skip to the paragraph with the cardboard tube. Adding a barrier is the trick.",
+      "url": "https://www.gutenberg.org/files/54969/54969-h/54969-h.htm#Page_396",
+      "language": "en",
+      "keywords": [
+        "tuning fork",
+        "interference",
+        "experiment"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "sound physics"
+          ],
+          "topic": [
+            "tuning fork",
+            "interference",
+            "experiment"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "John Tyndall"
+          ],
+          "platform": [
+            "Project Gutenberg"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-15T22:59:21.445Z",
+          "note": "Original text and the cited passage opened successfully."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.gutenberg.org/files/54969/54969-h/54969-h.htm#Page_396",
+          "label": "Original text or source"
+        }
+      ]
+    },
+    {
+      "id": "met-sanxian-500571",
+      "type": "article",
+      "title": "Three Strings, No Frets",
+      "summary": "This nineteenth-century Chinese sanxian has a long rosewood neck and a skin-covered body.",
+      "comment": "Start at the tiny body, then follow the straight neck all the way up.",
+      "url": "https://www.metmuseum.org/art/collection/search/500571",
+      "language": "en",
+      "keywords": [
+        "strings",
+        "China",
+        "rosewood"
+      ],
+      "preview": {
+        "url": "previews/2026-12-16-sanxian.webp",
+        "alt": "Full-length museum photograph of a Chinese sanxian with its long neck and small body",
+        "kind": "source-image",
+        "source_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/500571/1019274/main-image",
+        "verified_at": "2026-12-15T22:59:21.445Z",
+        "rights": {
+          "basis": "Met Open Access (CC0)",
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "note": "Unknown Chinese maker / The Metropolitan Museum of Art. Public-domain collection image; resized and padded to retain the full instrument."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "musical instruments"
+          ],
+          "topic": [
+            "strings",
+            "China",
+            "rosewood"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unknown Chinese maker"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-15T22:59:21.445Z",
+          "note": "Museum collection record and exact open-access source photograph verified."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/500571",
+          "label": "Collection record and object credit"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/500571/1019274/main-image",
+          "label": "Exact museum photograph"
+        }
+      ]
+    },
+    {
+      "id": "nasa-voyager-golden-record-track-list",
+      "type": "article",
+      "title": "A Track List for Space",
+      "summary": "Voyager’s Golden Record music list runs from Senegalese percussion to a Japanese shakuhachi piece.",
+      "comment": "Read three rows out of order. It feels more like opening a mixtape than a museum label.",
+      "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/",
+      "language": "en",
+      "keywords": [
+        "Voyager",
+        "music",
+        "track list"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "space and music"
+          ],
+          "topic": [
+            "Voyager",
+            "music",
+            "track list"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "NASA / Voyager Golden Record team"
+          ],
+          "platform": [
+            "NASA Science"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-15T22:59:21.445Z",
+          "note": "NASA page and music table directly opened; this card links to the list, not a verified player."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/",
+          "label": "Original text or source"
+        }
+      ]
+    },
+    {
+      "id": "shelley-music-soft-voices-4798",
+      "type": "article",
+      "title": "Music, When Soft Voices Die",
+      "summary": "Shelley gives a vanished sound an afterlife in an eight-line poem.",
+      "comment": "A quiet last track, with no play button.",
+      "url": "https://www.gutenberg.org/cache/epub/4798/pg4798-images.html#id01426",
+      "language": "en",
+      "keywords": [
+        "memory",
+        "sound",
+        "short poem"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "poetry"
+          ],
+          "topic": [
+            "memory",
+            "sound",
+            "short poem"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Percy Bysshe Shelley"
+          ],
+          "platform": [
+            "Project Gutenberg"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-15T22:59:21.445Z",
+          "note": "Original text and the cited passage opened successfully."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/4798/pg4798-images.html#id01426",
+          "label": "Original text or source"
+        }
+      ]
+    }
+  ]
+}
