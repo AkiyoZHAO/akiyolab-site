@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-17",
+  "date": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "title": "Where the Ice Ends",
+  "intro": "A quiet Dutch canal, a road crossed on skates, and the small rules that keep a winter route going.",
+  "items": [
+    {
+      "id": "sepp-weersloot-ransdorp-20120210",
+      "type": "article",
+      "title": "An Afternoon on the Weersloot",
+      "summary": "Tiny figures cross the frozen water near Ransdorp in this photograph from February 2012.",
+      "comment": "Look for the stroller. It makes the canal feel like a regular neighborhood street.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Ice_skating%2C_febr._10%2C_2012._Weersloot%2C_Ransdorp_%28Amsterdam%2C_landelijk_Noord%29%2C_North_Holland%2C_Netherlands_-_panoramio.jpg",
+      "keywords": [
+        "canal skating",
+        "winter photography",
+        "Ransdorp"
+      ],
+      "preview": {
+        "url": "previews/2026-12-17-weersloot.webp",
+        "alt": "Skaters and a stroller in an open winter landscape at the Weersloot",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ice_skating%2C_febr._10%2C_2012._Weersloot%2C_Ransdorp_%28Amsterdam%2C_landelijk_Noord%29%2C_North_Holland%2C_Netherlands_-_panoramio.jpg",
+        "verified_at": "2026-12-16T23:06:35.261Z",
+        "rights": {
+          "basis": "CC BY-SA 3.0 Unported",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "note": "Maarten Sepp / Wikimedia Commons · CC BY-SA 3.0 Unported. Resized and converted to WebP; same license."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "winter"
+          ],
+          "topic": [
+            "canal skating",
+            "winter photography",
+            "Ransdorp"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Maarten Sepp"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-16T23:06:35.261Z",
+          "note": "Collection record, license and exact source image checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Ice_skating%2C_febr._10%2C_2012._Weersloot%2C_Ransdorp_%28Amsterdam%2C_landelijk_Noord%29%2C_North_Holland%2C_Netherlands_-_panoramio.jpg",
+          "label": "Photograph and license"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ice_skating%2C_febr._10%2C_2012._Weersloot%2C_Ransdorp_%28Amsterdam%2C_landelijk_Noord%29%2C_North_Holland%2C_Netherlands_-_panoramio.jpg",
+          "label": "Original photograph"
+        }
+      ]
+    },
+    {
+      "id": "sepp-nieuwe-gouw-klunen-20120210",
+      "type": "article",
+      "title": "When the Canal Meets a Road",
+      "summary": "The same photographer caught skaters crossing a road in Ransdorp on the same day. Walking a gap in skates is called klunen.",
+      "comment": "The route keeps going even when the surface changes.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Ice_skating_and_%22klunen%22_%28crossing_a_road_on_skates%29._Febr._10%2C_2012._Nieuwe_Gouw%2C_Ransdorp_%28Amsterdam%2C_landelijk_Noord%29%2C_North_Holland%2C_Netherlands_-_panoramio.jpg",
+      "keywords": [
+        "klunen",
+        "road crossing",
+        "Ransdorp"
+      ],
+      "preview": {
+        "url": "previews/2026-12-17-klunen.webp",
+        "alt": "Skaters walking across a road at Nieuwe Gouw in Ransdorp",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ice_skating_and_%22klunen%22_%28crossing_a_road_on_skates%29._Febr._10%2C_2012._Nieuwe_Gouw%2C_Ransdorp_%28Amsterdam%2C_landelijk_Noord%29%2C_North_Holland%2C_Netherlands_-_panoramio.jpg",
+        "verified_at": "2026-12-16T23:06:35.261Z",
+        "rights": {
+          "basis": "CC BY-SA 3.0 Unported",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "note": "Maarten Sepp / Wikimedia Commons · CC BY-SA 3.0 Unported. Resized and converted to WebP; same license."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "winter"
+          ],
+          "topic": [
+            "klunen",
+            "road crossing",
+            "Ransdorp"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Maarten Sepp"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-16T23:06:35.261Z",
+          "note": "Collection record, license and exact source image checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Ice_skating_and_%22klunen%22_%28crossing_a_road_on_skates%29._Febr._10%2C_2012._Nieuwe_Gouw%2C_Ransdorp_%28Amsterdam%2C_landelijk_Noord%29%2C_North_Holland%2C_Netherlands_-_panoramio.jpg",
+          "label": "Photograph and license"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ice_skating_and_%22klunen%22_%28crossing_a_road_on_skates%29._Febr._10%2C_2012._Nieuwe_Gouw%2C_Ransdorp_%28Amsterdam%2C_landelijk_Noord%29%2C_North_Holland%2C_Netherlands_-_panoramio.jpg",
+          "label": "Original photograph"
+        }
+      ]
+    },
+    {
+      "id": "elfstedentocht-klunen-rule-2025",
+      "type": "article",
+      "title": "A Sign for the Part You Walk",
+      "summary": "Friesland’s separate Eleven Cities race rules say that, when a crossing isn’t fully visible, a sign should give the walking distance where possible.",
+      "comment": "Article 10.1(d) treats the walk as part of the route, not a detour off it.",
+      "language": "en",
+      "url": "https://elfstedentocht.frl/wp-content/uploads/2025/12/Wedstrijdreglement-2025-2026-1-december-2025.pdf",
+      "keywords": [
+        "race rules",
+        "klunen",
+        "Friesland"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "winter"
+          ],
+          "topic": [
+            "race rules",
+            "klunen",
+            "Friesland"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "De Friesche Elf Steden"
+          ],
+          "platform": [
+            "Race organizer"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-16T23:06:35.261Z",
+          "note": "Official Dutch PDF opened; article 10.1(d) checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://elfstedentocht.frl/wp-content/uploads/2025/12/Wedstrijdreglement-2025-2026-1-december-2025.pdf",
+          "label": "Original source"
+        }
+      ]
+    },
+    {
+      "id": "elfstedentocht-official-history",
+      "type": "article",
+      "title": "Eleven Cities, Both Ways",
+      "summary": "The organizers’ history shows that several early editions took the cities in the opposite order from the later route.",
+      "comment": "Same start and finish, a different first town.",
+      "language": "en",
+      "url": "https://elfstedentocht.frl/en/history/",
+      "keywords": [
+        "route history",
+        "Friesland",
+        "canal skating"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "winter"
+          ],
+          "topic": [
+            "route history",
+            "Friesland",
+            "canal skating"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "De Friesche Elf Steden"
+          ],
+          "platform": [
+            "Race organizer"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-16T23:06:35.261Z",
+          "note": "English organizer history and route section checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://elfstedentocht.frl/en/history/",
+          "label": "Original source"
+        }
+      ]
+    },
+    {
+      "id": "liefferink-ice-friction-prx-011025",
+      "type": "article",
+      "title": "The Ice Isn’t Equally Slippery",
+      "summary": "A lab team measured ice friction across temperature and load using, among other things, a model skate.",
+      "comment": "The interesting bit: near melting, softer ice can actually mean more friction.",
+      "language": "en",
+      "url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.11.011025",
+      "keywords": [
+        "ice friction",
+        "model skate",
+        "materials"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "winter"
+          ],
+          "topic": [
+            "ice friction",
+            "model skate",
+            "materials"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Rinse W. Liefferink and colleagues"
+          ],
+          "platform": [
+            "Physical Review X"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-16T23:06:35.261Z",
+          "note": "Open research article and model-skate description checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.11.011025",
+          "label": "Original source"
+        }
+      ]
+    },
+    {
+      "id": "dodge-hans-brinker-gutenberg-34378",
+      "type": "article",
+      "title": "A Pair of Silver Skates",
+      "summary": "In Mary Mapes Dodge’s novel, Hans and Gretel weigh which of them has the better chance if there’s money for only one pair.",
+      "comment": "The choice is more interesting than the trophy.",
+      "language": "en",
+      "url": "https://www.gutenberg.org/cache/epub/34378/pg34378-images.html",
+      "keywords": [
+        "fiction",
+        "silver skates",
+        "siblings"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "winter"
+          ],
+          "topic": [
+            "fiction",
+            "silver skates",
+            "siblings"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Mary Mapes Dodge"
+          ],
+          "platform": [
+            "Project Gutenberg"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-16T23:06:35.261Z",
+          "note": "Full English text and the siblings’ discussion checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/34378/pg34378-images.html",
+          "label": "Original source"
+        }
+      ]
+    }
+  ]
+}
