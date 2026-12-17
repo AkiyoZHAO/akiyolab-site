@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-18",
+  "date": "2026-12-18",
+  "timezone": "Asia/Shanghai",
+  "title": "The Herd Inside the Ring",
+  "intro": "A split ring, a few very small horses, and the workshop that could make a herd at once.",
+  "items": [
+    {
+      "id": "seiffen-ring-lathe-kuhn-2007",
+      "type": "article",
+      "title": "Find the Animal in the Ring",
+      "summary": "A belt-driven lathe and a split wooden ring sit together in Seiffen’s toy museum.",
+      "comment": "Look to the right of the long tool rest. The cut face gives away what the circle was hiding.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Reiffendrehen_01.jpg",
+      "keywords": [
+        "ring turning",
+        "workshop",
+        "Seiffen"
+      ],
+      "preview": {
+        "url": "previews/2026-12-18-lathe.webp",
+        "alt": "A belt-driven lathe and a split wooden ring on the workbench in Seiffen",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Reiffendrehen_01.jpg",
+        "verified_at": "2026-12-17T23:04:37.341Z",
+        "rights": {
+          "basis": "CC BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "note": "Stefan Kühn / Wikimedia Commons · CC BY-SA 3.0. Resized and converted to WebP without cropping; same license."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "craft and stories"
+          ],
+          "topic": [
+            "ring turning",
+            "workshop",
+            "Seiffen"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Stefan Kühn"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-17T23:04:37.341Z",
+          "note": "Opened the collection record, verified the license, and inspected the downloaded original image."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Reiffendrehen_01.jpg",
+          "label": "Photograph and license"
+        },
+        {
+          "url": "https://www.spielzeugmuseum-seiffen.de/spielzeug_im_museum.cfm?s=d",
+          "label": "Museum explanation of ring turning"
+        }
+      ]
+    },
+    {
+      "id": "ore-mountain-horses-vitavia-2015",
+      "type": "article",
+      "title": "Three Little Horses and One More to Come",
+      "summary": "Vitavia photographed these three-centimeter wooden horses from the Ore Mountains beside a thicker ring section.",
+      "comment": "The chunk at the top right looks like several horses still waiting to be split apart.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Erzgebirgische_Holz-Reifentiere2.JPG",
+      "keywords": [
+        "wooden horses",
+        "miniatures",
+        "ring turning"
+      ],
+      "preview": {
+        "url": "previews/2026-12-18-horses.webp",
+        "alt": "Three small wooden horse figures and a thicker section with the same horse profile on green cloth",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Erzgebirgische_Holz-Reifentiere2.JPG",
+        "verified_at": "2026-12-17T23:04:37.341Z",
+        "rights": {
+          "basis": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Vitavia / Wikimedia Commons · CC BY-SA 4.0. Resized and converted to WebP without cropping; same license."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "craft and stories"
+          ],
+          "topic": [
+            "wooden horses",
+            "miniatures",
+            "ring turning"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Vitavia"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-17T23:04:37.341Z",
+          "note": "Opened the exact file record, checked the photographer and license, and inspected the image."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Erzgebirgische_Holz-Reifentiere2.JPG",
+          "label": "Photograph and license"
+        },
+        {
+          "url": "https://www.spielzeugmuseum-seiffen.de/spielzeug_im_museum.cfm?s=d",
+          "label": "Museum account of splitting and finishing the figures"
+        }
+      ]
+    },
+    {
+      "id": "seiffen-museum-stamm-ring-tier",
+      "type": "article",
+      "title": "From Wet Spruce to a Herd",
+      "summary": "Seiffen’s toy museum explains why the turner cannot see the animal’s outline until the wet spruce ring is split.",
+      "comment": "You can shape an entire herd before you get a proper look at the first horse.",
+      "language": "de",
+      "url": "https://www.spielzeugmuseum-seiffen.de/spielzeug_im_museum.cfm?s=d",
+      "keywords": [
+        "spruce",
+        "woodturning",
+        "museum"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "craft and stories"
+          ],
+          "topic": [
+            "spruce",
+            "woodturning",
+            "museum"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Erzgebirgisches Spielzeugmuseum Seiffen"
+          ],
+          "platform": [
+            "Museum"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-17T23:04:37.341Z",
+          "note": "Opened the German museum text and checked the Stamm–Ring–Tier section."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.spielzeugmuseum-seiffen.de/spielzeug_im_museum.cfm?s=d",
+          "label": "Original source"
+        }
+      ]
+    },
+    {
+      "id": "seiffen-glass-mold-exhibit-2026",
+      "type": "article",
+      "title": "The Glass Molds Behind the Toys",
+      "summary": "A Seiffen exhibit uses loans from Neuhausen’s glassworks museum and student-built dioramas to trace a craft connection.",
+      "comment": "The next clue in a wooden horse’s family tree might be a mold for glass.",
+      "language": "de",
+      "url": "https://seiffen.de/nachrichten/eroeffnung-die-wurzeln-der-ringe-vom-glasformenmachen-zum-reifendrehen/",
+      "keywords": [
+        "glass molds",
+        "craft history",
+        "dioramas"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "craft and stories"
+          ],
+          "topic": [
+            "glass molds",
+            "craft history",
+            "dioramas"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Kurort Seiffen"
+          ],
+          "platform": [
+            "Municipal exhibit page"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-17T23:04:37.341Z",
+          "note": "Opened the exhibition announcement and checked its description of the loans and dioramas."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://seiffen.de/nachrichten/eroeffnung-die-wurzeln-der-ringe-vom-glasformenmachen-zum-reifendrehen/",
+          "label": "Original source"
+        }
+      ]
+    },
+    {
+      "id": "seiffen-preissler-lathe-1760",
+      "type": "article",
+      "title": "The Lathe That Stayed Put",
+      "summary": "Seiffen’s open-air museum grew around a water-powered turning works from 1760 that survives in its original location.",
+      "comment": "Most of the buildings came to the museum. This one is the reason the museum came here.",
+      "language": "de",
+      "url": "https://www.spielzeugmuseum-seiffen.de/freilichtmuseum_geschichte.cfm",
+      "keywords": [
+        "water power",
+        "museum history",
+        "Seiffen"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "craft and stories"
+          ],
+          "topic": [
+            "water power",
+            "museum history",
+            "Seiffen"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Erzgebirgisches Freilichtmuseum Seiffen"
+          ],
+          "platform": [
+            "Museum"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-17T23:04:37.341Z",
+          "note": "Opened the museum history page and checked the account of the Preissler works."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.spielzeugmuseum-seiffen.de/freilichtmuseum_geschichte.cfm",
+          "label": "Original source"
+        }
+      ]
+    },
+    {
+      "id": "librivox-hoffmann-cullum-christmas-eve",
+      "type": "audio",
+      "title": "Christmas Eve, Before the Door Opens",
+      "summary": "Sandra Cullum reads the 6:41 opening chapter of Hoffmann’s Nutcracker and Mouse King in English.",
+      "comment": "End in the dark room with the children waiting for the presents. There’s no need to commit to the whole book.",
+      "language": "en",
+      "url": "https://archive.org/download/nutcrackerandmouseking_1509_librivox/nutcrackerandmouseking_01_hoffman_64kb.mp3",
+      "keywords": [
+        "winter story",
+        "audiobook",
+        "Hoffmann"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "craft and stories"
+          ],
+          "topic": [
+            "winter story",
+            "audiobook",
+            "Hoffmann"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "7 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "E. T. A. Hoffmann; read by Sandra Cullum"
+          ],
+          "platform": [
+            "LibriVox / Internet Archive"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-17T23:04:37.341Z",
+          "note": "Checked the LibriVox chapter listing and downloaded and probed the linked MP3; browser playback not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://archive.org/download/nutcrackerandmouseking_1509_librivox/nutcrackerandmouseking_01_hoffman_64kb.mp3",
+          "label": "Original source"
+        },
+        {
+          "url": "https://librivox.org/nutcracker-and-mouse-king-by-e-t-a-hoffmann/",
+          "label": "Reader, chapter and duration"
+        }
+      ]
+    }
+  ]
+}
