@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-19",
+  "date": "2026-12-19",
+  "timezone": "Asia/Shanghai",
+  "title": "The Light Wasn’t Blinking",
+  "intro": "Look up through a glass beehive, count flashes off the coast, and hear a keeper’s son describe the foghorn he barely noticed.",
+  "items": [
+    {
+      "id": "point-reyes-fresnel-schulenburg",
+      "type": "article",
+      "title": "Under the Glass Beehive",
+      "summary": "Frank Schulenburg photographed the restored first-order Fresnel lens at Point Reyes from below in 2019.",
+      "comment": "The red base looks solid. The stripes above it are the part that throws light out to sea.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:First_order_Fresnel_lens_at_Point_Reyes_lighthouse.jpg",
+      "keywords": [
+        "Fresnel lens",
+        "Point Reyes",
+        "prisms"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "coastal life"
+          ],
+          "topic": [
+            "Fresnel lens",
+            "Point Reyes",
+            "prisms"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Frank Schulenburg"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-18T22:57:03.045Z",
+          "note": "Opened the exact file record and inspected the downloaded photograph and its WebP preview."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:First_order_Fresnel_lens_at_Point_Reyes_lighthouse.jpg",
+          "label": "Photograph and photographer’s license"
+        },
+        {
+          "url": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+          "label": "NPS account of the lens and its clockwork"
+        }
+      ],
+      "preview": {
+        "verified_at": "2026-12-18T22:57:03.045Z",
+        "kind": "source-image",
+        "url": "previews/2026-12-19-reyes.webp",
+        "alt": "Looking up into the glass and brass Fresnel lens at Point Reyes above its red pedestal",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/First_order_Fresnel_lens_at_Point_Reyes_lighthouse.jpg",
+        "rights": {
+          "basis": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Frank Schulenburg / Wikimedia Commons · CC BY-SA 4.0. Resized and converted to WebP without cropping; same license."
+        }
+      }
+    },
+    {
+      "id": "bodie-island-lens-nps-2013",
+      "type": "article",
+      "title": "Glass on the Left, Marsh on the Right",
+      "summary": "A National Park Service photograph puts Bodie Island’s Fresnel prisms and the North Carolina marsh in the same frame.",
+      "comment": "Stand here for a second. The marsh looks almost flat enough to slide between the prisms.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:The_first_order_fresnel_lens_and_the_view_from_the_Bodie_Island_Lighthouse._(5d77b4f1-1dd8-b71c-071b-eb2a7815ea4e).jpg",
+      "keywords": [
+        "Bodie Island",
+        "marsh",
+        "Fresnel lens"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "coastal life"
+          ],
+          "topic": [
+            "Bodie Island",
+            "marsh",
+            "Fresnel lens"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Dave Krueger / National Park Service"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-18T22:57:03.045Z",
+          "note": "Opened the exact file and public-domain record; downloaded and inspected the original photograph and its WebP preview."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:The_first_order_fresnel_lens_and_the_view_from_the_Bodie_Island_Lighthouse._(5d77b4f1-1dd8-b71c-071b-eb2a7815ea4e).jpg",
+          "label": "Exact file, credit and public-domain statement"
+        },
+        {
+          "url": "https://npgallery.nps.gov/AssetDetail/5d77b4f1-1dd8-b71c-071b-eb2a7815ea4e",
+          "label": "NPS collection record"
+        }
+      ],
+      "preview": {
+        "verified_at": "2026-12-18T22:57:03.045Z",
+        "kind": "source-image",
+        "url": "previews/2026-12-19-bodie.webp",
+        "alt": "Stacked Fresnel prisms beside windows looking over a flat marsh at Bodie Island Lighthouse",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/The_first_order_fresnel_lens_and_the_view_from_the_Bodie_Island_Lighthouse._%285d77b4f1-1dd8-b71c-071b-eb2a7815ea4e%29.jpg",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://commons.wikimedia.org/wiki/File:The_first_order_fresnel_lens_and_the_view_from_the_Bodie_Island_Lighthouse._(5d77b4f1-1dd8-b71c-071b-eb2a7815ea4e).jpg#Licensing",
+          "note": "Dave Krueger / U.S. National Park Service · U.S. public domain. Resized and converted to WebP without cropping."
+        }
+      }
+    },
+    {
+      "id": "nps-point-reyes-clockwork-watch",
+      "type": "article",
+      "title": "The Light Wasn’t Blinking",
+      "summary": "At historic Point Reyes, clockwork rotated the lens to sweep a flash past the same point every five seconds.",
+      "comment": "On the water it was a blink. Inside the tower it was glass and gears turning around a steady flame.",
+      "language": "en",
+      "url": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+      "keywords": [
+        "clockwork",
+        "flash pattern",
+        "keepers"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "coastal life"
+          ],
+          "topic": [
+            "clockwork",
+            "flash pattern",
+            "keepers"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "National Park Service"
+          ],
+          "platform": [
+            "National Park Service"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-18T22:57:03.045Z",
+          "note": "Opened the NPS history and corroborating light-station account; recommends the written history, not the embedded media."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+          "label": "Lighthouse history and five-second flash"
+        },
+        {
+          "url": "https://www.nps.gov/pore/learn/photosmultimedia/photogallery_thenandnow_pointreyeslighthouse.htm",
+          "label": "Keeper’s winding interval and timeline"
+        }
+      ]
+    },
+    {
+      "id": "trinity-bishop-and-wolf-light-characters",
+      "type": "article",
+      "title": "One Flash or Two?",
+      "summary": "Trinity House lists two flashes per 15-second cycle at Bishop Rock and one per 15-second cycle at Wolf Rock.",
+      "comment": "Both repeat on the same clock. The number of flashes is the clue.",
+      "language": "en",
+      "url": "https://www.trinityhouse.co.uk/lighthouses-and-lightvessels/bishop-rock-lighthouse",
+      "keywords": [
+        "Bishop Rock",
+        "Wolf Rock",
+        "light signatures"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "coastal life"
+          ],
+          "topic": [
+            "Bishop Rock",
+            "Wolf Rock",
+            "light signatures"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Trinity House"
+          ],
+          "platform": [
+            "Trinity House"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-18T22:57:03.045Z",
+          "note": "Opened both official light records and compared the Character fields."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.trinityhouse.co.uk/lighthouses-and-lightvessels/bishop-rock-lighthouse",
+          "label": "Bishop Rock: Fl (2) 15s"
+        },
+        {
+          "url": "https://www.trinityhouse.co.uk/lighthouses-and-lightvessels/wolf-rock-lighthouse",
+          "label": "Wolf Rock: Fl 15s"
+        }
+      ]
+    },
+    {
+      "id": "ronald-rosie-foghorn-nps-interview",
+      "type": "audio",
+      "title": "The Foghorn Nobody Heard",
+      "summary": "In a 25-second interview, the son of South Manitou Island’s last lighthouse keeper remembers visitors jolted awake by a sound his family barely noticed.",
+      "comment": "He has to stop and listen for the very thing that sends guests out of bed.",
+      "language": "en",
+      "url": "https://www.nps.gov/media/video/view.htm?id=50DA6614-157B-4CF5-B87F-91E62E3844F7",
+      "keywords": [
+        "foghorn",
+        "South Manitou Island",
+        "oral history"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "coastal life"
+          ],
+          "topic": [
+            "foghorn",
+            "South Manitou Island",
+            "oral history"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "25 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Ronald Rosie / National Park Service"
+          ],
+          "platform": [
+            "National Park Service"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-18T22:57:03.045Z",
+          "note": "Opened the NPS player page and transcript. The linked MP3 downloaded and was recognized as 24.94 seconds; in-page playback was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nps.gov/media/video/view.htm?id=50DA6614-157B-4CF5-B87F-91E62E3844F7",
+          "label": "Original interview and transcript"
+        },
+        {
+          "url": "https://www.nps.gov/nps-audiovideo/audiovideo/b26b04b2-2fa9-43d4-9257-4dd11fd1e36b.mp3",
+          "label": "Direct NPS audio file"
+        }
+      ]
+    },
+    {
+      "id": "longfellow-the-lighthouse-seaside",
+      "type": "article",
+      "title": "The Lighthouse",
+      "summary": "Longfellow’s poem watches a rocky ledge from shore as the last daylight goes and the light comes into view.",
+      "comment": "Read the opening slowly. You can see the waves before you hear a thing.",
+      "language": "en",
+      "url": "https://en.wikisource.org/wiki/The_Lighthouse_(Longfellow)",
+      "keywords": [
+        "poetry",
+        "twilight",
+        "sea"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "coastal life"
+          ],
+          "topic": [
+            "poetry",
+            "twilight",
+            "sea"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Henry Wadsworth Longfellow"
+          ],
+          "platform": [
+            "Wikisource"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-18T22:57:03.045Z",
+          "note": "Opened the complete transcription of the poem in The Seaside and the Fireside."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://en.wikisource.org/wiki/The_Lighthouse_(Longfellow)",
+          "label": "Complete poem"
+        }
+      ]
+    }
+  ]
+}
