@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-20",
+  "date": "2026-12-20",
+  "timezone": "Asia/Shanghai",
+  "title": "Two Tickets and a Summer Snow",
+  "intro": "Turn four pages from a 1937 Swiss trip: two train tickets, summer snow, a green hotel card, and the plan tucked in the back.",
+  "items": [
+    {
+      "id": "rijksmuseum-1937-interlaken-album",
+      "type": "article",
+      "title": "Two Tickets to Keep",
+      "summary": "Two train tickets share a page with Swiss mountain views and a group portrait from an August 1937 coach tour.",
+      "comment": "Spot the two little rectangles before opening the full scan.",
+      "language": "nl",
+      "url": "https://www.rijksmuseum.nl/nl/collectie/object/5de-dag-van-Meiringen-naar-Interlaken--9b60c48fe2b646691e861ef431f06693",
+      "keywords": [
+        "Interlaken",
+        "train tickets",
+        "travel album"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "travel history"
+          ],
+          "topic": [
+            "Interlaken",
+            "train tickets",
+            "travel album"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Anonymous"
+          ],
+          "platform": [
+            "Rijksmuseum"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-19T23:05:25Z",
+          "note": "Opened the museum record and inspected the original scan in its small-screen rendition. Fine print is easier in the full museum scan."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.rijksmuseum.nl/nl/collectie/object/5de-dag-van-Meiringen-naar-Interlaken--9b60c48fe2b646691e861ef431f06693",
+          "label": "Original museum record and its Public Domain mark"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-20-tickets.webp",
+        "alt": "Black album paper with two tan train tickets, scenery and a group photo",
+        "kind": "source-image",
+        "source_url": "https://iiif.micr.io/boNvG/full/1200,/0/default.jpg",
+        "verified_at": "2026-12-19T23:05:25Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.rijksmuseum.nl/nl/collectie/object/5de-dag-van-Meiringen-naar-Interlaken--9b60c48fe2b646691e861ef431f06693",
+          "note": "Anonymous / Rijksmuseum, NG-2007-22-50 · Public Domain. Resized to WebP, uncropped."
+        }
+      }
+    },
+    {
+      "id": "rijksmuseum-1937-in-de-sneeuw",
+      "type": "article",
+      "title": "Snow in August",
+      "summary": "Three photographs of the travelers share the page with a hotel card from Brunnen. The trip took place August 2–12, 1937.",
+      "comment": "The green hotel card is the only splash of color on the page.",
+      "language": "nl",
+      "url": "https://www.rijksmuseum.nl/nl/collectie/object/In-de-sneeuw--78404219c90b25981ccac2acad9e177e",
+      "keywords": [
+        "summer snow",
+        "Brunnen",
+        "hotel card"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "travel history"
+          ],
+          "topic": [
+            "summer snow",
+            "Brunnen",
+            "hotel card"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Anonymous"
+          ],
+          "platform": [
+            "Rijksmuseum"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-19T23:05:25Z",
+          "note": "Opened the museum record and inspected the original scan in its small-screen rendition. Fine print is easier in the full museum scan."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.rijksmuseum.nl/nl/collectie/object/In-de-sneeuw--78404219c90b25981ccac2acad9e177e",
+          "label": "Original museum record and its Public Domain mark"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-20-snow-card.webp",
+        "alt": "Black album page with three monochrome travel photos and a green hotel card in the lower right",
+        "kind": "source-image",
+        "source_url": "https://iiif.micr.io/jMdRO/full/1200,/0/default.jpg",
+        "verified_at": "2026-12-19T23:05:25Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.rijksmuseum.nl/nl/collectie/object/In-de-sneeuw--78404219c90b25981ccac2acad9e177e",
+          "note": "Anonymous / Rijksmuseum, NG-2007-22-52 · Public Domain. Resized to WebP, uncropped."
+        }
+      }
+    },
+    {
+      "id": "rijksmuseum-1937-meiringen-brunnen",
+      "type": "article",
+      "title": "Four Corners of Day Six",
+      "summary": "The day-six page, headed Meiringen to Brunnen, pairs mountain views with two small photos of the travelers in snow.",
+      "comment": "The white captions hold the middle while the photos pull your eye to the corners.",
+      "language": "nl",
+      "url": "https://www.rijksmuseum.nl/nl/collectie/object/6de-dag-Meiringen-Brunnen--0ca0bc623db15fe190b1ea31e47d09d8",
+      "keywords": [
+        "Meiringen",
+        "Brunnen",
+        "album layout"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "travel history"
+          ],
+          "topic": [
+            "Meiringen",
+            "Brunnen",
+            "album layout"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Anonymous"
+          ],
+          "platform": [
+            "Rijksmuseum"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-19T23:05:25Z",
+          "note": "Opened the museum record and inspected the original scan in its small-screen rendition. Fine print is easier in the full museum scan."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.rijksmuseum.nl/nl/collectie/object/6de-dag-Meiringen-Brunnen--0ca0bc623db15fe190b1ea31e47d09d8",
+          "label": "Original museum record and its Public Domain mark"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-20-day-six.webp",
+        "alt": "Four monochrome photographs at the corners of a dark album page with handwritten white captions",
+        "kind": "source-image",
+        "source_url": "https://iiif.micr.io/sjrRy/full/1200,/0/default.jpg",
+        "verified_at": "2026-12-19T23:05:25Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.rijksmuseum.nl/nl/collectie/object/6de-dag-Meiringen-Brunnen--0ca0bc623db15fe190b1ea31e47d09d8",
+          "note": "Anonymous / Rijksmuseum, NG-2007-22-51 · Public Domain. Resized to WebP, uncropped."
+        }
+      }
+    },
+    {
+      "id": "rijksmuseum-1937-loose-itinerary",
+      "type": "article",
+      "title": "The Plan in the Back",
+      "summary": "The Dutch tour’s printed itinerary is still loose in the back of the album, with notes in pencil.",
+      "comment": "This is what was meant to happen. The tickets are what someone brought home.",
+      "language": "nl",
+      "url": "https://www.rijksmuseum.nl/nl/collectie/object/Naar-het-Berner-Oberland-en-Centraal-Zwitserland--f717417f4ed5788c7fc55bd62279d3ce",
+      "keywords": [
+        "itinerary",
+        "ephemera",
+        "annotations"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "travel history"
+          ],
+          "topic": [
+            "itinerary",
+            "ephemera",
+            "annotations"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Anonymous"
+          ],
+          "platform": [
+            "Rijksmuseum"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-19T23:05:25Z",
+          "note": "Opened the museum record and inspected the original scan in its small-screen rendition. Fine print is easier in the full museum scan."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.rijksmuseum.nl/nl/collectie/object/Naar-het-Berner-Oberland-en-Centraal-Zwitserland--f717417f4ed5788c7fc55bd62279d3ce",
+          "label": "Original museum record and its Public Domain mark"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-20-itinerary.webp",
+        "alt": "A narrow Dutch printed itinerary with dense black text and faint pencil notes",
+        "kind": "source-image",
+        "source_url": "https://iiif.micr.io/NpgXi/full/1200,/0/default.jpg",
+        "verified_at": "2026-12-19T23:05:25Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.rijksmuseum.nl/nl/collectie/object/Naar-het-Berner-Oberland-en-Centraal-Zwitserland--f717417f4ed5788c7fc55bd62279d3ce",
+          "note": "Anonymous / Rijksmuseum, NG-2007-22-A · Public Domain. Resized to WebP, uncropped."
+        }
+      }
+    },
+    {
+      "id": "zentralbahn-brunig-1888-history",
+      "type": "article",
+      "title": "Three Carriages Over the Pass",
+      "summary": "Zentralbahn’s timeline starts the Brünig crossing in 1888 with a steam locomotive hauling three light passenger coaches.",
+      "comment": "A quick detour into rail history, not an identification of the two tickets.",
+      "language": "en",
+      "url": "https://www.zentralbahn.ch/en/get-to-know-us/zentralbahn/history",
+      "keywords": [
+        "Brünig Pass",
+        "rail history"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "travel history"
+          ],
+          "topic": [
+            "Brünig Pass",
+            "rail history"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Zentralbahn"
+          ],
+          "platform": [
+            "Zentralbahn"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-19T23:05:25Z",
+          "note": "Opened the official operator’s history and checked the dated entry in the text."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.zentralbahn.ch/en/get-to-know-us/zentralbahn/history",
+          "label": "Rail or road operator’s published timeline"
+        }
+      ]
+    },
+    {
+      "id": "postbus-1919-simplon-history",
+      "type": "article",
+      "title": "The Mail Takes the Mountain Road",
+      "summary": "Swiss PostBus opened its first route over an Alpine pass in 1919, crossing the Simplon.",
+      "comment": "A different journey altogether, and a reminder of how early buses took to the Alps.",
+      "language": "en",
+      "url": "https://www.postauto.ch/en/about-us-and-news/organization/the-history-of-postbus",
+      "keywords": [
+        "Alps",
+        "coach travel",
+        "PostBus"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "travel history"
+          ],
+          "topic": [
+            "Alps",
+            "coach travel",
+            "PostBus"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "PostBus"
+          ],
+          "platform": [
+            "PostBus"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-19T23:05:25Z",
+          "note": "Opened the official operator’s history and checked the dated entry in the text."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.postauto.ch/en/about-us-and-news/organization/the-history-of-postbus",
+          "label": "Rail or road operator’s published timeline"
+        }
+      ]
+    }
+  ]
+}
