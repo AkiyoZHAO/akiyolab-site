@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-21",
+  "date": "2026-12-21",
+  "timezone": "Asia/Shanghai",
+  "title": "The Opening for the Sun",
+  "intro": "Find the small opening over a stone doorway, follow a line through a mound, and see where winter light lands.",
+  "items": [
+    {
+      "id": "newgrange-entrance-nh53",
+      "type": "article",
+      "title": "The Smaller Opening",
+      "summary": "Above Newgrange’s entrance is a stone opening called the roof-box. Low winter sunlight can pass through it.",
+      "comment": "Look above the doorway: one opening is for people, the other is the light’s way in.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Newgrange.jpg",
+      "keywords": [
+        "roof-box",
+        "Newgrange",
+        "entrance"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "archaeology"
+          ],
+          "topic": [
+            "roof-box",
+            "Newgrange",
+            "entrance"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "NH53"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-20T23:01:23Z",
+          "note": "Opened the exact image record, verified reuse terms, and inspected the original and resized preview."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Newgrange.jpg",
+          "label": "Original and license"
+        },
+        {
+          "url": "https://heritageireland.ie/visit/newgrange-winter-solstice/",
+          "label": "Heritage Ireland’s explanation of the alignment"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-21-entrance.webp",
+        "alt": "A small rectangular opening above the tall entrance, behind a stone carved with spirals",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Entrance_to_Newgrange.jpg",
+        "verified_at": "2026-12-20T23:01:23Z",
+        "rights": {
+          "basis": "CC BY 2.0",
+          "url": "https://creativecommons.org/licenses/by/2.0/",
+          "note": "NH53 / Wikimedia Commons · CC BY 2.0. Resized to WebP without cropping; same license."
+        }
+      }
+    },
+    {
+      "id": "newgrange-cross-section-heart-ireland",
+      "type": "article",
+      "title": "Follow the Yellow Line",
+      "summary": "This cross-section shows the path through the mound. Heritage Ireland puts the reach of the sunlight at up to 19 metres.",
+      "comment": "From the side, the whole mound suddenly makes room for one very thin line.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Newgrange_cross-section.jpg",
+      "keywords": [
+        "cross-section",
+        "winter sunrise",
+        "passage"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "archaeology"
+          ],
+          "topic": [
+            "cross-section",
+            "winter sunrise",
+            "passage"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Heart O’Ireland"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-20T23:01:23Z",
+          "note": "Opened the exact image record, verified reuse terms, and inspected the original and resized preview."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Newgrange_cross-section.jpg",
+          "label": "Original and license"
+        },
+        {
+          "url": "https://heritageireland.ie/visit/newgrange-winter-solstice/",
+          "label": "Heritage Ireland’s explanation of the alignment"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-21-section.webp",
+        "alt": "A cutaway diagram showing yellow sunlight along a narrow passage through the mound",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Newgrange_cross-section.jpg",
+        "verified_at": "2026-12-20T23:01:23Z",
+        "rights": {
+          "basis": "CC BY 2.5",
+          "url": "https://creativecommons.org/licenses/by/2.5/",
+          "note": "Heart O’Ireland / Wikimedia Commons · CC BY 2.5. Resized to WebP without cropping; same license."
+        }
+      }
+    },
+    {
+      "id": "newgrange-winter-beam-dentp",
+      "type": "article",
+      "title": "There It Is",
+      "summary": "Dentp’s archive photograph, dated December 17, 2013, shows a bright stripe of sunlight inside Newgrange.",
+      "comment": "No need to wait for the weather. Here’s what the line looks like against real stone.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:2013_Solstice_Newgrange.jpg",
+      "keywords": [
+        "sunbeam",
+        "archive photograph",
+        "stone"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "archaeology"
+          ],
+          "topic": [
+            "sunbeam",
+            "archive photograph",
+            "stone"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Dentp"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-20T23:01:23Z",
+          "note": "Opened the exact image record, verified reuse terms, and inspected the original and resized preview."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2013_Solstice_Newgrange.jpg",
+          "label": "Original and license"
+        },
+        {
+          "url": "https://heritageireland.ie/visit/newgrange-winter-solstice/",
+          "label": "Heritage Ireland’s explanation of the alignment"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-21-chamber.webp",
+        "alt": "A narrow patch of white sunlight running beside rough stone in a dark passage",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/2013_Solstice_Newgrange.jpg",
+        "verified_at": "2026-12-20T23:01:23Z",
+        "rights": {
+          "basis": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Dentp / Wikimedia Commons · CC BY-SA 4.0. Resized to WebP without cropping; same license."
+        }
+      }
+    },
+    {
+      "id": "opw-newgrange-dec21-2026",
+      "type": "article",
+      "title": "An Afternoon Sunrise",
+      "summary": "Heritage Ireland lists RTÉ’s December 21 broadcast from 08:40 in Ireland (16:40 Beijing). That’s the start of the broadcast, not the arrival of the beam.",
+      "comment": "Today’s official schedule, if you feel like looking in. The photos work even if clouds or the player get in the way.",
+      "language": "en",
+      "url": "https://heritageireland.ie/visit/newgrange-winter-solstice/",
+      "keywords": [
+        "broadcast schedule",
+        "December 21",
+        "winter solstice"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "archaeology"
+          ],
+          "topic": [
+            "broadcast schedule",
+            "December 21",
+            "winter solstice"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Office of Public Works"
+          ],
+          "platform": [
+            "Heritage Ireland"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-20T23:01:23Z",
+          "note": "Opened the official announcement and checked the scheduled start. The broadcast was not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://heritageireland.ie/visit/newgrange-winter-solstice/",
+          "label": "Official source"
+        }
+      ]
+    },
+    {
+      "id": "newgrange-world-heritage-ireland-research",
+      "type": "article",
+      "title": "The Cloudy Mornings Count Too",
+      "summary": "A 2024 report analyzes photographs and recordings of sunlight entering the tomb, commissioned by Ireland’s National Monuments Service.",
+      "comment": "One missed view can be part of the record. The sun and the weather have different schedules.",
+      "language": "en",
+      "url": "https://www.worldheritageireland.ie/publication/winter-solstice-phenomenon-at-newgrange-research-report-2024/",
+      "keywords": [
+        "field records",
+        "winter sunrise",
+        "archaeology"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "archaeology"
+          ],
+          "topic": [
+            "field records",
+            "winter sunrise",
+            "archaeology"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "National Monuments Service (commissioned)"
+          ],
+          "platform": [
+            "World Heritage Ireland"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-20T23:01:23Z",
+          "note": "Opened the original public source and checked the referenced text."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.worldheritageireland.ie/publication/winter-solstice-phenomenon-at-newgrange-research-report-2024/",
+          "label": "Official source"
+        }
+      ]
+    },
+    {
+      "id": "unesco-bru-na-boinne-inscription",
+      "type": "article",
+      "title": "Zoom Out to the River",
+      "summary": "UNESCO places Newgrange alongside Knowth and Dowth, three prehistoric sites north of the River Boyne.",
+      "comment": "The little opening was our way in. The bend in the river is a good way back out.",
+      "language": "en",
+      "url": "https://whc.unesco.org/en/list/659/",
+      "keywords": [
+        "River Boyne",
+        "Knowth",
+        "Dowth"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "archaeology"
+          ],
+          "topic": [
+            "River Boyne",
+            "Knowth",
+            "Dowth"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "UNESCO World Heritage Centre"
+          ],
+          "platform": [
+            "UNESCO"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-20T23:01:23Z",
+          "note": "Opened the original public source and checked the referenced text."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://whc.unesco.org/en/list/659/",
+          "label": "Official source"
+        }
+      ]
+    }
+  ]
+}
