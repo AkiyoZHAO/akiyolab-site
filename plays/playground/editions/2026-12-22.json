@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-22",
+  "date": "2026-12-22",
+  "timezone": "Asia/Shanghai",
+  "title": "One Dollar and Eighty-Seven Cents",
+  "intro": "A short Christmas Eve story, a pocket watch, and a look at the book they came from. No spoilers.",
+  "items": [
+    {
+      "id": "magi-betsie-bush",
+      "type": "audio",
+      "title": "A Christmas Eve, Read Aloud",
+      "summary": "Betsie Bush reads O. Henry’s short story in 13 minutes and 22 seconds.",
+      "comment": "Start here if you want someone else to do the reading. The audio index gives away the ending, so go straight to the MP3.",
+      "language": "en",
+      "url": "https://www.gutenberg.org/files/22440/mp3/22440-01.mp3",
+      "keywords": [
+        "short fiction",
+        "read aloud"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "short fiction",
+            "read aloud"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Betsie Bush / LibriVox"
+          ],
+          "platform": [
+            "Project Gutenberg"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-21T23:06:16.127Z",
+          "note": "Downloaded the original MP3; verified duration against the LibriVox catalog."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://librivox.org/the-gift-of-the-magi-by-o-henry/",
+          "label": "Reader and runtime"
+        },
+        {
+          "url": "https://www.gutenberg.org/files/22440/22440-index.html",
+          "label": "Project Gutenberg’s audio index and recording credit"
+        }
+      ]
+    },
+    {
+      "id": "magi-1906-opening",
+      "type": "article",
+      "title": "The Page That Starts with $1.87",
+      "summary": "A scan of the opening page of “The Gift of the Magi” from the 1906 collection The Four Million.",
+      "comment": "The shortest sentence on the page sets the whole room in motion.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:FourMillion16.png",
+      "keywords": [
+        "1906",
+        "book page"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "1906",
+            "book page"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "O. Henry; scan via The Portal to Texas History"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-21T23:06:16.127Z",
+          "note": "Opened the exact scan record and inspected the original image."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:FourMillion16.png",
+          "label": "Exact scan and public-domain record"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-22-magi-page.webp",
+        "alt": "Opening page of The Gift of the Magi showing its heading and first paragraphs",
+        "kind": "source-image",
+        "source_url": "https://commons.wikimedia.org/wiki/File:FourMillion16.png",
+        "verified_at": "2026-12-21T23:06:16.127Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://commons.wikimedia.org/wiki/File:FourMillion16.png",
+          "note": "O. Henry, The Four Million (1906) · The Portal to Texas History / Wikimedia Commons · public domain"
+        }
+      }
+    },
+    {
+      "id": "gift-magi-gutenberg",
+      "type": "article",
+      "title": "Read the Whole Story",
+      "summary": "The complete story in plain, selectable text.",
+      "comment": "If you know the ending already, watch how much work the first paragraph does before anyone goes shopping.",
+      "language": "en",
+      "url": "https://www.gutenberg.org/files/7256/7256-h/7256-h.htm",
+      "keywords": [
+        "Christmas Eve",
+        "short fiction"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "Christmas Eve",
+            "short fiction"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "O. Henry"
+          ],
+          "platform": [
+            "Project Gutenberg"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-21T23:06:16.127Z",
+          "note": "Opened the full text and checked its opening and end."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.gutenberg.org/files/7256/7256-h/7256-h.htm",
+          "label": "Complete text"
+        }
+      ]
+    },
+    {
+      "id": "met-pocket-watch-89280",
+      "type": "article",
+      "title": "A Watch That Fits in a Pocket",
+      "summary": "An early 19th-century French pocket watch in gold and enamel, from The Met’s collection.",
+      "comment": "Not Jim’s watch; just a real one to picture passing from hand to hand.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/187193",
+      "keywords": [
+        "pocket watch",
+        "gold",
+        "enamel"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "material culture"
+          ],
+          "topic": [
+            "pocket watch",
+            "gold",
+            "enamel"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "The Metropolitan Museum of Art"
+          ],
+          "platform": [
+            "The Met"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-21T23:06:16.127Z",
+          "note": "Verified the object record and its linked Open Access image; inspected the preview."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/187193",
+          "label": "Exact object record and Public Domain mark"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/187193",
+          "label": "Official image and object metadata"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-22-magi-watch.webp",
+        "alt": "Gold French pocket watch with a white dial and dark markings",
+        "kind": "source-image",
+        "source_url": "https://www.metmuseum.org/art/collection/search/187193",
+        "verified_at": "2026-12-21T23:06:16.127Z",
+        "rights": {
+          "basis": "CC0",
+          "url": "https://www.metmuseum.org/hubs/open-access",
+          "note": "The Metropolitan Museum of Art · Gift of Joseph W. Drexel, 1889 · 89.2.80"
+        }
+      }
+    },
+    {
+      "id": "the-four-million-first-cover",
+      "type": "article",
+      "title": "Before You Open the Book",
+      "summary": "The first-edition cover of The Four Million, the 1906 collection that includes “The Gift of the Magi.”",
+      "comment": "A quiet cover for a book with a whole city inside.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:TheFourMillion.png",
+      "keywords": [
+        "book cover",
+        "New York"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "book cover",
+            "New York"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "O. Henry; scan via The Portal to Texas History"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-21T23:06:16.127Z",
+          "note": "Opened the exact cover record and inspected the original image."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:TheFourMillion.png",
+          "label": "Exact first-edition cover and public-domain record"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-22-magi-cover.webp",
+        "alt": "First-edition cover of The Four Million by O. Henry",
+        "kind": "source-image",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TheFourMillion.png",
+        "verified_at": "2026-12-21T23:06:16.127Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://commons.wikimedia.org/wiki/File:TheFourMillion.png",
+          "note": "O. Henry, The Four Million (1906) · The Portal to Texas History / Wikimedia Commons · public domain"
+        }
+      }
+    },
+    {
+      "id": "service-of-love-gutenberg",
+      "type": "article",
+      "title": "Another Pair, Another Small Apartment",
+      "summary": "“A Service of Love,” from the same collection, follows a painter and a pianist trying to keep their lessons going.",
+      "comment": "Read this next if you liked the way O. Henry lets a small domestic detail tell on somebody.",
+      "language": "en",
+      "url": "https://www.gutenberg.org/files/2776/2776-h/2776-h.htm#chap06",
+      "keywords": [
+        "art lessons",
+        "short fiction"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "art lessons",
+            "short fiction"
+          ],
+          "angle": []
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "O. Henry"
+          ],
+          "platform": [
+            "Project Gutenberg"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-21T23:06:16.127Z",
+          "note": "Opened the collection and confirmed the chapter anchor and opening."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.gutenberg.org/files/2776/2776-h/2776-h.htm#chap06",
+          "label": "Complete story in The Four Million"
+        }
+      ]
+    }
+  ]
+}
