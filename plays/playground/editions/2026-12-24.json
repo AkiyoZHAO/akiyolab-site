@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-24",
+  "date": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "title": "A Cat on Its Own Terms",
+  "intro": "Five cats from three centuries, and a story about one who insisted on walking alone.",
+  "items": [
+    {
+      "id": "min-zhen-cat-butterfly",
+      "type": "article",
+      "title": "A Fluffy Cat Wishes You a Long Life",
+      "summary": "Min Zhen painted this album leaf in 1788 for a friend. The cat and butterfly together evoke a Chinese expression for longevity.",
+      "comment": "That face is looking straight up at a tiny butterfly. An entire personality in one pile of fur.",
+      "language": "en",
+      "url": "https://www.clevelandart.org/art/1985.71.5",
+      "keywords": [
+        "ink painting",
+        "cat",
+        "Qing dynasty"
+      ],
+      "preview": {
+        "url": "previews/2026-12-24-min-zhen.webp",
+        "alt": "A round long-haired cat looking upward at a tiny butterfly on cream paper.",
+        "kind": "source-image",
+        "source_url": "https://piction.clevelandart.org/cma/ump.di?e=106719F395E49B8436D5E8F78FD09CD36875AFB34EFF4A70D48DEC09B26F019C&s=24247294&se=399313166&v=3&f=1985.71.5_o5.jpg",
+        "verified_at": "2026-12-23T22:58:11.534730+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.clevelandart.org/art/1985.71.5",
+          "note": "Min Zhen · Cleveland Museum of Art, John L. Severance Fund, 1985.71.5 · CC0 Open Access; the object record explicitly permits copying, modification and distribution."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "Chinese painting",
+            "animals"
+          ],
+          "angle": [
+            "playful"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Min Zhen"
+          ],
+          "platform": [
+            "Cleveland Museum of Art"
+          ],
+          "discovery": [
+            "Museum collection"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-23T22:58:11.534730+00:00",
+          "note": "Museum record and open-access designation checked; the exact source image was downloaded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.clevelandart.org/art/1985.71.5",
+          "label": "Original museum object record"
+        },
+        {
+          "url": "https://www.clevelandart.org/art/1985.71.5",
+          "label": "Open-access image policy"
+        }
+      ]
+    },
+    {
+      "id": "xugu-cat-butterfly",
+      "type": "article",
+      "title": "A Cat Made of Dots",
+      "summary": "Xugu’s nineteenth-century hanging scroll captures a cat among plants and butterflies with loose, broken strokes.",
+      "comment": "Look closely at the fur, then step back. The outline seems to assemble itself.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/49467",
+      "keywords": [
+        "ink painting",
+        "brushwork",
+        "cat"
+      ],
+      "preview": {
+        "url": "previews/2026-12-24-xugu.webp",
+        "alt": "Ink-and-color scroll featuring a pale cat beneath butterflies and foliage.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP-30286-002.jpg",
+        "verified_at": "2026-12-23T22:58:11.534730+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "Xugu (Zhu Huairen) · The Metropolitan Museum of Art, New York, Gift of Robert Hatfield Ellsworth, in memory of La Ferne Hatfield Ellsworth, 1986 · CC0 Open Access; object API isPublicDomain=true."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "Chinese painting",
+            "animals"
+          ],
+          "angle": [
+            "playful"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Xugu (Zhu Huairen)"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Museum collection"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-23T22:58:11.534730+00:00",
+          "note": "Museum record and open-access designation checked; the exact source image was downloaded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/49467",
+          "label": "Original museum object record"
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "label": "Open-access image policy"
+        }
+      ]
+    },
+    {
+      "id": "banko-cat-kittens",
+      "type": "article",
+      "title": "A Pile of Kittens",
+      "summary": "A late nineteenth-century Japanese Banko ware sculpture depicts a mother cat surrounded by her kittens.",
+      "comment": "The little one on the right has clearly found the best seat in the house.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/47358",
+      "keywords": [
+        "ceramics",
+        "cat family"
+      ],
+      "preview": {
+        "url": "previews/2026-12-24-kittens.webp",
+        "alt": "Gray unglazed pottery mother cat with kittens clustered around her paws.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/web-large/54893.jpg",
+        "verified_at": "2026-12-23T22:58:11.534730+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "Unknown Japanese maker · The Metropolitan Museum of Art, New York, Gift of Mrs. V. Everit Macy, 1923 · CC0 Open Access; object API isPublicDomain=true."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "Japanese crafts",
+            "animals"
+          ],
+          "angle": [
+            "playful"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unknown Japanese maker"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Museum collection"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-23T22:58:11.534730+00:00",
+          "note": "Museum record and open-access designation checked; the exact source image was downloaded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/47358",
+          "label": "Original museum object record"
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "label": "Open-access image policy"
+        }
+      ]
+    },
+    {
+      "id": "koryusai-bed-net-cat",
+      "type": "article",
+      "title": "The Original Cat Toy",
+      "summary": "In this Edo-period woodblock print, a young woman plays with a bed-net tassel while a cat plays at her feet.",
+      "comment": "A few centuries later, strings are still a terribly effective entertainment system.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/55948",
+      "keywords": [
+        "woodblock print",
+        "domestic life"
+      ],
+      "preview": {
+        "url": "previews/2026-12-24-tassel.webp",
+        "alt": "Tall narrow woodblock print showing a woman and a small cat at her feet.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/original/DP144629.jpg",
+        "verified_at": "2026-12-23T22:58:11.534730+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "Isoda Koryūsai · The Metropolitan Museum of Art, New York, H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929 · CC0 Open Access; object API isPublicDomain=true."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "Japanese prints",
+            "animals"
+          ],
+          "angle": [
+            "playful"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Isoda Koryūsai"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Museum collection"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-23T22:58:11.534730+00:00",
+          "note": "Museum record and open-access designation checked; the exact source image was downloaded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/55948",
+          "label": "Original museum object record"
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "label": "Open-access image policy"
+        }
+      ]
+    },
+    {
+      "id": "saint-james-porcelain-cat",
+      "type": "article",
+      "title": "Three Inches of Attitude",
+      "summary": "A tiny soft-paste porcelain cat made in London around 1755 stands just three inches tall.",
+      "comment": "The raised paw, the gold collar, the magnificent confidence.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/203392",
+      "keywords": [
+        "porcelain",
+        "miniature"
+      ],
+      "preview": {
+        "url": "previews/2026-12-24-porcelain.webp",
+        "alt": "Small spotted porcelain cat with one forepaw raised and gold trim.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-247-001.jpg",
+        "verified_at": "2026-12-23T22:58:11.534730+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "Saint James's Factory · The Metropolitan Museum of Art, New York, Gift of Irwin Untermyer, 1964 · CC0 Open Access; object API isPublicDomain=true."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art"
+          ],
+          "topic": [
+            "British ceramics",
+            "animals"
+          ],
+          "angle": [
+            "playful"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Saint James's Factory"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Museum collection"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-23T22:58:11.534730+00:00",
+          "note": "Museum record and open-access designation checked; the exact source image was downloaded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/203392",
+          "label": "Original museum object record"
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "label": "Open-access image policy"
+        }
+      ]
+    },
+    {
+      "id": "kipling-cat-dramatic-reading",
+      "type": "audio",
+      "title": "The Cat That Walked by Himself",
+      "summary": "A 22-minute dramatic reading of Rudyard Kipling’s playful tale of a fiercely independent cat.",
+      "comment": "A cat likes the warmth of a human home, but only on its own terms. Some things never change.",
+      "language": "en",
+      "url": "https://archive.org/download/justsostories_1602_librivox/justsostories_11_kipling_128kb.mp3",
+      "keywords": [
+        "short fiction",
+        "dramatic reading",
+        "cat"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "short fiction",
+            "animals"
+          ],
+          "angle": [
+            "playful"
+          ]
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [
+            "story"
+          ],
+          "consumption": [
+            "22 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Rudyard Kipling",
+            "LibriVox volunteer cast"
+          ],
+          "platform": [
+            "LibriVox",
+            "Internet Archive"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-23T22:58:11.534730+00:00",
+          "note": "Original LibriVox catalog lists track 11 at 22:11; direct MP3 downloaded with HTTP 200, audio/mpeg and ffprobe 1331 seconds. Playback not personally auditioned."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://librivox.org/just-so-stories-ver-6-by-rudyard-kipling/",
+          "label": "LibriVox credits and duration"
+        },
+        {
+          "url": "https://archive.org/details/justsostories_1602_librivox",
+          "label": "Original recording archive"
+        }
+      ]
+    }
+  ]
+}
