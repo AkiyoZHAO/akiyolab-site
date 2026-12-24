@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-25",
+  "date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "title": "A Christmas Delivered by Hand",
+  "intro": "A robin, a box of good wishes, a shepherd at dusk, and two pages from Christmas 1858.",
+  "items": [
+    {
+      "id": "victorian-holly-seller-card-1874",
+      "type": "article",
+      "title": "A Tiny Holly Seller",
+      "summary": "A 10-centimeter Christmas card from 1874 shows a child, a robin, and a cart piled with winter greenery.",
+      "comment": "The robin is almost as big as the shopkeeper. A very good little world.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/768558",
+      "keywords": [
+        "Christmas cards",
+        "Victorian ephemera"
+      ],
+      "preview": {
+        "url": "previews/2026-12-25-768558.webp",
+        "alt": "Red-bordered color Christmas card showing a child with a greenery cart beside a large robin.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885938.jpg",
+        "verified_at": "2026-12-24T23:05:01.870579+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "Anonymous · The Metropolitan Museum of Art, Gift of Mrs. Richard Riddell, 1981 · CC0 Open Access (object API isPublicDomain=true)."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "history"
+          ],
+          "topic": [
+            "Christmas cards",
+            "Victorian ephemera"
+          ],
+          "angle": [
+            "miniature",
+            "playful"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Anonymous"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Museum collection"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-24T23:05:01.870579+00:00",
+          "note": "Original museum object record and Open Access status checked; exact image downloaded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/768558",
+          "label": "Original museum object record and public domain designation"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/768558",
+          "label": "Object API / exact image license"
+        }
+      ]
+    },
+    {
+      "id": "abbey-all-good-wishes-1906",
+      "type": "article",
+      "title": "A Box of Good Wishes",
+      "summary": "Artist Edwin Austin Abbey sent this pen-and-ink greeting from himself and his wife in 1906.",
+      "comment": "The parcel is so big the delivery man seems to be walking inside the card.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/365770",
+      "keywords": [
+        "Christmas cards",
+        "illustration"
+      ],
+      "preview": {
+        "url": "previews/2026-12-25-365770.webp",
+        "alt": "A smiling man in a hat carrying a large box lettered with good wishes.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-30169-001.jpg",
+        "verified_at": "2026-12-24T23:05:01.870579+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "Edwin Austin Abbey · The Metropolitan Museum of Art, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1964 · CC0 Open Access (object API isPublicDomain=true)."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "history"
+          ],
+          "topic": [
+            "Christmas cards",
+            "illustration"
+          ],
+          "angle": [
+            "playful",
+            "everyday life"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Edwin Austin Abbey"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Museum collection"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-24T23:05:01.870579+00:00",
+          "note": "Original museum object record and Open Access status checked; exact image downloaded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/365770",
+          "label": "Original museum object record and public domain designation"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/365770",
+          "label": "Object API / exact image license"
+        }
+      ]
+    },
+    {
+      "id": "palmer-folding-last-sheep-1850",
+      "type": "article",
+      "title": "The Last Sheep Before Night",
+      "summary": "Samuel Palmer's 1850 etching depicts a shepherd folding the last sheep beside a cottage and a bright moon.",
+      "comment": "Quiet Christmas: the day's work finishing beneath the trees.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/362467",
+      "keywords": [
+        "rural life",
+        "etching"
+      ],
+      "preview": {
+        "url": "previews/2026-12-25-362467.webp",
+        "alt": "Dark rural etching of a shepherd, sheep, trees, a cottage window and a moon.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP843404.jpg",
+        "verified_at": "2026-12-24T23:05:01.870579+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "Samuel Palmer · The Metropolitan Museum of Art, Gift of G. L. Winthrop, 1917 · CC0 Open Access (object API isPublicDomain=true)."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "history"
+          ],
+          "topic": [
+            "rural life",
+            "etching"
+          ],
+          "angle": [
+            "quiet",
+            "cozy"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Samuel Palmer"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Museum collection"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-24T23:05:01.870579+00:00",
+          "note": "Original museum object record and Open Access status checked; exact image downloaded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/362467",
+          "label": "Original museum object record and public domain designation"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/362467",
+          "label": "Object API / exact image license"
+        }
+      ]
+    },
+    {
+      "id": "irving-old-christmas-day-mark-bradford",
+      "type": "audio",
+      "title": "Christmas Day at an English Country House",
+      "summary": "Mark Bradford reads the Christmas Day chapter of Washington Irving’s Old Christmas: 28 minutes and 49 seconds of holiday customs in an old English estate.",
+      "comment": "A slower visit to the countryside. Let the chapter carry you for half an hour.",
+      "language": "en",
+      "url": "https://archive.org/download/oldchristmas/oldchristmas_4_irving.mp3",
+      "keywords": [
+        "Christmas",
+        "spoken literature",
+        "country house"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature",
+            "history"
+          ],
+          "topic": [
+            "Christmas customs",
+            "country life"
+          ],
+          "angle": [
+            "cozy",
+            "historical"
+          ]
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [
+            "story"
+          ],
+          "consumption": [
+            "29 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Washington Irving",
+            "Mark Bradford"
+          ],
+          "platform": [
+            "LibriVox",
+            "Internet Archive"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-24T23:05:01.870579+00:00",
+          "note": "LibriVox catalog credits Mark Bradford and 28:49; direct MP3 retrieved successfully and ffprobe measured 1729 seconds. Playback not auditioned."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://librivox.org/old-christmas-by-washington-irving/",
+          "label": "Original LibriVox catalog / chapter credits"
+        },
+        {
+          "url": "https://archive.org/details/oldchristmas",
+          "label": "Original recording archive"
+        }
+      ]
+    },
+    {
+      "id": "homer-harpers-christmas-tree-1858",
+      "type": "article",
+      "title": "Christmas Day, 168 Years Ago",
+      "summary": "An original Harper's Weekly page dated December 25, 1858, pairs gathering evergreens with a family around the Christmas tree.",
+      "comment": "Zoom in on the tree. The drawings are an invitation to look at the details.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/393185",
+      "keywords": [
+        "Christmas traditions",
+        "print history"
+      ],
+      "preview": {
+        "url": "previews/2026-12-25-393185.webp",
+        "alt": "Historic newspaper page with wood engravings of gathering evergreens and a family beside a decorated tree.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP875135.jpg",
+        "verified_at": "2026-12-24T23:05:01.870579+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "After Winslow Homer · The Metropolitan Museum of Art, Harris Brisbane Dick Fund 1936 · CC0 Open Access (object API isPublicDomain=true)."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "history"
+          ],
+          "topic": [
+            "Christmas traditions",
+            "print history"
+          ],
+          "angle": [
+            "domestic life",
+            "historical"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "After Winslow Homer"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Museum collection"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-24T23:05:01.870579+00:00",
+          "note": "Original museum object record and Open Access status checked; exact image downloaded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/393185",
+          "label": "Original museum object record and public domain designation"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/393185",
+          "label": "Object API / exact image license"
+        }
+      ]
+    },
+    {
+      "id": "homer-harpers-christmas-outside-1858",
+      "type": "article",
+      "title": "Christmas Out of Doors",
+      "summary": "Another page from the same 1858 issue turns from Santa Claus and gifts to a winter street scene.",
+      "comment": "It is the companion page to the tree: look at the street and the warm rooms behind the windows.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/393183",
+      "keywords": [
+        "Christmas traditions",
+        "street life"
+      ],
+      "preview": {
+        "url": "previews/2026-12-25-393183.webp",
+        "alt": "Harper's Weekly page with an indoor Santa illustration at top and a winter street scene below.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP875128.jpg",
+        "verified_at": "2026-12-24T23:05:01.870579+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "After Winslow Homer · The Metropolitan Museum of Art, Harris Brisbane Dick Fund 1936 · CC0 Open Access (object API isPublicDomain=true)."
+        }
+      },
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "history"
+          ],
+          "topic": [
+            "Christmas traditions",
+            "street life"
+          ],
+          "angle": [
+            "historical",
+            "winter"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "After Winslow Homer"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Museum collection"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-24T23:05:01.870579+00:00",
+          "note": "Original museum object record and Open Access status checked; exact image downloaded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/393183",
+          "label": "Original museum object record and public domain designation"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/393183",
+          "label": "Object API / exact image license"
+        }
+      ]
+    }
+  ]
+}
