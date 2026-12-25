@@ -1,0 +1,528 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-26",
+  "date": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "title": "A Garden Under Glass",
+  "intro": "Glass roofs, a travelling garden, and a robin with a secret. A warm little detour into winter.",
+  "editorial_note": "A garden can be a room, a portable box, a place to wander or an entire story.",
+  "items": [
+    {
+      "id": "gaertner-westphal-conservatory-1836",
+      "type": "article",
+      "title": "Tea in a Room Made of Glass",
+      "summary": "Eduard Gaertner painted this Berlin merchant’s family in their light-filled conservatory in 1836.",
+      "comment": "Find the little chairs and the plants climbing the ceiling. An unusually green living room.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/439065",
+      "keywords": [
+        "glasshouse",
+        "domestic life"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "history"
+          ],
+          "topic": [
+            "glasshouse",
+            "domestic life"
+          ],
+          "angle": [
+            "cozy",
+            "detail"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Eduard Gaertner"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-25T23:02:43.059144+00:00",
+          "note": "Original collection or file record, exact image rights and source checked; downloaded image visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/439065",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/439065",
+          "label": "Exact object and image rights"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-26-gaertner.webp",
+        "alt": "A family sitting around a table in a glass-roofed room full of climbing and potted plants.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP152116.jpg",
+        "verified_at": "2026-12-25T23:02:43.059144+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "Eduard Gaertner · The Metropolitan Museum of Art, Purchase, funds from various donors, by exchange, 2007 · CC0 Open Access (object API isPublicDomain=true)."
+        }
+      }
+    },
+    {
+      "id": "wardian-case-hortus-amsterdam-2011",
+      "type": "article",
+      "title": "A Greenhouse That Could Travel",
+      "summary": "A Wardian case at Amsterdam’s botanical garden, photographed in 2011. Cases like this carried live plants over long sea voyages.",
+      "comment": "A house for plants small enough to travel instead of a house you walk into.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Wardian_Case_-_Hortus_Botanicus_Amsterdam_-_July_2011.jpg",
+      "keywords": [
+        "botany",
+        "small worlds"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature",
+            "history"
+          ],
+          "topic": [
+            "botany",
+            "small worlds"
+          ],
+          "angle": [
+            "curiosity",
+            "miniature"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Michael Berry"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-25T23:02:43.059144+00:00",
+          "note": "Original collection or file record, exact image rights and source checked; downloaded image visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Wardian_Case_-_Hortus_Botanicus_Amsterdam_-_July_2011.jpg",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Wardian_Case_-_Hortus_Botanicus_Amsterdam_-_July_2011.jpg",
+          "label": "Photographer’s license on original file page"
+        },
+        {
+          "url": "https://www.kew.org/read-and-watch/how-wardian-case-changed-botanical-world",
+          "label": "Kew archive: how Wardian cases transported plants"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-26-wardian.webp",
+        "alt": "A small white wooden and glass Wardian case outdoors beneath ferns.",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Wardian_Case_-_Hortus_Botanicus_Amsterdam_-_July_2011.jpg",
+        "verified_at": "2026-12-25T23:02:43.059144+00:00",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Photo: Michael Berry · CC BY-SA 4.0. Resized and converted to WebP, same CC BY-SA 4.0 license."
+        }
+      }
+    },
+    {
+      "id": "kew-palm-house-adrian-pingstone-2005",
+      "type": "article",
+      "title": "A Tropical House in London",
+      "summary": "The Palm House at Kew, completed in 1848, houses tropical plants. This 2005 photograph shows the curved glass shell from the lawn.",
+      "comment": "Those curved ribs look almost like an upside-down ship.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Kew.gardens.palm.house.london.arp.jpg",
+      "keywords": [
+        "glasshouse",
+        "architecture"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature",
+            "architecture"
+          ],
+          "topic": [
+            "glasshouse",
+            "architecture"
+          ],
+          "angle": [
+            "quiet",
+            "scale"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Adrian Pingstone (Arpingstone)"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-25T23:02:43.059144+00:00",
+          "note": "Original collection or file record, exact image rights and source checked; downloaded image visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Kew.gardens.palm.house.london.arp.jpg",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://www.kew.org/about-us/history-of-kew",
+          "label": "Kew’s historic timeline"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-26-palm-house.webp",
+        "alt": "The Palm House’s curved glass roof beyond green lawns, path and visitors.",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Kew.gardens.palm.house.london.arp.jpg",
+        "verified_at": "2026-12-25T23:02:43.059144+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://commons.wikimedia.org/wiki/File:Kew.gardens.palm.house.london.arp.jpg",
+          "note": "Photo: Adrian Pingstone (Arpingstone), June 2005. Public-domain release by photographer; resized, not cropped."
+        }
+      }
+    },
+    {
+      "id": "kew-greenhouse-skyrose18-2019",
+      "type": "article",
+      "title": "Follow the Sunlit Path",
+      "summary": "A photographer’s June 2019 view down a lush Kew Gardens greenhouse, with sunlight streaming through the iron-and-glass roof.",
+      "comment": "The path leads right into the light. A little summer in the middle of winter.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Kew_Gardens_Greenhouse.jpg",
+      "keywords": [
+        "glasshouse",
+        "plants"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature",
+            "photography"
+          ],
+          "topic": [
+            "glasshouse",
+            "plants"
+          ],
+          "angle": [
+            "cozy",
+            "green"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "SkyRose18"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-25T23:02:43.059144+00:00",
+          "note": "Original collection or file record, exact image rights and source checked; downloaded image visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Kew_Gardens_Greenhouse.jpg",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Kew_Gardens_Greenhouse.jpg",
+          "label": "Photographer’s CC0 designation"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-26-kew-interior.webp",
+        "alt": "A stone walkway between lush plants under a high curved transparent roof.",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Interior_of_Kew_Gardens_Greenhouse.jpg",
+        "verified_at": "2026-12-25T23:02:43.059144+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "Photo: SkyRose18 · CC0 1.0, original file page. Resized, not cropped."
+        }
+      }
+    },
+    {
+      "id": "kew-temperate-house-popular-science-1896",
+      "type": "article",
+      "title": "The Glass Palace, 1896",
+      "summary": "An illustration of Kew’s Temperate House published in Popular Science Monthly in December 1896.",
+      "comment": "Compare the long straight greenhouse to the curved Palm House above.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:PSM_V50_D192_Kew_gardens_temperate_climate_house.jpg",
+      "keywords": [
+        "architecture",
+        "glasshouse history"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "history",
+            "nature"
+          ],
+          "topic": [
+            "architecture",
+            "glasshouse history"
+          ],
+          "angle": [
+            "historical",
+            "architecture"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unknown artist",
+            "Popular Science Monthly"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-25T23:02:43.059144+00:00",
+          "note": "Original collection or file record, exact image rights and source checked; downloaded image visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PSM_V50_D192_Kew_gardens_temperate_climate_house.jpg",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_50/December_1896/Botanic_Gardens_I",
+          "label": "Original 1896 article"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-26-temperate-house.webp",
+        "alt": "A monochrome image of the symmetrical Temperate House, with a long glass roof.",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/PSM_V50_D192_Kew_gardens_temperate_climate_house.jpg",
+        "verified_at": "2026-12-25T23:02:43.059144+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://commons.wikimedia.org/wiki/File:PSM_V50_D192_Kew_gardens_temperate_climate_house.jpg",
+          "note": "Popular Science Monthly, vol. 50 (1896), unknown author; public domain; Commons scan extracted and corrected by Ineuw, subsequently resized for this preview."
+        }
+      }
+    },
+    {
+      "id": "burnett-secret-garden-robin-kara-shallenberg",
+      "type": "audio",
+      "title": "The Robin Who Showed the Way",
+      "summary": "Kara Shallenberg reads chapter 8 of Frances Hodgson Burnett’s 1911 novel The Secret Garden. Mary follows a robin towards the hidden garden.",
+      "comment": "One tiny bird and a place no one has entered for years. A gentle seventeen-minute escape.",
+      "language": "en",
+      "url": "https://www.archive.org/download/secret_garden_librivox/secretgarden_08_burnett.mp3",
+      "keywords": [
+        "gardens",
+        "spoken literature"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature",
+            "nature"
+          ],
+          "topic": [
+            "gardens",
+            "spoken literature"
+          ],
+          "angle": [
+            "cozy",
+            "story"
+          ]
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [
+            "story"
+          ],
+          "consumption": [
+            "18 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Frances Hodgson Burnett",
+            "Kara Shallenberg"
+          ],
+          "platform": [
+            "LibriVox",
+            "Internet Archive"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-25T23:02:43.059144+00:00",
+          "note": "Original LibriVox catalog credits Kara Shallenberg and 17:47; chapter MP3 fetched successfully, duration 1067 seconds via ffprobe. Playback not auditioned."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.archive.org/download/secret_garden_librivox/secretgarden_08_burnett.mp3",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://librivox.org/the-secret-garden-by-frances-hodgson-burnett/",
+          "label": "Chapter recording, reader and duration"
+        },
+        {
+          "url": "https://www.gutenberg.org/ebooks/113",
+          "label": "Original text"
+        }
+      ]
+    }
+  ]
+}
