@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-27",
+  "date": "2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "title": "A Wheel in the Water",
+  "intro": "A mill under autumn leaves, a turning wooden wheel, and twenty seconds of rushing creek water.",
+  "editorial_note": "Before machines hid inside boxes, you could watch the water do the work.",
+  "items": [
+    {
+      "id": "glade-creek-mill-parlette-2023",
+      "type": "article",
+      "title": "A Mill at the End of an Autumn Walk",
+      "summary": "Andrew Parlette’s 2023 photograph of Glade Creek Grist Mill in Babcock State Park, West Virginia.",
+      "comment": "Take the eye along the little cascades to the house tucked into the trees.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Autumnal_Serenity_at_Glade_Creek_-_Flickr_-_aparlette.jpg",
+      "keywords": [
+        "watermill",
+        "autumn"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature",
+            "photography"
+          ],
+          "topic": [
+            "watermill",
+            "autumn"
+          ],
+          "angle": [
+            "cozy",
+            "landscape"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Andrew Parlette (aparlette)"
+          ],
+          "platform": [
+            "Wikimedia Commons / Flickr"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-26T23:06:48Z",
+          "note": "Original collection or file record checked. Source image downloaded, decoded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Autumnal_Serenity_at_Glade_Creek_-_Flickr_-_aparlette.jpg",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://www.flickr.com/photos/9297241@N02/53368763201/",
+          "label": "Photographer's original posting; Commons Flickr license review"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-27-glade.webp",
+        "alt": "A wooden mill at the edge of an autumn forest, above a small cascading stream.",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Autumnal_Serenity_at_Glade_Creek_-_Flickr_-_aparlette.jpg",
+        "verified_at": "2026-12-26T23:06:48Z",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by/2.0/",
+          "note": "Andrew Parlette (aparlette), 21 October 2023 · CC BY 2.0; resized and converted to WebP, no crop."
+        }
+      }
+    },
+    {
+      "id": "moulin-du-vanneau-waterwheel-thesupermat-gif",
+      "type": "video",
+      "title": "A Wooden Wheel That Keeps Turning",
+      "summary": "A 1.3-second silent loop of the overshot wheel at France’s Moulin du Vanneau, made from Thesupermat’s film.",
+      "comment": "Open the loop and watch the little wooden buckets pass beneath the water chute.",
+      "language": "en",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Anim_Moulin_du_Vanneau.gif",
+      "keywords": [
+        "waterwheel",
+        "loop"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "engineering",
+            "heritage"
+          ],
+          "topic": [
+            "waterwheel",
+            "loop"
+          ],
+          "angle": [
+            "motion",
+            "detail"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual",
+            "video"
+          ],
+          "interaction": [
+            "watch"
+          ],
+          "narrative": [],
+          "consumption": [
+            "seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Thesupermat",
+            "Bernard de Go Mars"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-26T23:06:48Z",
+          "note": "Original GIF downloaded HTTP 200, decoded at 426×238 with 13 frames, first frame visually checked. Animated original is the link; no soundtrack."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Anim_Moulin_du_Vanneau.gif",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Anim_Moulin_du_Vanneau.gif",
+          "label": "Exact original file page, creator, attribution and license"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-27-france.webp",
+        "alt": "Still frame of a wooden waterwheel next to an old stone wall and green foliage.",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Anim_Moulin_du_Vanneau.gif",
+        "verified_at": "2026-12-26T23:06:48Z",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Thesupermat, animation by Bernard de Go Mars · CC BY-SA 4.0; first frame converted to WebP, same CC BY-SA 4.0."
+        }
+      }
+    },
+    {
+      "id": "hishino-three-waterwheels-2018",
+      "type": "article",
+      "title": "Three Wheels in a Row",
+      "summary": "The triple pumping wheels at Hishino, Asakura, Fukuoka, photographed in July 2018. They lift water for irrigation during the growing season.",
+      "comment": "Compare their diameters. This machine belongs to the landscape rather than a factory.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Hishino_Three_Water_wheels_2018.jpg",
+      "keywords": [
+        "irrigation",
+        "Japan"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "engineering",
+            "nature"
+          ],
+          "topic": [
+            "irrigation",
+            "Japan"
+          ],
+          "angle": [
+            "order",
+            "landscape"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "切干大根"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-26T23:06:48Z",
+          "note": "Original collection or file record checked. Source image downloaded, decoded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Hishino_Three_Water_wheels_2018.jpg",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://www.crossroadfukuoka.jp/en/spot/12819",
+          "label": "Official Fukuoka travel guide: irrigation wheels"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-27-japan.webp",
+        "alt": "Three dark wooden water wheels stand in a row beside a stream, with fields and distant mountains.",
+        "kind": "source-image",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Hishino_Three_Water_wheels_2018.jpg",
+        "verified_at": "2026-12-26T23:06:48Z",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "切干大根 · 23 July 2018, CC BY-SA 4.0; resized and converted to WebP, same CC BY-SA 4.0."
+        }
+      }
+    },
+    {
+      "id": "boissieu-landscape-watermill-2008-367",
+      "type": "article",
+      "title": "A Mill Before the Camera",
+      "summary": "Jean Jacques de Boissieu’s soft brown wash drawing of a rural watermill, around 1790.",
+      "comment": "Find the figure by the wheel, the person in the doorway and the ox on the right.",
+      "language": "en",
+      "url": "https://www.clevelandart.org/art/2008.367",
+      "keywords": [
+        "watermill",
+        "drawing"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "history"
+          ],
+          "topic": [
+            "watermill",
+            "drawing"
+          ],
+          "angle": [
+            "detail",
+            "quiet"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Jean Jacques de Boissieu"
+          ],
+          "platform": [
+            "Cleveland Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-26T23:06:48Z",
+          "note": "Original collection or file record checked. Source image downloaded, decoded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.clevelandart.org/art/2008.367",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/2008.367",
+          "label": "Exact object data and CC0 image license"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-27-boissieu.webp",
+        "alt": "A sepia wash landscape of a rustic stone mill, people, water and a pale wooded hillside.",
+        "kind": "source-image",
+        "source_url": "https://openaccess-cdn.clevelandart.org/2008.367/2008.367_web.jpg",
+        "verified_at": "2026-12-26T23:06:48Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "Jean Jacques de Boissieu · Cleveland Museum of Art, Bequest of Muriel Butkin · CC0 (object API share_license_status=CC0); resized, no crop."
+        }
+      }
+    },
+    {
+      "id": "cma-old-grist-mill-1965-535",
+      "type": "article",
+      "title": "A Quiet Road to the Mill",
+      "summary": "A nineteenth-century American lithograph, The Old Grist Mill, published by Haskell & Allen.",
+      "comment": "The curve of the road is almost an invitation to enter the picture.",
+      "language": "en",
+      "url": "https://www.clevelandart.org/art/1965.535",
+      "keywords": [
+        "watermill",
+        "lithograph"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "history"
+          ],
+          "topic": [
+            "watermill",
+            "lithograph"
+          ],
+          "angle": [
+            "cozy",
+            "landscape"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Anonymous",
+            "Haskell & Allen"
+          ],
+          "platform": [
+            "Cleveland Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-26T23:06:48Z",
+          "note": "Original collection or file record checked. Source image downloaded, decoded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.clevelandart.org/art/1965.535",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/1965.535",
+          "label": "Exact object data and CC0 image license"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-27-grist.webp",
+        "alt": "A colored lithograph of a watermill beside a pond, a winding road under trees and mountains in the distance.",
+        "kind": "source-image",
+        "source_url": "https://openaccess-cdn.clevelandart.org/1965.535/1965.535_web.jpg",
+        "verified_at": "2026-12-26T23:06:48Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "Anonymous, published by Haskell & Allen · Cleveland Museum of Art, In memory of Harold T. Clark, Gift of Mrs. Harold T. Clark · CC0 (object API share_license_status=CC0); resized, no crop."
+        }
+      }
+    },
+    {
+      "id": "nps-turkey-creek-flood-scott-sharaga-2023",
+      "type": "audio",
+      "title": "Twenty Seconds Beside a Creek",
+      "summary": "Scott Sharaga’s National Park Service field recording of Turkey Creek in Big Thicket, Texas, after heavy rain in January 2023.",
+      "comment": "The water is moving quickly for this usually quiet forest. A tiny listening break.",
+      "language": "en",
+      "url": "https://www.nps.gov/nps-audiovideo/audiovideo/3fc55892-b1fb-4937-a55a-e0a0a3b423a5.mp3",
+      "keywords": [
+        "flowing water",
+        "field recording"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature",
+            "soundscape"
+          ],
+          "topic": [
+            "flowing water",
+            "field recording"
+          ],
+          "angle": [
+            "quiet",
+            "outdoors"
+          ]
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "20 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Scott Sharaga / NPS"
+          ],
+          "platform": [
+            "National Park Service"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-26T23:06:48Z",
+          "note": "Original NPS sound-library page identifies the recording and creator, exact source MP3 downloaded HTTP 200; ffprobe duration 20.1 seconds. Playback not auditioned."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nps.gov/nps-audiovideo/audiovideo/3fc55892-b1fb-4937-a55a-e0a0a3b423a5.mp3",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://www.nps.gov/bith/learn/photosmultimedia/sound-library.htm",
+          "label": "Original recording, title, credit and transcript"
+        }
+      ]
+    }
+  ]
+}
