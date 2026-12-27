@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-28",
+  "date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "title": "A Morning of Small Wings",
+  "intro": "Press play for a Yellowstone dawn, then look for the tiny lives tucked into old bird paintings.",
+  "editorial_note": "A twenty-five-second visit to the outdoors, no travel required.",
+  "items": [
+    {
+      "id": "nps-yellowstone-dawn-chorus-jerrett-2014",
+      "type": "audio",
+      "title": "Twenty-Five Seconds of Dawn",
+      "summary": "An excerpt from Jennifer Jerrett’s June 2014 field recording near Mammoth Hot Springs: singing birds and woodpecker drumming.",
+      "comment": "Press play here. No narration, just the park waking up.",
+      "language": "en",
+      "url": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-dawnchorus.htm",
+      "keywords": [
+        "birdsong",
+        "field recording"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature",
+            "soundscape"
+          ],
+          "topic": [
+            "birdsong",
+            "field recording"
+          ],
+          "angle": [
+            "quiet",
+            "outdoors"
+          ]
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "25 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Jennifer Jerrett / National Park Service"
+          ],
+          "platform": [
+            "National Park Service"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "native",
+        "media_url": "media/2026-12-28-dawn-25s.mp3",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-27T23:07:50.249Z",
+          "note": "NPS original MP3 downloaded and decoded (62.1 s); first 25 seconds encoded as a local mono MP3. Public domain, credit NPS/Jennifer Jerrett."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-dawnchorus.htm",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLDawnChorus.mp3",
+          "label": "Full original recording (62 seconds)"
+        },
+        {
+          "url": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm",
+          "label": "NPS sound library public-domain reuse and attribution"
+        }
+      ]
+    },
+    {
+      "id": "zhang-ruoai-preening-bird-1967193h",
+      "type": "article",
+      "title": "A Bird Getting Ready for the Day",
+      "summary": "Zhang Ruoai’s 18th-century album leaf catches a bird preening on a flowering branch.",
+      "comment": "The little curved head and spread wing make the bird feel alive.",
+      "language": "en",
+      "url": "https://www.clevelandart.org/art/1967.193.h",
+      "keywords": [
+        "bird",
+        "ink painting"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "nature"
+          ],
+          "topic": [
+            "bird",
+            "ink painting"
+          ],
+          "angle": [
+            "quiet",
+            "detail"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Zhang Ruoai"
+          ],
+          "platform": [
+            "Cleveland Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-27T23:07:50.249Z",
+          "note": "Collection record and exact CC0 image checked; downloaded, decoded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.clevelandart.org/art/1967.193.h",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/1967.193.h",
+          "label": "Exact object metadata, original image and CC0 rights"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-28-preen.webp",
+        "alt": "A small bird bends to tend its feathers on a flowering branch against warm paper.",
+        "kind": "source-image",
+        "source_url": "https://openaccess-cdn.clevelandart.org/1967.193.h/1967.193.h_web.jpg",
+        "verified_at": "2026-12-27T23:07:50.249Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "Zhang Ruoai · Cleveland Museum of Art, Anonymous Gift · CC0 (object API share_license_status=CC0); converted to WebP, no crop."
+        }
+      }
+    },
+    {
+      "id": "southern-song-birds-peach-branch-1985367",
+      "type": "article",
+      "title": "Two Birds and One Tiny Insect",
+      "summary": "A 12th-century Southern Song painting on silk. One bird perches upright; the other hangs down from the fruiting branch.",
+      "comment": "Look closely for the small insect near the branch. The museum asks whether the bird might catch it.",
+      "language": "en",
+      "url": "https://www.clevelandart.org/art/1985.367",
+      "keywords": [
+        "birds",
+        "silk painting"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "nature"
+          ],
+          "topic": [
+            "birds",
+            "silk painting"
+          ],
+          "angle": [
+            "quiet",
+            "detail"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unknown artist, Southern Song dynasty"
+          ],
+          "platform": [
+            "Cleveland Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-27T23:07:50.249Z",
+          "note": "Collection record and exact CC0 image checked; downloaded, decoded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.clevelandart.org/art/1985.367",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/1985.367",
+          "label": "Exact object metadata, original image and CC0 rights"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-28-peach.webp",
+        "alt": "Two birds on a fruiting peach branch in a circular silk painting.",
+        "kind": "source-image",
+        "source_url": "https://openaccess-cdn.clevelandart.org/1985.367/1985.367_web.jpg",
+        "verified_at": "2026-12-27T23:07:50.249Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "Unknown artist, Southern Song dynasty · Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith · CC0 (object API share_license_status=CC0); converted to WebP, no crop."
+        }
+      }
+    },
+    {
+      "id": "sekka-three-cranes-momoyogusa-19882328",
+      "type": "article",
+      "title": "Three Cranes Behind the Pines",
+      "summary": "Kamisaka Sekka’s 1909–10 color woodcut from Flowers of a Hundred Worlds.",
+      "comment": "Follow the long black necks through the green pine needles. The spacing is lovely.",
+      "language": "en",
+      "url": "https://www.clevelandart.org/art/1988.23.2.8",
+      "keywords": [
+        "cranes",
+        "woodblock print"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "nature"
+          ],
+          "topic": [
+            "cranes",
+            "woodblock print"
+          ],
+          "angle": [
+            "quiet",
+            "detail"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Kamisaka Sekka"
+          ],
+          "platform": [
+            "Cleveland Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-27T23:07:50.249Z",
+          "note": "Collection record and exact CC0 image checked; downloaded, decoded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.clevelandart.org/art/1988.23.2.8",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/1988.23.2.8",
+          "label": "Exact object metadata, original image and CC0 rights"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-28-cranes.webp",
+        "alt": "Three white cranes with red crowns and black necks emerge behind green pine branches.",
+        "kind": "source-image",
+        "source_url": "https://openaccess-cdn.clevelandart.org/1988.23.2.8/1988.23.2.8_web.jpg",
+        "verified_at": "2026-12-27T23:07:50.249Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "Kamisaka Sekka · Cleveland Museum of Art, Norman O. Stone and Ella A. Stone Memorial Fund · CC0 (object API share_license_status=CC0); converted to WebP, no crop."
+        }
+      }
+    },
+    {
+      "id": "hiroshige-susaki-new-year-sunrise-jp2463",
+      "type": "article",
+      "title": "The First Light on a Snowy Shore",
+      "summary": "Hiroshige’s New Year's Sunrise after Snow at Susaki, around 1831.",
+      "comment": "A tiny red sun, pale snow and a quiet blue inlet. A little early for New Year's, but worth the view.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/45295",
+      "keywords": [
+        "sunrise",
+        "woodblock print"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "landscape"
+          ],
+          "topic": [
+            "sunrise",
+            "woodblock print"
+          ],
+          "angle": [
+            "quiet",
+            "winter"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Utagawa Hiroshige"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-27T23:07:50.249Z",
+          "note": "Met collection record and exact public-domain image checked; downloaded, decoded and visually inspected."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/45295",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/45295",
+          "label": "Exact object record and public-domain image"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-28-sunrise.webp",
+        "alt": "Snowy buildings and shoreline, pink clouds and a red sun above blue water.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP123254.jpg",
+        "verified_at": "2026-12-27T23:07:50.249Z",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "Utagawa Hiroshige · The Metropolitan Museum of Art, The Howard Mansfield Collection, Purchase, Rogers Fund, 1936 · Public domain / Open Access (isPublicDomain=true); converted to WebP, no crop."
+        }
+      }
+    },
+    {
+      "id": "nps-yellowstone-raven-restivo-2013",
+      "type": "audio",
+      "title": "A Raven Above the Bubbling Ground",
+      "summary": "David Restivo’s 12-second Yellowstone recording of a raven calling at Black Sand Basin.",
+      "comment": "One voice with a very different backdrop: a geothermal basin.",
+      "language": "en",
+      "url": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-RavenBlackSandBasin.mp3",
+      "keywords": [
+        "raven",
+        "geothermal"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature",
+            "soundscape"
+          ],
+          "topic": [
+            "raven",
+            "geothermal"
+          ],
+          "angle": [
+            "unexpected",
+            "field recording"
+          ]
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "12 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "David Restivo / National Park Service"
+          ],
+          "platform": [
+            "National Park Service"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-27T23:07:50.249Z",
+          "note": "NPS original source page and creator identified; exact MP3 downloaded and decoded with 12.6-second duration. Not auditioned."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-RavenBlackSandBasin.mp3",
+          "label": "Original work and source"
+        },
+        {
+          "url": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-raven.htm",
+          "label": "Recording description, credit and transcript"
+        },
+        {
+          "url": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm",
+          "label": "Sound library public-domain notice"
+        }
+      ]
+    }
+  ]
+}
