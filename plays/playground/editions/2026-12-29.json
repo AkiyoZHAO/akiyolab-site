@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-29",
+  "date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "title": "A World in the Palm",
+  "intro": "A curled-up wooden rat, a landscape in a bottle, and a clock that needs no battery. Six small things to look into.",
+  "editorial_note": "Some things get more interesting the smaller they become.",
+  "items": [
+    {
+      "id": "masanao-rat-ball-19853994",
+      "type": "article",
+      "title": "A Rat the Size of a Walnut",
+      "summary": "Masanao’s 19th-century wooden netsuke fits into a 3.5 cm by 3.2 cm space.",
+      "comment": "Follow that tail all the way around. A whole personality in one little ball.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/59646",
+      "keywords": [
+        "netsuke",
+        "miniature"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "design"
+          ],
+          "topic": [
+            "netsuke",
+            "miniature"
+          ],
+          "angle": [
+            "playful",
+            "craft"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Masanao"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "preview": {
+        "url": "previews/2026-12-29-met-59646.webp",
+        "alt": "A curled-up brown wooden rat, with tail wrapped around its body.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/web-large/1985_399_4_S2_sf.jpg",
+        "verified_at": "2026-12-28T22:58:22.169804+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "The Metropolitan Museum of Art, Gift of Alvin H. Schechter, 1985, 1985.399.4. Open Access CC0; resized, uncropped."
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-28T22:58:22.169804+00:00",
+          "note": "Original collection record and open-access image downloaded and decoded; alternate views or zoom not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/59646",
+          "label": "Original collection record and dimensions"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/59646",
+          "label": "Museum open-access metadata and exact image"
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "label": "Image reuse permission"
+        }
+      ]
+    },
+    {
+      "id": "cma-landscape-snuff-bottle-1920445",
+      "type": "article",
+      "title": "A Landscape Inside a Bottle",
+      "summary": "A 7 cm Qing-dynasty glass bottle holds an inside-painted landscape of hills, water and a tree.",
+      "comment": "The bottle is barely taller than a thumb; the landscape feels much bigger.",
+      "language": "en",
+      "url": "https://www.clevelandart.org/art/1920.445",
+      "keywords": [
+        "glass",
+        "landscape"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "design"
+          ],
+          "topic": [
+            "glass",
+            "landscape"
+          ],
+          "angle": [
+            "quiet",
+            "craft"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unknown artist, Qing dynasty"
+          ],
+          "platform": [
+            "Cleveland Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "preview": {
+        "url": "previews/2026-12-29-cma-1920-445.webp",
+        "alt": "Small transparent bottle with green stopper and painted mountain-and-water scene.",
+        "kind": "source-image",
+        "source_url": "https://openaccess-cdn.clevelandart.org/1920.445/1920.445_web.jpg",
+        "verified_at": "2026-12-28T22:58:22.169804+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.clevelandart.org/art/1920.445",
+          "note": "Cleveland Museum of Art, Gift of J. H. Wade, 1920.445. Open Access CC0; resized, uncropped."
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-28T22:58:22.169804+00:00",
+          "note": "Original collection record and open-access image downloaded and decoded; alternate views or zoom not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.clevelandart.org/art/1920.445",
+          "label": "Original collection record and dimensions"
+        },
+        {
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/1920.445",
+          "label": "Museum open-access metadata and exact image"
+        },
+        {
+          "url": "https://www.clevelandart.org/art/1920.445",
+          "label": "Image reuse permission"
+        }
+      ]
+    },
+    {
+      "id": "troschel-diptych-sundial-032138",
+      "type": "article",
+      "title": "A Sundial That Folds Shut",
+      "summary": "Hans Tröschel the Elder made this 8.9 cm folding sundial around 1598 for Nuremberg’s latitude.",
+      "comment": "Before the pocket stopwatch, you could check the time with a little sunlight.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/188849",
+      "keywords": [
+        "sundial",
+        "timekeeping"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "design"
+          ],
+          "topic": [
+            "sundial",
+            "timekeeping"
+          ],
+          "angle": [
+            "inventive",
+            "detail"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Hans Tröschel the Elder"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "preview": {
+        "url": "previews/2026-12-29-met-188849.webp",
+        "alt": "Open folding ivory and brass sundial with numbered scales and compass.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP102317.jpg",
+        "verified_at": "2026-12-28T22:58:22.169804+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "The Metropolitan Museum of Art, Gift of Mrs. Stephen D. Tucker, 1903, 03.21.38. Open Access CC0; resized, uncropped."
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-28T22:58:22.169804+00:00",
+          "note": "Original collection record and open-access image downloaded and decoded; alternate views or zoom not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/188849",
+          "label": "Original collection record and dimensions"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/188849",
+          "label": "Museum open-access metadata and exact image"
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "label": "Image reuse permission"
+        }
+      ]
+    },
+    {
+      "id": "cma-enamel-box-1916610",
+      "type": "article",
+      "title": "A Little Town on a Box",
+      "summary": "This mid-18th-century Austrian enamel box has a landscape wrapping around its sides. It is less than 10 cm wide.",
+      "comment": "A tower, a river, a few figures: even the sides are places to wander.",
+      "language": "en",
+      "url": "https://www.clevelandart.org/art/1916.610",
+      "keywords": [
+        "enamel",
+        "landscape"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "design"
+          ],
+          "topic": [
+            "enamel",
+            "landscape"
+          ],
+          "angle": [
+            "cozy",
+            "detail"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unknown Austrian maker"
+          ],
+          "platform": [
+            "Cleveland Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "preview": {
+        "url": "previews/2026-12-29-cma-1916-610.webp",
+        "alt": "Gold-rimmed enamel box painted with pale green landscape and buildings.",
+        "kind": "source-image",
+        "source_url": "https://openaccess-cdn.clevelandart.org/1916.610/1916.610_web.jpg",
+        "verified_at": "2026-12-28T22:58:22.169804+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.clevelandart.org/art/1916.610",
+          "note": "Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade, 1916.610. Open Access CC0; resized, uncropped."
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-28T22:58:22.169804+00:00",
+          "note": "Original collection record and open-access image downloaded and decoded; alternate views or zoom not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.clevelandart.org/art/1916.610",
+          "label": "Original collection record and dimensions"
+        },
+        {
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/1916.610",
+          "label": "Museum open-access metadata and exact image"
+        },
+        {
+          "url": "https://www.clevelandart.org/art/1916.610",
+          "label": "Image reuse permission"
+        }
+      ]
+    },
+    {
+      "id": "netherlandish-prayer-bead-17190474a",
+      "type": "article",
+      "title": "Open a Six-Centimetre World",
+      "summary": "This early-1500s boxwood prayer bead opens into layered biblical scenes; look for the carved figure using spectacles.",
+      "comment": "There is a crowd, a room, and a whole story hiding inside that little sphere.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/464447",
+      "keywords": [
+        "boxwood",
+        "miniature carving"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "design"
+          ],
+          "topic": [
+            "boxwood",
+            "miniature carving"
+          ],
+          "angle": [
+            "wonder",
+            "detail"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "short"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unknown Netherlandish carver"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "preview": {
+        "url": "previews/2026-12-29-met-464447.webp",
+        "alt": "Open boxwood prayer bead with two round carved scenes and two hinged side panels.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/md/web-large/DP371971.jpg",
+        "verified_at": "2026-12-28T22:58:22.169804+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "The Metropolitan Museum of Art, Gift of J. Pierpont Morgan, 1917, 17.190.474a. Open Access CC0; resized, uncropped."
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-28T22:58:22.169804+00:00",
+          "note": "Original collection record and open-access image downloaded and decoded; alternate views or zoom not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/464447",
+          "label": "Original collection record and dimensions"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/464447",
+          "label": "Museum open-access metadata and exact image"
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "label": "Image reuse permission"
+        }
+      ]
+    },
+    {
+      "id": "librivox-thumbelina-gila-labinger-freeberg",
+      "type": "audio",
+      "title": "Thumbelina, Read Aloud",
+      "summary": "Gila Labinger Freeberg reads the Thumbelina tale from an 1884 collection of Andersen stories. Track 5, 6 minutes 46 seconds.",
+      "comment": "For a few minutes, a flower and a leaf become a whole world.",
+      "language": "en",
+      "url": "https://librivox.org/fairy-tales-by-hans-christian-andersen/",
+      "keywords": [
+        "fairy tale",
+        "spoken story"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "fairy tale",
+            "miniature worlds"
+          ],
+          "angle": [
+            "imaginative"
+          ]
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "6 min 46 sec"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Hans Christian Andersen / Gila Labinger Freeberg"
+          ],
+          "platform": [
+            "LibriVox"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-28T22:58:22.169804+00:00",
+          "note": "Original LibriVox chapter listing checked; linked MP3 returned HTTP 206 audio/mpeg to a range request. Full playback not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://librivox.org/fairy-tales-by-hans-christian-andersen/",
+          "label": "LibriVox chapter 5, reader, duration and recording rights"
+        },
+        {
+          "url": "https://archive.org/download/fairy_tales_2311_librivox/fairytales_05_andersen_64kb.mp3",
+          "label": "Direct chapter MP3"
+        }
+      ]
+    }
+  ]
+}
