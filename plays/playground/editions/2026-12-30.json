@@ -1,0 +1,499 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-30",
+  "date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "title": "Where the Water Goes",
+  "intro": "Listen to a little Pacific surf, wander down to a rock pool and look closely at the life left behind by the tide.",
+  "editorial_note": "Some mornings are made for taking a walk without going anywhere.",
+  "items": [
+    {
+      "id": "nps-olympic-ocean-sound",
+      "type": "audio",
+      "title": "Six Seconds at the Ocean",
+      "summary": "A real field recording of waves and gulls at Olympic National Park, Washington.",
+      "comment": "A little pocket of the Pacific. Press play and look away from the screen.",
+      "language": "en",
+      "url": "https://www.nps.gov/subjects/sound/sounds-ocean.htm",
+      "keywords": [
+        "ocean",
+        "field recording"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature"
+          ],
+          "topic": [
+            "ocean",
+            "field recording"
+          ],
+          "angle": [
+            "calm"
+          ]
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "7 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "National Park Service"
+          ],
+          "platform": [
+            "NPS Natural Sounds"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "native",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-29T23:05:44.563164+00:00",
+          "note": "NPS recording downloaded, audio stream decoded; original duration 6.63 seconds, transcoded intact to mono MP3."
+        },
+        "media_url": "media/2026-12-30-olympic-ocean.mp3"
+      },
+      "evidence": [
+        {
+          "url": "https://www.nps.gov/subjects/sound/sounds-ocean.htm",
+          "label": "Original source"
+        },
+        {
+          "url": "https://www.nps.gov/subjects/sound/gallery.htm",
+          "label": "Public-domain recordings and credit"
+        },
+        {
+          "url": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-OceanOlympicNP.mp3",
+          "label": "Original NPS recording"
+        }
+      ]
+    },
+    {
+      "id": "cabrillo-tidepool-virtual-visit",
+      "type": "article",
+      "title": "Walk Down to the Tidepools",
+      "summary": "Cabrillo National Monument's photo trail leads from sandstone cliffs to little rock pools, limpets and pink sea slugs.",
+      "comment": "Scroll gently from high tide to low tide. Look for the unofficial bathtub.",
+      "language": "en",
+      "url": "https://www.nps.gov/cabr/learn/nature/a-virtual-visit-to-the-tidepools.htm",
+      "keywords": [
+        "rock pools",
+        "coast"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "nature"
+          ],
+          "topic": [
+            "rock pools",
+            "coast"
+          ],
+          "angle": [
+            "explore",
+            "quiet"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "scroll"
+          ],
+          "narrative": [],
+          "consumption": [
+            "3 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "National Park Service"
+          ],
+          "platform": [
+            "Cabrillo National Monument"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-29T23:05:44.563164+00:00",
+          "note": "Original illustrated walk opened; low-tide photo downloaded and decoded. This is a photo tour, not a simulated walk."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nps.gov/cabr/learn/nature/a-virtual-visit-to-the-tidepools.htm",
+          "label": "Original source"
+        },
+        {
+          "url": "https://www.nps.gov/aboutus/publications.htm",
+          "label": "NPS copyright and reuse policy"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-30-tide.webp",
+        "alt": "A rocky coast exposed at low tide below sandstone cliffs.",
+        "kind": "source-image",
+        "source_url": "https://www.nps.gov/cabr/learn/nature/images/Low-Tide-North.jpg?maxwidth=650&autorotate=false",
+        "verified_at": "2026-12-29T23:05:44.563164+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.nps.gov/aboutus/publications.htm",
+          "note": "NPS Photo / A. Rosales. NPS credited, public domain; resized, uncropped."
+        }
+      }
+    },
+    {
+      "id": "acadia-northern-sea-star",
+      "type": "article",
+      "title": "A Star That Walks",
+      "summary": "The northern sea star uses rows of tiny tube feet to move and cling to rocks.",
+      "comment": "Look for the pale bumps on its back. This star is anything but still.",
+      "language": "en",
+      "url": "https://www.nps.gov/articles/000/creaturefeatureacadiaseastar.htm",
+      "keywords": [
+        "sea star",
+        "tidepool"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "biology"
+          ],
+          "topic": [
+            "sea star",
+            "tidepool"
+          ],
+          "angle": [
+            "curiosity"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Crystal Lewis / National Park Service"
+          ],
+          "platform": [
+            "Acadia National Park"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-29T23:05:44.563164+00:00",
+          "note": "Article and credited sea-star photo opened, downloaded and decoded; linked underwater video not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nps.gov/articles/000/creaturefeatureacadiaseastar.htm",
+          "label": "Original source"
+        },
+        {
+          "url": "https://www.nps.gov/aboutus/publications.htm",
+          "label": "NPS copyright and reuse policy"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-30-star.webp",
+        "alt": "Orange northern sea star against dark algae.",
+        "kind": "source-image",
+        "source_url": "https://www.nps.gov/articles/000/images/AcadiaSeaStar.jpg?maxwidth=650&autorotate=false",
+        "verified_at": "2026-12-29T23:05:44.563164+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.nps.gov/aboutus/publications.htm",
+          "note": "NPS Photo / Crystal Lewis. NPS credited, public domain; resized, uncropped."
+        }
+      }
+    },
+    {
+      "id": "noaa-tokelau-anemone-20210529",
+      "type": "article",
+      "title": "A Flower That Isn't a Flower",
+      "summary": "NOAA's deep-ocean expedition photographed this anemone on an unnamed seamount in the Tokelau chain.",
+      "comment": "Those soft, curling filaments make the dark sea look like another planet.",
+      "language": "en",
+      "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20210529/",
+      "keywords": [
+        "deep sea",
+        "anemone"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "biology"
+          ],
+          "topic": [
+            "deep sea",
+            "anemone"
+          ],
+          "angle": [
+            "wonder"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "NOAA Ocean Exploration"
+          ],
+          "platform": [
+            "Discovering the Deep"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-29T23:05:44.563164+00:00",
+          "note": "Official image record opened; original site's 480×270 rendition downloaded and decoded, unchanged."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20210529/",
+          "label": "Original source"
+        },
+        {
+          "url": "https://oceanexplorer.noaa.gov/faqs/",
+          "label": "NOAA image reuse policy"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-30-anemone.jpg",
+        "alt": "Close-up of an anemone's looping tentacles in deep water.",
+        "kind": "source-image",
+        "source_url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/05/20210529-hires-480x270.jpg",
+        "verified_at": "2026-12-29T23:05:44.563164+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://oceanexplorer.noaa.gov/faqs/",
+          "note": "NOAA Ocean Exploration, Discovering the Deep: Exploring Remote Pacific MPAs. Public domain, original published rendition unchanged."
+        }
+      }
+    },
+    {
+      "id": "met-homer-natural-bridge-1022812",
+      "type": "article",
+      "title": "A Sea Made of Watercolor",
+      "summary": "Winslow Homer painted the limestone bridge and bright blue water of Bermuda around 1901.",
+      "comment": "Find the tiny red-coated figure. The rest of the picture is gloriously ocean.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/11129",
+      "keywords": [
+        "watercolor",
+        "Bermuda"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "nature"
+          ],
+          "topic": [
+            "watercolor",
+            "Bermuda"
+          ],
+          "angle": [
+            "quiet",
+            "detail"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Winslow Homer"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-29T23:05:44.563164+00:00",
+          "note": "Original museum record and public-domain API image checked; image downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/11129",
+          "label": "Original source"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/11129",
+          "label": "Museum record, open-access status and exact image"
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "label": "Met Open Access policy"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-30-homer.webp",
+        "alt": "Turquoise sea, pale limestone arch and a tiny red figure in a watercolor.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-21452-001.jpg",
+        "verified_at": "2026-12-29T23:05:44.563164+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "The Metropolitan Museum of Art, Amelia B. Lazarus Fund, 1910, 10.228.12. Open Access CC0; converted to WebP, uncropped."
+        }
+      }
+    },
+    {
+      "id": "longfellow-tide-rises-tide-falls",
+      "type": "article",
+      "title": "The Tide Rises, the Tide Falls",
+      "summary": "Henry Wadsworth Longfellow's short poem follows a traveller, evening and the returning tide.",
+      "comment": "Three small stanzas with the rhythm of the waves; a quiet ending, tinged with melancholy.",
+      "language": "en",
+      "url": "https://poets.org/poem/tide-rises-tide-falls",
+      "keywords": [
+        "poetry",
+        "tide"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "poetry",
+            "tide"
+          ],
+          "angle": [
+            "reflective"
+          ]
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Henry Wadsworth Longfellow"
+          ],
+          "platform": [
+            "Academy of American Poets"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-29T23:05:44.563164+00:00",
+          "note": "Original poem page opened and complete text checked."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://poets.org/poem/tide-rises-tide-falls",
+          "label": "Original source"
+        }
+      ]
+    }
+  ]
+}
