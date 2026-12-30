@@ -1,0 +1,604 @@
+{
+  "schema_version": 1,
+  "id": "playground-2026-12-31",
+  "date": "2026-12-31",
+  "timezone": "Asia/Shanghai",
+  "title": "Before the Clock Strikes",
+  "intro": "Watch an old time signal fall, meet a clockwork lion and wander through small celebrations on different calendars.",
+  "editorial_note": "A new year need not arrive with a bang. It can begin with a handful of lights.",
+  "items": [
+    {
+      "id": "jrennocks-greenwich-time-ball-20260901",
+      "type": "video",
+      "title": "Wait for the Red Ball",
+      "summary": "Eleven silent seconds of the Greenwich time ball dropping, filmed on September 1, 2026. The 1833 signal helped ships set their clocks.",
+      "comment": "It is a very small countdown with a very satisfying ending. This is recorded footage, not live.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Time_ball_drop-_full.webm",
+      "keywords": [
+        "clock",
+        "time signal"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "history",
+            "design"
+          ],
+          "topic": [
+            "time signal",
+            "Greenwich"
+          ],
+          "angle": [
+            "quiet",
+            "wonder"
+          ]
+        },
+        "format": {
+          "modality": [
+            "video"
+          ],
+          "interaction": [
+            "watch"
+          ],
+          "narrative": [],
+          "consumption": [
+            "11 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "JRennocks"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "native",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-30T23:01:05.650696+00:00",
+          "note": "Licensed original silent video and 1080p rendition verified and decoded. Native clip is 305–316 seconds, resized and transcoded; still from 304 seconds. RMG currently notes restoration closure. Native clip decoded and played in local 390px Chromium via the play control (currentTime advanced to 1.98s)."
+        },
+        "media_url": "media/2026-12-31-time-ball.mp4"
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Time_ball_drop-_full.webm",
+          "label": "Original source"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f0/Time_ball_drop-_full.webm/Time_ball_drop-_full.webm.1080p.vp9.webm",
+          "label": "Exact original-source rendition"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "label": "CC BY-SA 4.0 applies to clip and preview"
+        },
+        {
+          "url": "https://www.rmg.co.uk/royal-observatory/attractions/greenwich-time-ball",
+          "label": "Royal Observatory history and current closure"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-31-ball.webp",
+        "alt": "The red time ball poised above Flamsteed House under a blue sky.",
+        "kind": "screenshot",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f0/Time_ball_drop-_full.webm/Time_ball_drop-_full.webm.1080p.vp9.webm",
+        "verified_at": "2026-12-30T23:01:05.650696+00:00",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "JRennocks / Wikimedia Commons, CC BY-SA 4.0. Still at 304s, resized, uncropped. Silent 305–316s clip resized/transcoded under CC BY-SA 4.0."
+        }
+      }
+    },
+    {
+      "id": "met-fox-55553",
+      "type": "article",
+      "title": "The Foxes Have an Appointment",
+      "summary": "In Hiroshige’s 1857 print, foxes carrying mysterious lights gather beneath a tree on New Year’s Eve in Edo.",
+      "comment": "Follow the tiny lights all the way from the distant forest.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/55553",
+      "keywords": [
+        "woodblock",
+        "folklore"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "history"
+          ],
+          "topic": [
+            "foxes",
+            "New Year"
+          ],
+          "angle": [
+            "cozy",
+            "wonder"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Utagawa Hiroshige"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-30T23:01:05.650696+00:00",
+          "note": "Original record and Open Access image checked; downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/55553",
+          "label": "Original source"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/55553",
+          "label": "Official object record and public-domain image"
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "label": "Met Open Access"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-31-fox.webp",
+        "alt": "Foxes bearing glowing lights beneath a bare tree and dark blue sky.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP151598.jpg",
+        "verified_at": "2026-12-30T23:01:05.650696+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "The Metropolitan Museum of Art, Rogers Fund, 1925, JP1470. CC0 Open Access; resized or converted to WebP, uncropped."
+        }
+      }
+    },
+    {
+      "id": "met-lion-196404",
+      "type": "article",
+      "title": "A Clock with a Face",
+      "summary": "Karl Schmidt’s gilded lion clock, made around 1620–35, moves its eyes and mouth when it strikes the hour.",
+      "comment": "Four centuries before the animated notification. Look closely at its paw and the tiny dial.",
+      "language": "en",
+      "url": "https://www.metmuseum.org/art/collection/search/196404",
+      "keywords": [
+        "clockwork",
+        "automaton"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "history"
+          ],
+          "topic": [
+            "clock",
+            "automaton"
+          ],
+          "angle": [
+            "unexpected",
+            "detail"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Karl Schmidt"
+          ],
+          "platform": [
+            "The Metropolitan Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-30T23:01:05.650696+00:00",
+          "note": "Original record and Open Access image checked; downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/196404",
+          "label": "Original source"
+        },
+        {
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/196404",
+          "label": "Official object record and public-domain image"
+        },
+        {
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "label": "Met Open Access"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-31-lion.webp",
+        "alt": "Gilded lion beside a clock face on a dark ebony base.",
+        "kind": "source-image",
+        "source_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP352928.jpg",
+        "verified_at": "2026-12-30T23:01:05.650696+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "note": "The Metropolitan Museum of Art, Gift of Mrs. Simon Guggenheim, 1929, 29.52.15. CC0 Open Access; resized or converted to WebP, uncropped."
+        }
+      }
+    },
+    {
+      "id": "cma-diwali-197182",
+      "type": "article",
+      "title": "A Palace Full of Small Lights",
+      "summary": "A painting from Lucknow, around 1760, shows royal women celebrating Diwali with sparklers, rows of lamps and fireworks across a river.",
+      "comment": "Zoom in on the lamps along the railings. A beautiful celebration of a different calendar.",
+      "language": "en",
+      "url": "https://www.clevelandart.org/art/1971.82",
+      "keywords": [
+        "Diwali",
+        "painting"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "culture"
+          ],
+          "topic": [
+            "lights",
+            "festival"
+          ],
+          "angle": [
+            "detail",
+            "warm"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unknown artist, Lucknow"
+          ],
+          "platform": [
+            "Cleveland Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-30T23:01:05.650696+00:00",
+          "note": "Original museum record and CC0 image metadata checked; exact image downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.clevelandart.org/art/1971.82",
+          "label": "Original source"
+        },
+        {
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/1971.82",
+          "label": "Official record and CC0 image"
+        },
+        {
+          "url": "https://www.clevelandart.org/open-access",
+          "label": "CMA Open Access"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-31-diwali.webp",
+        "alt": "Women with sparklers on a terrace, with gold lights and boats across the moonlit river.",
+        "kind": "source-image",
+        "source_url": "https://openaccess-cdn.clevelandart.org/1971.82/1971.82_web.jpg",
+        "verified_at": "2026-12-30T23:01:05.650696+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.clevelandart.org/open-access",
+          "note": "Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1971.82. CC0 Open Access; resized and converted to WebP, uncropped."
+        }
+      }
+    },
+    {
+      "id": "cma-newyear-194345",
+      "type": "article",
+      "title": "A Very Quiet New Year",
+      "summary": "An eighteenth-century Japanese woodblock print places a seated woman, a small plant and a monkey in a spacious composition.",
+      "comment": "Find the little red waistcoat. There is something lovely about how much space the artist leaves empty.",
+      "language": "en",
+      "url": "https://www.clevelandart.org/art/1943.45",
+      "keywords": [
+        "woodblock",
+        "monkey"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "culture"
+          ],
+          "topic": [
+            "New Year",
+            "animals"
+          ],
+          "angle": [
+            "quiet",
+            "cozy"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Unknown artist, Japan"
+          ],
+          "platform": [
+            "Cleveland Museum of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-30T23:01:05.650696+00:00",
+          "note": "Original museum record and CC0 image metadata checked; exact image downloaded and decoded."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.clevelandart.org/art/1943.45",
+          "label": "Original source"
+        },
+        {
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/1943.45",
+          "label": "Official record and CC0 image"
+        },
+        {
+          "url": "https://www.clevelandart.org/open-access",
+          "label": "CMA Open Access"
+        }
+      ],
+      "preview": {
+        "url": "previews/2026-12-31-newyear.webp",
+        "alt": "A seated woman in a kimono and a monkey, with flowering branches and ample empty paper.",
+        "kind": "source-image",
+        "source_url": "https://openaccess-cdn.clevelandart.org/1943.45/1943.45_web.jpg",
+        "verified_at": "2026-12-30T23:01:05.650696+00:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.clevelandart.org/open-access",
+          "note": "Cleveland Museum of Art, Gift of Mrs. Ralph King, 1943.45. CC0 Open Access; resized and converted to WebP, uncropped."
+        }
+      }
+    },
+    {
+      "id": "nist-novick-new-year-time-2023",
+      "type": "article",
+      "title": "Someone Has to Keep Midnight on Time",
+      "summary": "NIST physicist Andrew Novick explains how an ensemble of atomic clocks keeps official U.S. time in step with UTC.",
+      "comment": "Everyone else is counting down. Someone is checking the clocks.",
+      "language": "en",
+      "url": "https://www.nist.gov/blogs/taking-measure/auld-lang-time-one-countrys-timekeepers-makes-sure-we-ring-new-year-just-right",
+      "keywords": [
+        "timekeeping",
+        "atomic clocks"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "science",
+            "history"
+          ],
+          "topic": [
+            "time",
+            "clock ensemble"
+          ],
+          "angle": [
+            "unexpected"
+          ]
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "4 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Andrew Novick"
+          ],
+          "platform": [
+            "NIST"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-30T23:01:05.650696+00:00",
+          "note": "Official article opened and text checked. Linked live clock not verified in browser; third-party stock photo not reused."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nist.gov/blogs/taking-measure/auld-lang-time-one-countrys-timekeepers-makes-sure-we-ring-new-year-just-right",
+          "label": "Original source"
+        }
+      ]
+    },
+    {
+      "id": "hardy-years-awakening",
+      "type": "article",
+      "title": "The Year’s Awakening",
+      "summary": "Two short stanzas from Thomas Hardy wonder how a bird and a crocus sense the earliest return of spring.",
+      "comment": "No resolutions required. Just a little more light.",
+      "language": "en",
+      "url": "https://poets.org/poem/years-awakening",
+      "keywords": [
+        "poetry",
+        "spring"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature",
+            "nature"
+          ],
+          "topic": [
+            "new year",
+            "seasons"
+          ],
+          "angle": [
+            "reflective"
+          ]
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Thomas Hardy"
+          ],
+          "platform": [
+            "Academy of American Poets"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-30T23:01:05.650696+00:00",
+          "note": "Poem page and full two-stanza text checked; public-domain notice."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://poets.org/poem/years-awakening",
+          "label": "Original source"
+        }
+      ]
+    }
+  ]
+}
