@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "id": "playground-2027-01-01",
+  "date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "title": "First Light",
+  "intro": "Catch sunrise from orbit, listen for birds that aren’t there, then pull a rainbow apart.",
+  "editorial_note": "My favorite moment is on the right of the first clip. Even a solar panel gets a little morning sun.",
+  "items": [
+    {
+      "id": "nasa-svs-30180-iss-west-coast",
+      "type": "video",
+      "title": "The Sun Comes In Sideways",
+      "summary": "Eleven silent seconds from a 2011 ISS time-lapse. A white line runs along Earth’s rim as the station passes over Bolivia.",
+      "comment": "Press play below. Watch the left edge, then the panel on the right.",
+      "language": "en",
+      "url": "https://science.nasa.gov/svs/iss-timelapse-west-coast-of-the-americas/",
+      "keywords": [
+        "orbit",
+        "sunrise"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "space",
+            "nature"
+          ],
+          "topic": [
+            "orbit",
+            "sunrise"
+          ],
+          "angle": [
+            "quiet",
+            "motion"
+          ]
+        },
+        "format": {
+          "modality": [
+            "video"
+          ],
+          "interaction": [
+            "watch"
+          ],
+          "narrative": [],
+          "consumption": [
+            "11 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "NASA / ISS"
+          ],
+          "platform": [
+            "NASA Science"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "native",
+        "media_url": "media/2027-01-01-iss.mp4",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-01T07:02:52+08:00",
+          "note": "NASA dates the photos to August 19, 2011. The original 720p clip runs 54.67s with no audio."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://science.nasa.gov/svs/iss-timelapse-west-coast-of-the-americas/",
+          "label": "NASA SVS 30180: route and credits. Project support: Marit Jentoft-Nilsen (Global Science and Technology, Inc.)"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030100/a030180/iss028_nighttime_20110819_720p.mp4",
+          "label": "Original ISS video"
+        },
+        {
+          "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "label": "NASA media guidelines"
+        }
+      ],
+      "preview": {
+        "url": "previews/2027-01-01-iss.webp",
+        "alt": "A strip of white dawn arcs above city lights, with a solar array on the right.",
+        "kind": "screenshot",
+        "source_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030100/a030180/iss028_nighttime_20110819_720p.mp4",
+        "verified_at": "2027-01-01T07:02:52+08:00",
+        "rights": {
+          "basis": "permission",
+          "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "note": "NASA / ISS, SVS 30180. Frame at 47s and silent 44s–end excerpt, resized and transcoded for informational use."
+        }
+      }
+    },
+    {
+      "id": "nga-monet-morning-haze-45872",
+      "type": "article",
+      "title": "How Many Trees Can You See?",
+      "summary": "In Claude Monet’s Morning Haze (1888), a field and a row of trees slowly emerge from pale blue and pink brushstrokes.",
+      "comment": "The tall one is easy. Give the little ones a moment.",
+      "language": "en",
+      "url": "https://www.nga.gov/artworks/45872-morning-haze",
+      "keywords": [
+        "fog",
+        "painting"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "art",
+            "nature"
+          ],
+          "topic": [
+            "fog",
+            "painting"
+          ],
+          "angle": [
+            "quiet",
+            "close looking"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Claude Monet"
+          ],
+          "platform": [
+            "National Gallery of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-01T07:02:52+08:00",
+          "note": "The gallery marks this image public domain. The full frame decoded at 640 × 509."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nga.gov/artworks/45872-morning-haze",
+          "label": "Morning Haze, Chester Dale Collection"
+        },
+        {
+          "url": "https://api.nga.gov/iiif/36bd94fc-291f-43cb-9fd4-7b391fe3f0e5/full/640,/0/default.jpg",
+          "label": "Full composition from the gallery"
+        },
+        {
+          "url": "https://www.nga.gov/terms-and-notices",
+          "label": "Open access policy"
+        }
+      ],
+      "preview": {
+        "url": "previews/2027-01-01-haze.jpg",
+        "alt": "A tall tree and several smaller ones almost disappear in pale mist.",
+        "kind": "source-image",
+        "source_url": "https://api.nga.gov/iiif/36bd94fc-291f-43cb-9fd4-7b391fe3f0e5/full/640,/0/default.jpg",
+        "verified_at": "2027-01-01T07:02:52+08:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.nga.gov/terms-and-notices",
+          "note": "Claude Monet, Morning Haze, 1888. Chester Dale Collection. Courtesy National Gallery of Art, Washington. CC0."
+        }
+      }
+    },
+    {
+      "id": "iowa-injun-3-earth-chorus",
+      "type": "audio",
+      "title": "Not a Single Bird",
+      "summary": "These chirps come from plasma waves in Earth’s magnetic field. The University of Iowa’s Injun 3 spacecraft picked them up.",
+      "comment": "Start with the volume low. Those little whistles go up fast.",
+      "language": "en",
+      "url": "https://space-audio.org/sounds/EarthChorus/earchor.mp3",
+      "keywords": [
+        "space audio",
+        "dawn chorus"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "space",
+            "sound"
+          ],
+          "topic": [
+            "space audio",
+            "dawn chorus"
+          ],
+          "angle": [
+            "surprise",
+            "listening"
+          ]
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "18 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "University of Iowa Radio and Plasma Wave Group"
+          ],
+          "platform": [
+            "Space Audio"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "native",
+        "media_url": "media/2027-01-01-chorus.mp3",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-01T07:02:52+08:00",
+          "note": "Original audio from space-audio.org, courtesy NASA and The University of Iowa. CC BY 4.0, unchanged MP3 (18.5s)."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://space-audio.org/sounds/EarthChorus/EarthChorus.html",
+          "label": "Earth Chorus: spacecraft and signal"
+        },
+        {
+          "url": "https://space-audio.org/sounds/",
+          "label": "Original recording index"
+        },
+        {
+          "url": "https://space-audio.org/sounds/EarthChorus/earchor.mp3",
+          "label": "Earth Chorus MP3"
+        },
+        {
+          "url": "https://space-audio.org/citation.html",
+          "label": "Audio credit and permission"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "label": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "bidgee-darwin-campbell-stokes-2007",
+      "type": "article",
+      "title": "Sunshine Leaves a Burn Mark",
+      "summary": "A Campbell–Stokes recorder focuses sunlight onto a card. The length of the scorch marks tells you how long the sun shone.",
+      "comment": "The little patch of blue at the bottom of the ball? That’s the sky.",
+      "language": "en",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Campbell-Stokes_recorder.jpg",
+      "keywords": [
+        "weather",
+        "glass"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "design",
+            "science"
+          ],
+          "topic": [
+            "weather",
+            "glass"
+          ],
+          "angle": [
+            "unexpected tools",
+            "close looking"
+          ]
+        },
+        "format": {
+          "modality": [
+            "image"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "30 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Bidgee"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-01T07:02:52+08:00",
+          "note": "The original photo opened at 1500 × 1125. The Met Office explains how the card works."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Campbell-Stokes_recorder.jpg",
+          "label": "Original file page: Darwin Airport, April 21, 2007"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Campbell-Stokes_recorder.jpg",
+          "label": "Full-resolution photograph"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "label": "CC BY 3.0"
+        },
+        {
+          "url": "https://weather.metoffice.gov.uk/guides/observations/how-we-measure-sunshine",
+          "label": "Met Office: measuring sunshine duration"
+        }
+      ],
+      "preview": {
+        "url": "previews/2027-01-01-sun-card.webp",
+        "alt": "A clear glass sphere flips the horizon above a dark curved card at Darwin Airport.",
+        "kind": "source-image",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Campbell-Stokes_recorder.jpg",
+        "verified_at": "2027-01-01T07:02:52+08:00",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "note": "Campbell-Stokes recorder, Bidgee / Wikimedia Commons, CC BY 3.0. Resized to WebP, uncropped."
+        }
+      }
+    },
+    {
+      "id": "phydemo-yi-ting-tu-rainbows",
+      "type": "interactive",
+      "title": "Take a Rainbow Apart",
+      "summary": "Yi-Ting Tu’s simulator sends seven colors through one raindrop. A second, fainter rainbow sits across a dark gap.",
+      "comment": "On desktop, slide Ray Density left to see the individual paths. Slide it back for the colors.",
+      "language": "en",
+      "url": "https://phydemo.app/ray-optics/simulator/#rainbows",
+      "keywords": [
+        "light",
+        "rainbows"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "physics",
+            "play"
+          ],
+          "topic": [
+            "light",
+            "rainbows"
+          ],
+          "angle": [
+            "hands-on",
+            "optics"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual"
+          ],
+          "interaction": [
+            "hands-on"
+          ],
+          "narrative": [],
+          "consumption": [
+            "2 minutes"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Yi-Ting Tu"
+          ],
+          "platform": [
+            "PhyDemo"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-01T07:02:52+08:00",
+          "note": "Desktop Chromium test with the site’s original files: the slider separated the rays. Low density can distort colors."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://phydemo.app/ray-optics/gallery/rainbows",
+          "label": "Original gallery entry and explanation"
+        },
+        {
+          "url": "https://phydemo.app/ray-optics/simulator/#rainbows",
+          "label": "Interactive Rainbows scene"
+        },
+        {
+          "url": "https://phydemo.app/ray-optics/gallery/rainbows.jpg",
+          "label": "Original gallery image"
+        },
+        {
+          "url": "https://phydemo.app/ray-optics/about",
+          "label": "License applies to gallery contents"
+        },
+        {
+          "url": "https://github.com/ricktu288/ray-optics/blob/master/LICENSE",
+          "label": "Apache License 2.0, full text"
+        }
+      ],
+      "preview": {
+        "url": "previews/2027-01-01-rainbows.jpg",
+        "alt": "A beam hits a raindrop, sending two rainbow bands diagonally down to the left.",
+        "kind": "source-image",
+        "source_url": "https://phydemo.app/ray-optics/gallery/rainbows",
+        "verified_at": "2027-01-01T07:02:52+08:00",
+        "rights": {
+          "basis": "license",
+          "url": "https://phydemo.app/ray-optics/about",
+          "note": "Rainbows by Yi-Ting Tu. © 2024 The Ray Optics Simulation authors and contributors. Apache 2.0. Credit and license added to JPEG metadata; image unchanged."
+        }
+      }
+    },
+    {
+      "id": "usno-earth-seasons-perihelion-2027",
+      "type": "article",
+      "title": "Our Closest Pass of 2027",
+      "summary": "Earth reaches its closest point to the Sun on January 3, around 02:33 UT. The farthest point comes on July 5.",
+      "comment": "Northern winter has excellent seats. It’s the tilt that gets us.",
+      "language": "en",
+      "url": "https://aa.usno.navy.mil/calculated/seasons?dst=false&submit=Get+Data&tz=0&tz_label=false&tz_sign=0&year=2027",
+      "keywords": [
+        "January 3",
+        "perihelion"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "astronomy"
+          ],
+          "topic": [
+            "January 3",
+            "perihelion"
+          ],
+          "angle": [
+            "calendar",
+            "counterintuitive"
+          ]
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "30 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "U.S. Naval Observatory"
+          ],
+          "platform": [
+            "U.S. Naval Observatory"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-01T07:02:52+08:00",
+          "note": "Dates and times checked against the observatory’s 2027 table in Universal Time."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://aa.usno.navy.mil/calculated/seasons?dst=false&submit=Get+Data&tz=0&tz_label=false&tz_sign=0&year=2027",
+          "label": "2027 perihelion and aphelion"
+        },
+        {
+          "url": "https://science.nasa.gov/helio-and-you-seasons-on-earth-mars-and-beyond/",
+          "label": "NASA: why the seasons depend on tilt"
+        }
+      ]
+    },
+    {
+      "id": "dickinson-a-day-poets-org",
+      "type": "article",
+      "title": "A Day in Sixteen Lines",
+      "summary": "Emily Dickinson starts with a sunrise she can explain. Halfway through the poem, the sun starts to set and her certainty vanishes.",
+      "comment": "I’d like my morning news to travel at squirrel speed, too.",
+      "language": "en",
+      "url": "https://poets.org/poem/day-0",
+      "keywords": [
+        "poem",
+        "dusk"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "literature"
+          ],
+          "topic": [
+            "poem",
+            "dusk"
+          ],
+          "angle": [
+            "imagery",
+            "short read"
+          ]
+        },
+        "format": {
+          "modality": [
+            "text"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Emily Dickinson"
+          ],
+          "platform": [
+            "Academy of American Poets"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-01T07:02:52+08:00",
+          "note": "The complete text of A Day is available without a sign-in."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://poets.org/poem/day-0",
+          "label": "A Day by Emily Dickinson, complete text"
+        }
+      ]
+    }
+  ]
+}
