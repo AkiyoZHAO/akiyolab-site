@@ -1,0 +1,541 @@
+{
+  "schema_version": 1,
+  "id": "playground-2027-01-02",
+  "date": "2027-01-02",
+  "timezone": "Asia/Shanghai",
+  "title": "Off the Ground",
+  "intro": "The cat gets seven seconds. The horses get twenty-five. The tortoise can take all morning.",
+  "editorial_note": "Watch the tail on the first pass. The paws get a slower replay.",
+  "items": [
+    {
+      "id": "nga-muybridge-cat-plate-716",
+      "type": "video",
+      "title": "The Exact Moment a Cat Floors It",
+      "summary": "A tabby goes from a stroll to a gallop in 24 photographs. Here they are twice, the second time at half speed.",
+      "comment": "Hit play below. The tail starts as a flagpole and ends as an underline.",
+      "language": "en",
+      "url": "https://www.nga.gov/artworks/220470-plate-number-716-cat-walking-change-galloping",
+      "keywords": [
+        "cat",
+        "motion study"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "photography",
+            "animals"
+          ],
+          "topic": [
+            "cat",
+            "motion study"
+          ],
+          "angle": [
+            "playful",
+            "close looking"
+          ]
+        },
+        "format": {
+          "modality": [
+            "video"
+          ],
+          "interaction": [
+            "watch"
+          ],
+          "narrative": [],
+          "consumption": [
+            "7 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Eadweard Muybridge"
+          ],
+          "platform": [
+            "National Gallery of Art"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "native",
+        "media_url": "media/2027-01-02-tabby.mp4",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-02T07:06:08+08:00",
+          "note": "Checked all 24 frames against the plate. Playback at 10 then 5 frames per second is an editorial choice. The source is a still."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.nga.gov/artworks/220470-plate-number-716-cat-walking-change-galloping",
+          "label": "Plate 716, object record and public-domain notice"
+        },
+        {
+          "url": "https://api.nga.gov/iiif/ef95af44-7a4f-4d94-8639-fae0c309d3dc/full/full/0/default.jpg",
+          "label": "Full 4096 × 2058 scan"
+        },
+        {
+          "url": "https://www.nga.gov/terms-and-notices",
+          "label": "NGA open access policy for collection images"
+        }
+      ],
+      "preview": {
+        "url": "previews/2027-01-02-tabby.jpg",
+        "alt": "Four rows of six photographs show a striped cat stretching into a gallop against a grid.",
+        "kind": "source-image",
+        "source_url": "https://www.nga.gov/artworks/220470-plate-number-716-cat-walking-change-galloping",
+        "verified_at": "2027-01-02T07:06:08+08:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://www.nga.gov/terms-and-notices",
+          "note": "Eadweard Muybridge, Animal Locomotion, plate 716 (1887). William A. Clark Fund. Courtesy National Gallery of Art, Washington. CC0. Full plate and a silent edit of its frames."
+        }
+      }
+    },
+    {
+      "id": "freesound-bruno-auzet-527430",
+      "type": "audio",
+      "title": "Six Horses, One Very Low Microphone",
+      "summary": "Bruno Auzet put a stereo mic on the ground in Palmyra, Syria, in 2007. Six horses gallop right past it.",
+      "comment": "Start low. Those tiny clicks get very close, very fast.",
+      "language": "en",
+      "url": "https://freesound.org/people/bruno.auzet/sounds/527430/",
+      "keywords": [
+        "hoofbeats",
+        "field recording"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "sound",
+            "animals"
+          ],
+          "topic": [
+            "hoofbeats",
+            "field recording"
+          ],
+          "angle": [
+            "immersive",
+            "perspective"
+          ]
+        },
+        "format": {
+          "modality": [
+            "audio"
+          ],
+          "interaction": [
+            "listen"
+          ],
+          "narrative": [],
+          "consumption": [
+            "25 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Bruno Auzet"
+          ],
+          "platform": [
+            "Freesound"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "native",
+        "media_url": "media/2027-01-02-hooves.mp3",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-02T07:06:08+08:00",
+          "note": "Heard the full recording. Bruno Auzet, 6 horses gallop.wav (CC0). Stereo preview re-encoded and lowered by 4 dB."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://freesound.org/people/bruno.auzet/sounds/527430/",
+          "label": "Recording notes, date, author and CC0 dedication"
+        },
+        {
+          "url": "https://cdn.freesound.org/previews/527/527430_11519060-lq.mp3",
+          "label": "Freesound stereo preview"
+        },
+        {
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "label": "CC0 1.0 Universal"
+        }
+      ]
+    },
+    {
+      "id": "threejs-webgl-gpgpu-birds",
+      "type": "interactive",
+      "title": "Part a Flock with Your Cursor",
+      "summary": "In this WebGL simulation, 1,024 angular birds share a white sky. They steer away from your pointer.",
+      "comment": "Draw a slow line through the flock, then let go of the mouse.",
+      "language": "en",
+      "url": "https://threejs.org/examples/webgl_gpgpu_birds.html",
+      "keywords": [
+        "flocking",
+        "WebGL"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "creative coding",
+            "nature"
+          ],
+          "topic": [
+            "flocking",
+            "WebGL"
+          ],
+          "angle": [
+            "playful",
+            "emergence"
+          ]
+        },
+        "format": {
+          "modality": [
+            "visual",
+            "3d"
+          ],
+          "interaction": [
+            "hands-on"
+          ],
+          "narrative": [],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "three.js authors"
+          ],
+          "platform": [
+            "three.js"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-02T07:06:08+08:00",
+          "note": "Rendered the live demo in desktop Chromium and moved the pointer through the flock. Requires WebGL; touch not tested."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://threejs.org/examples/webgl_gpgpu_birds.html",
+          "label": "Original interactive flock"
+        },
+        {
+          "url": "https://github.com/mrdoob/three.js/blob/dev/examples/webgl_gpgpu_birds.html",
+          "label": "Simulation and pointer avoidance, 32 × 32 birds"
+        },
+        {
+          "url": "https://github.com/mrdoob/three.js/blob/dev/examples/screenshots/webgl_gpgpu_birds.jpg",
+          "label": "Original example screenshot in the three.js repository"
+        },
+        {
+          "url": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+          "label": "MIT license and attribution"
+        }
+      ],
+      "preview": {
+        "url": "previews/2027-01-02-flock.jpg",
+        "alt": "Small gray triangular birds scattered at different depths on a white background.",
+        "kind": "screenshot",
+        "source_url": "https://github.com/mrdoob/three.js/blob/dev/examples/screenshots/webgl_gpgpu_birds.jpg",
+        "verified_at": "2027-01-02T07:06:08+08:00",
+        "rights": {
+          "basis": "license",
+          "url": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+          "note": "© 2010–2027 three.js authors. Official example screenshot. MIT license embedded in the JPEG; image unchanged."
+        }
+      }
+    },
+    {
+      "id": "mike-prince-flying-fish-5800263376",
+      "type": "article",
+      "title": "The Bird That Wasn’t",
+      "summary": "Mike Prince caught a flying fish above a blue swell, its fins spread like panes of glass.",
+      "comment": "Cover the tail with a fingertip. I keep seeing a tiny airplane.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:Flying_Fish_(5800263376).jpg",
+      "keywords": [
+        "flying fish",
+        "open water"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "photography",
+            "nature"
+          ],
+          "topic": [
+            "flying fish",
+            "open water"
+          ],
+          "angle": [
+            "surprise",
+            "stillness"
+          ]
+        },
+        "format": {
+          "modality": [
+            "image"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "20 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Mike Prince"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-02T07:06:08+08:00",
+          "note": "Viewed the 960-pixel photograph and checked the creator and license on its file page."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Flying_Fish_(5800263376).jpg",
+          "label": "Original file record, February 12, 2008"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by/2.0/",
+          "label": "Creative Commons Attribution 2.0"
+        }
+      ],
+      "preview": {
+        "url": "previews/2027-01-02-fish.jpg",
+        "alt": "A silvery flying fish glides left above blue waves with its translucent fins spread.",
+        "kind": "source-image",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flying_Fish_(5800263376).jpg",
+        "verified_at": "2027-01-02T07:06:08+08:00",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by/2.0/",
+          "note": "Flying Fish (2008) by Mike Prince, CC BY 2.0. Uncropped Wikimedia thumbnail."
+        }
+      }
+    },
+    {
+      "id": "tiia-monto-european-hare-running",
+      "type": "article",
+      "title": "Someone Missed the Start Signal",
+      "summary": "Three hares, one patch of grass in Jyväskylä, Finland. Two head right. One has other plans.",
+      "comment": "Two votes for the path. One for breakfast.",
+      "language": "en",
+      "url": "https://commons.wikimedia.org/wiki/File:European_hare_running.jpg",
+      "keywords": [
+        "hares",
+        "Finland"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "photography",
+            "animals"
+          ],
+          "topic": [
+            "hares",
+            "Finland"
+          ],
+          "angle": [
+            "humor",
+            "close looking"
+          ]
+        },
+        "format": {
+          "modality": [
+            "image"
+          ],
+          "interaction": [
+            "look"
+          ],
+          "narrative": [],
+          "consumption": [
+            "15 seconds"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Tiia Monto"
+          ],
+          "platform": [
+            "Wikimedia Commons"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-02T07:06:08+08:00",
+          "note": "Checked the file page, full composition and 500-pixel thumbnail. Photographed May 22, 2019."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:European_hare_running.jpg",
+          "label": "Photo, place and credit"
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "label": "Creative Commons Attribution-ShareAlike 4.0"
+        }
+      ],
+      "preview": {
+        "url": "previews/2027-01-02-hares.jpg",
+        "alt": "Three brown hares on grass and gravel, the upper one facing the opposite way.",
+        "kind": "source-image",
+        "source_url": "https://commons.wikimedia.org/wiki/File:European_hare_running.jpg",
+        "verified_at": "2027-01-02T07:06:08+08:00",
+        "rights": {
+          "basis": "license",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "European hare running (2019) by Tiia Monto, CC BY-SA 4.0. Uncropped Wikimedia thumbnail under the same license."
+        }
+      }
+    },
+    {
+      "id": "loc-aesop-winter-hare-tortoise-025",
+      "type": "article",
+      "title": "The One Who Took a Nap",
+      "summary": "The fox referees. The hare sleeps. Milo Winter catches the pair mid-race in this 1919 edition of The Hare and the Tortoise.",
+      "comment": "I’d forgotten the nap was meant as an insult.",
+      "language": "en",
+      "url": "https://read.gov/aesop/025.html",
+      "keywords": [
+        "Aesop",
+        "illustration"
+      ],
+      "metadata": {
+        "interest": {
+          "domain": [
+            "books",
+            "art"
+          ],
+          "topic": [
+            "Aesop",
+            "illustration"
+          ],
+          "angle": [
+            "nostalgia",
+            "wit"
+          ]
+        },
+        "format": {
+          "modality": [
+            "text",
+            "image"
+          ],
+          "interaction": [
+            "read"
+          ],
+          "narrative": [
+            "fable"
+          ],
+          "consumption": [
+            "1 minute"
+          ]
+        },
+        "source": {
+          "creator": [
+            "Aesop / Milo Winter"
+          ],
+          "platform": [
+            "Library of Congress"
+          ],
+          "discovery": [
+            "Original source"
+          ],
+          "access": [
+            "free",
+            "browser"
+          ]
+        }
+      },
+      "access": {
+        "mode": "external",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2027-01-02T07:06:08+08:00",
+          "note": "Read the full fable and opened the illustration on the Library of Congress site."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://read.gov/aesop/025.html",
+          "label": "The Hare & the Tortoise"
+        },
+        {
+          "url": "https://read.gov/aesop/images/the-hare-and-the-tortoise.jpg",
+          "label": "Milo Winter illustration"
+        },
+        {
+          "url": "https://read.gov/aesop/about.html",
+          "label": "Edition and public-domain statement"
+        }
+      ],
+      "preview": {
+        "url": "previews/2027-01-02-race.jpg",
+        "alt": "A brown hare leaps just behind a walking tortoise beside a wooden sign.",
+        "kind": "source-image",
+        "source_url": "https://read.gov/aesop/025.html",
+        "verified_at": "2027-01-02T07:06:08+08:00",
+        "rights": {
+          "basis": "public-domain",
+          "url": "https://read.gov/aesop/about.html",
+          "note": "Milo Winter, The Aesop for Children (1919). Library of Congress, public domain in the US. Original illustration as served."
+        }
+      }
+    }
+  ]
+}
